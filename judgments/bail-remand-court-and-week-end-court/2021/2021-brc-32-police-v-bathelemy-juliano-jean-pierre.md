@@ -1,0 +1,35 @@
+# Police v Bathelemy Juliano Jean Pierre
+
+- Court: Bail & Remand Court and Week End Court
+- Delivered: 2021-03-29
+- Number: 2021 BRC 32
+- Source: <https://supremecourt.govmu.org/system/files/judgment/90428/police-v-bathelemy-juliano-jean-pierre20210407123023_0.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/90428>
+
+Police v Bathelemy Juliano Jean Pierre
+2021 BRC 32
+Original District Court (Black River) CN: 479/2019
+IN THE BAIL AND REMAND COURT
+In the matter of:-
+Police
+v.
+Juliano Barthelemy Jean Pierre
+RULING
+Applicant stands provisionally charged with the offence of Larceny made by more than two individuals whilst being masked and armed with offensive weapon in breach of sections 301(1), 301A, 305(1)(a) and 305(1)(b) of the Criminal Code.
+At the bail hearing, Applicant was represented by Me. Ghoorah, and State Counsel, Miss. Gya, conducted the case for Prosecution in the presence of Inspector Asirigadoo.
+Proceedings were held in English, and via Webex and Whatsapp because of COVID-19 pandemic and lockdown restrictions. The parties expressed no objection.
+Prosecution contended that Applicant should not be admitted to bail because he may reoffend and abscond if released.
+Section 4(1)(a)(ii) of the Bail Act 1999 (Act 32/1999) [“the Bail Act”] provides that a Court may refuse to release a defendant or a detainee on bail where it is satisfied that there is
+reasonable ground for believing that the defendant or detainee, if released, is likely to commit an offence, other than an offence punishable only by a fine.
+The Supreme Court in Deelchand v The Director of Public Prosecutions and others [2005 SCJ 215] underlined that the risk of offending must be a real one and there must be adequate reasons to explain its existence. The Supreme Court also cited with approval the case of Clooth v Belgium [1991] ECHR 71 (12 December 1991) where it was said that the danger of a serious offence being committed by an applicant whilst on bail should be a plausible one.
+In the present matter, PS 4550 Toolsee, explained during his examination in chief that Applicant and his confederates, whilst being masked, intruded the house of one Ms Palin on 29.3.2019, threatened the occupants, and abstracted jewelleries and money worth Rs.1,900,000/-. He stated that Applicant is likely to reoffend given that he is borne on record. He filed a P.F 15 which is referred hereinafter as Doc X. The Court notes from Doc X that Applicant was convicted twice for aggravated larceny in the past. These convictions are dated 20 March and 4 October 2019. In addition, the Enquiring Officer mentioned that Applicant made a confession and his confederates incriminated him. As explained by the Supreme Court in the case of Deelchand (supra), the nature of the evidence is to be related to the risk of reoffending where, having regard to its type and to factors affecting its quality, it is either so patently strong or weak as to have a bearing on that risk. If the evidence against Applicant appears strong, he is more likely to think that he has nothing to lose by reoffending; and if the evidence appears weak to him, he will be less likely to take the risk of detection upon reoffending. Here, the Court is of the view that the risk of offending whilst on bail exists because, on the one hand, the nature of the evidence, consisting essentially of direct evidence, appears to be strong, and on the other hand, Applicant has previous convictions for cognate offences as per Doc X.
+As regards the risk of absconding, section 4(1)(a)(i) of the Bail Act provides that the Court may refuse to release a defendant or a detainee on bail where it is satisfied that there is reasonable ground for believing that the defendant or detainee, if released, is likely to fail to surrender to custody or to appear before a Court as and when required.
+Here, the Court notes that the Enquiring Officer mentioned, during his examination in chief, that Applicant was arrested on 04.04.2019, and he conceded, during his cross-examination, that Applicant never absconded from custody, he cooperated with the Police, he has a fixed place of abode and his mother lives with him. The Court further notes that Applicant stated, in Creole, that he will abide by the bail conditions, and he also expressed his wish to see his children.
+Having regards the testimony of the Enquiring Officer and the statement of Applicant, the Court is of the view that the risk of absconding is not sufficiently substantiated.
+The rationale of the law of bail at pre-trial stage is explained in Maloupe v District Magistrate of Grand Port i.p.o. Director of Public Prosecutions [2000 SCJ 223]. The Supreme Court observed that a person should normally be released on bail if the imposition of the conditions reduces the risk of absconding, risk to the administration of justice, risk to society to such an extent that they become negligible having regard to the weight which the presumption of innocence should carry in the balance; and when the imposition of the conditions is considered to be unlikely to make any of the risks negligible, then bail is to be refused. In Deelchand (supra), the Supreme Court pointed out that security appears applicable to all the risks as it may be an incentive to an applicant to appear for trial, to behave whilst on bail and to refrain from interfering with witnesses, or tampering with evidence.
+In the present circumstances, taking into account the strong nature of the evidence against Applicant, and most importantly, his past convictions for aggravated larceny as per Doc X, this Court is of the view that the risk of offending is unlikely to become negligible by the imposition of conditions having regard to the weight which the presumption of innocence should carry in the balance. It is apposite to note from Doc X that Applicant obtained an absolute discharge in relation to the offence of larceny with scaling on 20.03.2019, and on 29.03.2019, that is, few days later, he was again implicated in an alleged offence of larceny made by more than two individuals whilst being masked and armed with offensive weapon as per the averments of the current provisional information. Accordingly, the motion for Applicant to be released on bail, at this stage, will not be granted.
+However, it appears that Applicant is on remand since nearly 2 years. In Hossen v District Magistrate of Port Louis [1993MR 9], the Court observed that “one should not, in these matters, lose sight of section 5(3) of the Constitution which lays down the overriding principle: a suspect must, whatever the Bail Act says or does not say, be released unless he is brought to trial within a reasonable time.”
+Here, the Court notes that the period of confinement is extended up to 31.03.2021, and State Counsel informed the Court that as soon as the confinement will be lifted the main case will be lodged. In these circumstances, the Court would urge Prosecution to take necessary steps such that Applicant is not prejudiced by undue delay. The case is, therefore, fixed Pro-Forma for 16.04.2021 to report progress.
+Z Cassamally (Dr)
+Ag. District Magistrate
+29.03.2021
