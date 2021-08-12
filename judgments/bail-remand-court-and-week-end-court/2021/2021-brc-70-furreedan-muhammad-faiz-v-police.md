@@ -1,0 +1,33 @@
+# FURREEDAN MUHAMMAD FAIZ v POLICE
+
+- Court: Bail & Remand Court and Week End Court
+- Delivered: 2021-08-12
+- Number: 2021 BRC 70
+- Source: <https://supremecourt.govmu.org/system/files/judgment/613230/furreedan-muhammad-faiz-v-police.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/613230>
+
+FURREEDAN MUHAMMAD FAIZ v POLICE
+2021 BRC 70
+IN THE BAIL AND REMAND COURT Prov CN 1007/21, GPORT BRC CN 2026/21 Muhammad Faiz Furreedan v Police
+RULING The Applicant is provisionally charged with three counts of drug dealing with aggravating circumstances, namely, possession of heroin for the purpose of distribution; possession of cannabis resin for the purpose of distribution and possession of synthetic cannabinoids for the purpose of distribution.
+At the bail hearing, he was unrepresented.
+The Respondent is resisting the present bail application on the grounds that the Applicant shall re-offend and/or abscond and/or interfere with witnesses if he is released. The Enquiry Officer (“E.O.”), PS Bonomally, deponed to this effect in court. He explained that police alert was raised regarding a drug related offence when the Applicant, whilst being in prison, was brought to the hospital wherein he was admitted. The police suspected that the Applicant had swallowed allegedly suspicious material. A search was subsequently done in his prison cell and the police thereby secured various parcels containing suspected drugs estimated to be in the value of Rs 187, 400/-.
+In relation to the grounds of objection, the E.O. stated as follows:
+(i) Risk of absconding Considering the charge against the Applicant whereby he faces a severe penalty if he is found guilty, the police believe that he shall abscond if he is released.
+(ii) Risk of re-offending There is a risk of the Applicant re-offending if he is released given that the Applicant has confessed to the provisional charge against him (he stated that he would have shared the
+alleged drugs found in his prison cell with his prison mates), and that he is already on bail for three offences (out of which two are drug-related offences). The police therefore contend that the Applicant is indulging into the business of drugs, and he shall commit similar offences if he is released.
+(iii) Risk of interfering with witnesses The police have secured mobile phones and SIM cards from the Applicant’s prison cell and in this respect, an application has been made for a Judge’s Order for the police to have an itemised telephone bill. Upon the obtention of same, the Respondent might be able to retrace the other protagonists involved in the present case. The police believe that the Applicant shall interfere with those protagonists to warn them of the ongoing police enquiry if he is released.
+Analysis I have duly considered the evidence on record with respect to the grounds of objection taken by the Respondent, and I have heard the Applicant in court.
+In relation to the risk of the Applicant absconding if he is released, the police are relying on the seriousness of the offence and the corresponding penalty that the Applicant might face to justify same. As stated in the case of Deelchand v DPP & Ors [2005 SCJ 215], the risk of absconding must be assessed by considering several factors out of which the seriousness of the offence is only one such factor. Other factors relevant to the risk of absconding will include the strength, weakness or absence of family, community, professional or occupational ties and financial commitments. In the present case, I note that the Applicant is an electrician by profession. Further, he has explained to the court that he has co-operated fully with the police enquiry so far and he fails to see as to how the risk of absconding is being pressed when he has not tried to abscond at any stage. On that score, I tend to agree with the Applicant, and I therefore find that this ground of objection has not been made out as there is no direct evidence on record to substantiate any risk of absconding in this case.
+Considering the risk of the Applicant re-offending if he is released, I find that this ground of objection has been established based on:
+-
+the circumstances which led to the Applicant’s arrest;
+-
+the nature of the evidence against the Applicant in the present case; and -
+the fact that he has indeed re-offended whilst being on bail for two drug-related offences, albeit for possession (DOC PPU).
+Moreover, taking into consideration the criminal record of the Applicant coupled with his own admission to having swallowed drugs, I find that there is a real and plausible risk of the Applicant committing similar offences if he is released.
+Regarding the risk of the Applicant interfering with witnesses if he is released, being given that two mobile phones were found in the Applicant’s prison cell, it is reasonable to infer that he is/has been in contact with other persons who might have a role to play in this alleged drug transaction. Bearing in mind that the police have not yet obtained the itemised telephone bill of the SIM cards retrieved in the Applicant’s prison cell, the Court finds that there is a real risk of the Applicant undermining the enquiry by contacting the other (unknown) protagonists in the case to warn them of the ongoing investigation.
+Given the above, I find that the Respondent has established that there is a risk of the Applicant re-offending and interfering with the witnesses. I have considered whether the imposition of certain conditions (surety/ reporting to the police station/curfew order) might render those risks to a negligible level but however, there is no condition which would allow a 24/7 surveillance of the Applicant’s movements. Considering the Applicant’s propensity to re-offend in the present case (he has re-offended whilst being in prison itself) and the potential risk of him interfering with the witnesses while the enquiry is ongoing, the Court finds that the continued detention of the Applicant is warranted at this stage. The more so that there is no indication as to whether the Applicant has any family ties or any other commitment which might deter him from offending anew.
+I have taken into account the fact that the Applicant has been on remand since May 2021, and we are now in August 2021. However, being given that the police are still short of the Applicant’s itemised telephone bill which might elucidate the name of the other protagonists (inside or outside of the prison), I am of the view that the police enquiry should be allowed to proceed without any risk of interference for the time being.
+I therefore set aside the bail application for the reasons given in this Ruling.
+D L Bismohun 12th August 2021
