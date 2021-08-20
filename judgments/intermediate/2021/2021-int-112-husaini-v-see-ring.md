@@ -1,0 +1,79 @@
+# husaini v see ring
+
+- Court: Intermediate
+- Delivered: 2021-08-20
+- Number: 2021 INT 112
+- Source: <https://supremecourt.govmu.org/system/files/judgment/910499/husaini-v-see-ring.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/910499>
+
+husaini v see ring
+2021 INT 112
+Cause Number: 119/2019
+IN THE INTERMEDIATE COURT OF MAURITIUS In the matter of:
+Cassam Mukhtar Husaini
+PLAINTIFF
+V
+See Ring Investment Limited & Anor DEFENDANTS
+Ruling;
+Plaintiff’s version:
+Learned Senior Counsel (SC) for the Plaintiff mentioned that the proposed amended plaint is brought to meet the Defendants on their own grounds ie as per their plea they mentioned that Plaintiff was approached as an investor. The amendment is going along those lines and hence this cannot prejudice the Plaintiff in any manner.
+Thereafter, when plaintiff (thereafter P) requested for proof of investment and did not get same, he then went to verify whether Defendant (thereafter D) no 1 has an investment licence only to find out that D no 1 does not have one. This is the reason why the P is adding paragraph 10 to add that the acts and doings of the D are jointly amounting to a manoeuvre dolosive which has unvitiated his consent and that the said investment is null and void.
+Learned SC quoted the following:
+Bawamia v Tranquille 2013 SCJ 237, rule 17 of the Supreme court, B. Bundhoo v I Seetaram & Another SCR no 1/576/00, Maxo products v Swan Insurance 1996 SCJ 55 and Timol v Imarco & Company & Ors SCR 1/273/10 Learned SC added that while dealing with the issue of amendment to pleadings, it is important to consider the stage at which the proceedings have reached at the time that the amendment is being proposed. Here, we are at the initial stage. The Defendant can come out with a plea to rebut the averments. Witnesses’ statements and depositions have not been heard. We are still at the stage of pleadings. Also, no injustice will be caused to the other party here since the plaintiff is only meeting them on their ground.
+Case for the defendant:
+Learned counsel for the Defendant stated that the Proposed amendment would give rise to a new cause of action. The amendment came in late ie 7 years after with no plausible explanation for the delay. There is a new cause of action since initially the plaint was for the D to reimburse the money. Now the Plaintiff is saying that there was an investment made. There was dol meaning that they did not give their consent freely. Therefore the agreement is null and void.
+The cases of Joomun Kissondharry 1977 MR 256, Goolamnabee c v Wotherspoon M J & ors 2016 SCJ 305, Gunness S v Ramnauth M S 2010 SCJ 107, Alteo Properties Ltd & anor v Mousseron F 2016 SCJ 173 were filed.
+At a later stage, 2 cases were filed, namely Bank of Mauritius & Anor v Chadha 1997 SCJ 171 and Monroe v SBM 2008 SCJ 73.
+Learned counsel mentioned that the court should not encourage the element of surprise at trial. He added that he appreciates the fact that Learned SC only recently stepped into this case, however the attorney remained the same since the beginning as well as the plaintiff. Latter should have been aware of the situation of investment and manoeuvre dolosive since the beginning. In cases where the necessity for such amendment was abundantly clear in the past and was not asked for, such amendments should not be granted. Additionally the amendment is bringing confusion in the plaint since the amount claimed has changed to Rs 1,002,000 now.
+Reply:
+Learned Senior Counsel mentioned that as per the Original plaint at paragraph 1 it is set out that money was given to invest in trading of scrap metal. Therefore the purpose of giving the money is to invest. So the D cannot be confused since they themselves mentioned in their plea that the money was given for the purpose of investing. He added that particulars are now being given since he just stepped in the case and also because new evidence came up when the bank was contacted following the fact that there was no dividend received. It is only then that the plaintiff became aware that the D is not a holder of a licence. Therefore, he has to amend the plaint to add this new information. These information will help the court determine the real issue in controversy. Page 3 of the case of Guness (supra) is cited on the issue on the amendment being brought after 7 years. He Cites the case of Golamnobee (supra) at page 3 for granting amendment even if it is at a late stage if there will be no prejudice to the opposing party. All that can be done if this will determine the real issue in controversy and not raise a totally different defence.
+Considerations:
+1. The law on amendment:
+s 48 of the District , Industrial and Intermediate Court Rules 1992 sets out the following on AMENDMENT:
+48. The District Magistrate may, at all times, amend all defects and errors, both of substance and of form, in any proceedings in civil matters, whether there is anything in writing to amend by or not, and whether the defect or error be that of the party applying to amend or not; all such amendments may be made with or without costs, as to the Magistrate may seem fit, and also such amendments as may be necessary for the purpose of determining, in the existing suit, the real question in controversy between the parties shall be so made And guidance is also sought from The Supreme Court Rules which provides that:
+17. Amendments of Pleadings
+(1) The Master may grant the amendment of any pleading and the Court may at the hearing of a case grant an amendment of any pleadings, in such manner and on
+such terms as may be just and reasonable, for the purpose of determining the real question on controversy between the parties.
+(2) An application for an amendment under paragraph (1) shall be made by way of motion.” In Earl Seymour Saks v Sunil M. Hassamal [2014 SCJ 291] the following pronouncement was made:
+Rule 17 of the Supreme Court Rules 2000 on the amendment of pleadings provides that the Court “may at the hearing of a case grant an amendment of any pleading, in such manner and on such terms as may be just and reasonable, for the purpose of determining the real question in controversy between the parties”. (Underlining is emphasized). As has been aptly stated in a string of cases, namely Tive Hive & Ors v Kam Tim [1953 MR 80], Bronsema v Mascareigne Shipping & Trading Co Ltd
+[1985 MR 79], Soobhany & Ors v Soobhany & Ors [1989 MR 191], Unmar v Lagesse [1994 MR 183], Rambujoo & Co Ltd v Hicons Co Ltd [2003 SCJ 65], Bhadain v ICAC [2004 SCJ 33], ABC Motors and Ors v Ngan Hoy Khen Ngan Chee Wang & Ors [2008 SCJ 25a] and Best Luck (Mauritius) Ltd v Murden N. & Anor [2013 SCJ 335], the Court will exercise the discretion given under Rule 17 judiciously whilst taking into account the following:
+(a) the nature of the proposed amendment;
+(b) the stage at which the motion to amend is made;
+(c) the purpose for which it is made; and
+(d) whether it is likely to cause any prejudice to the other party which may not be compensated by an order for costs.
+2. The amendment – the nature The amendment brought on behalf of the P, add a lot of particulars to the proecipe.
+The claim is still as per the original plaint whereby money ie Rs 1,000,000 was given to the defendants to invest in the trading of scrap metal on the undertaking that the Defendants would reimburse the said sum to the P. The Defendants failed to do so despite often times amicably requested and as a result they are still indebted.
+A. Main prayer remains the same –
+The proposed amended proecipe gives particulars as to who D no 2 is and detail as to his involvement in this matter whereby as a result of the meeting with D no 2 and the reassurance given by D no 2, P decided to invest the sum of Rs1,000,000.
+It is to be highlighted that as at paragraph 8 of the proposed amended proecipe, that paragraph on the investment , the amount and with whom the investment was made stil remains the same.
+B. Information coming to their knowledge much later.
+However, particulars were added that thereafter no dividend was received after one year. P waited for another year and still no dividend received. He was informed that the investment was lost in Ghana. Despite several requests the Defendants could not furnish proof of investment. It was only following a communique from the bank of Mauritius for victims of investment scams in the White Dot Saga to report the matter to the bank that P went to verify if the D no 1 was a licenced investment company. It was only then that the P found out that D no 1 did not hold such a licence.
+It is at that time only that P realised that he had been duped and hence the manoeuvre dolosive.
+Now, all the above particulars after paragraph 8 became known much later to the Plaintiff. He could not have included this in in plaint from the very beginning.
+The exact date is not mentioned in the plaint. This could be adduced via evidence at trial stage. But what is important is that this came to the knowledge of the Plaintiff much later.
+C. Particulars important to determine the real issues in controversy.
+All the particulars are important and relevant to determine the real issue in controversy which still remained and was all along for the reimbursement of the sum of Rs 1,000,000 which was given as investment.
+D. Delay, the stage amendment is brought and prejudice caused
+This case was initially entered before the supreme court in 2013 and only transferred to the Intermediate court in January 2019 whereby the matter had to go through the formal matters before fixing it for trial. Learned senior Counsel only recently stepped into the matter as well as the information received also was not available at the time.
+As pointed out by Learned Senior Counsel for the plaintiff – the case of Bawamia v Tranquille & anor [2013 SCJ 237], mentioned the following which I find relevant for the matter at hand:
+“ In dealing with the issue of amendment to pleadings, it is important to consider the stage at which the proceedings have reached at the time that the amendment is being proposed. The courts are more inclined to grant an amendment made before the start of a trial and the hearing of evidence, rather than in the course of the trial.
+In the present case although the case is a long standing one and the proposed amendment comes some nine years after the original statement of claim has been lodged and some three years after the defendant No. 3’s original defence has been filed, the trial has not yet started and no evidence has been heard as yet”.
+(underlining is mine)
+I do bear in mind that the proposed amendment comes more than a year after the defendant No. 3 has admittedly become aware of the document and no explanation was forthcoming as to why he did not raise it earlier but waited for the trial day to come up with the amendment.
+However the function of the court is to decide the rights of the parties “… and not to punish them for mistakes they make in the conduct of their cases by deciding otherwise than in accordance with their rights”. I find it apt to quote the following extract –
+“It is a guiding principle of cardinal importance on the question of amendment that, generally speaking, all such amendments ought to be made “for the purpose of determining the real question in controversy between the parties to any proceedings or of correcting any defect or error in any proceedings. (See per Jenkins L. J. In G.
+L.Baker v. Medway Building & Supplies Ltd [1958] 1 W.L.R. 1216, p.1231; [1958] 3 AllE.R. 540, p. 546)
+. … I know of no kind of error or mistake which, if not fraudulent or intended to overreach, the Court ought not to correct, if it can be done without injustice to the other party. Courts do not exist for the sake of discipline, but for the sake of deciding matters in controversy, and I do not regard such amendment as a matter of favour or grace …(per Bowen L. J. in Copper v. Smith (1883) 26 Ch. D 700. 5 pp. 710-711, with which observations A. I. Smith L. J. expressed “emphatic agreement” in Shoe Machinery Co. v. Cultam [1986] 1 Ch. 108, p. 112).” Furthermore, as per the case of Goolamnobee C vs Wotherspoon M. J & Anor 2016 SCJ 305, the following pronouncement was made:
+“Now, it is settled law that our Courts have wide powers and discretions in matters pertaining to the granting of an amendment provided that this will not cause prejudice to the opposing side. It is also established that an amendment may be allowed at any stage of the proceedings, even at a very late stage if such an amendment would enable the Court to decide the real issues in controversy.
+Moreover, the Courts are more inclined to grant an amendment made before the start of a trial and the hearing of evidence, rather than in the course of trial or at a later stage.
+In the case of Tive Hive & Ors v Kam Tim [1953 MR 80] which was cited with approval in Harel Frères Ltée v Bundhun [1963 MR 181] and in S. D. Patel & Anor v A. 4 Benessreesingh & Ors [2008 SCJ 106], it was held that the Court is more strict in granting an application for amendment at the trial than before the trial.
+Additionally, as per the case of Phoenix Knitting Ltd v The Development Bank of Mauritius Ltd & ORS 2018 SCJ 428, the following principles were set out:
+In Boodhoo v Walter [1981 SCJ 322] the Court highlighted the wide powers of amendment which the Court has and pointed out that “An amendment even if comes late, will usually be granted by the Judge, who is given a wide discretion in the matter, if it is necessary to bring into the open real controversy between the parties and does not cause prejudice”.
+In ABC Motors Co. Ltd & Ors v Ngan Hoy Khen Ngan Chee Wang & Ors [2008 SCJ 25a] the Court reiterated that “Amendments may be brought at any stage to proceedings and the powers of the Courts are very wide on the matter”. The Court
+went on to state that “Indeed, nothing short of prejudice may prevent a party from moving for an amendment.” As is made explicit from the following oft-quoted extract cited in Maxo Products v Swan Insurance Co. Ltd [1996 MR 41], the overriding objective of the Court is to consider whether the amendment is necessary for the purpose of determining the real question in controversy between the parties and not to punish them for mistakes they make in the conduct of their cases. The amendment should normally be granted, if it can be done without injustice to the other party:
+In the instant matter, the trial has not even started. The Defendants can amend their plea should they chose to.
+E. The 2 cases which were later filed:
+Reference is made to Bank of Mauritius & Anor v Chadha [1997 SCJ 171] and Monroe v SBM [2008 SCJ 73]. These cases were filed following the statement made by Learned counsel for the defendant that one cannot amend a plaint to defeat a plea. However the authorities filed do not address this issue. The first one is completely irrelevant in relation to the issue raised and the second one speaks about a plea in limine which is not the case here.
+Conclusion:
+In light of the above, this court finds that the proposed amendment is adding particulars to the proecipe. The gist of the proecipe remains the same in that all along the proecipe made mention of an investment of Rs1 million which needed reimbursement and this still is the case after the proposed amendment. Even the amount of Rs1 million remains unchanged. The other particulars added could not have been added earlier since they were obtained later. Additionally, such amendment will not prejudice the Defendants since the amendment meet the line of defence of the latter. Also, they will be given ample opportunity to amend their plea should they chose to do so since the trial has not started. Hence the proposed amendment is allowed.
+Delivered by: Mrs Kadampanavasini Sockalingum- Juwaheer, Magistrate Intermediate court Delivered on: 20.08.2021
