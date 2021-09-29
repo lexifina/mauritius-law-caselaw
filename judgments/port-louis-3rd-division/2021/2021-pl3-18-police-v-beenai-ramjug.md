@@ -1,0 +1,54 @@
+# Police v Beenai Ramjug
+
+- Court: Port Louis 3rd Division
+- Delivered: 2021-09-29
+- Number: 2021 PL3 18
+- Source: <https://supremecourt.govmu.org/system/files/judgment/1036325/police-v-beenai-ramjug.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/1036325>
+
+Police v Beenai Ramjug
+2021 PL3 18
+IN THE DISTRICT COURT OF PORT LOUIS (DIVISION III)
+Cause No: S8777/2019
+In the matter of:
+POLICE v BEENAI RAMJUG JUDGMENT 1. The accused is being prosecuted for having, on the 14th of March 2013, wilfully, knowingly and with bad faith issued a cheque bearing number 34762615, of account number 030100171121 of the State Bank of Mauritius for the payment of the sum of Rs 300,000 to Autoworld Ltd, of which there was no sufficient provision, thereby contravening section 330B(1) of the Criminal Code.
+2. The accused pleaded not guilty to the charge and was assisted by Counsel during the trial.
+3. The proceedings were conducted in Creole for the benefit of the accused.
+Case for the prosecution 4. At the start of the trial, the prosecution produced the following documents, namely:
+(a) the two out-of-court statements of the accused recorded on the 25th of January 2010 and the 09th of February 2018 respectively. The statements were identified and read before being produced by the witness no.1 CPL 1171 Manuel1; and
+(b) the cheque bearing number 347626152 issued for the payment of the sum of Rs300,000.
+5. The witness no.1 was duly cross-examined and explained that he is the main enquiring officer in the present matter. With respect to the cheque, the witness no.1 has confirmed in Court that the name written at the bottom of the cheque is “LUXMI CAR RENTAL CO LTD” and further avers that to his knowledge, the accused is engaged in the said company. The witness no.1 therefore agreed that the cheque is not a personal cheque of the accused. It was further brought to light that the witness no.1, albeit being the main enquiring officer, was not in a position to verify and ascertain the facts of the present case.
+6. A perusal of the Court records further shows that:
+6.1 The present case has been postponed on four occasions since November 2019 due to the repeated absence of the witnesses nos.2 and 3 and the inability of the prosecution to secure their attendance;
+6.2 On the 30th of June 2021, following a motion of the Learned Defence Counsel to dismiss the information against the accused, the Court exercised its discretion judicially3 to exceptionally allow a last postponement in order to allow the prosecution to take a stand and to secure the attendance of the witnesses nos. 2 and 3;
+6.3 On the 02nd of August 2021, the IC for the witness no.3, PC 6852 Verney, stated under oath that the witness no.3 is untraceable and he enquired at his previous place of work, the bank, the Ministry of Health and other public institutions. In view of the repeated absence of witnesses nos. 2 and 3 and the motion for last postponement which was granted, the prosecution chose to close its case.
+1 DOC A 2 DOC B 3 DPP v Mahadnac 2016 SCJ 419; DPP v Anmole 1976 MR 152
+Case for the defence 7. Learned Counsel for the defendant elected not to call the accused to depose and instead submitted to the effect that:
+7.1 The accused has been denied the opportunity to cross-examine the witnesses of the prosecution to ascertain the facts of the present case due to the repeated absences of the witnesses nos.2 and 3, and the enquiry has not been perfected due to the fact that the witness no.1 has been unable to verify and ascertain the facts in the case at hand;
+7.2 Pursuant to section 10 of the Constitution, an accused has to have a fair trial within a reasonable and as such, fairness starts with the police enquiry;
+7.3 Reasonable time does not even apply in this present case since the offence occurred in 2013 and the trial is being heard 8 years later, whereas the information was lodged in September 2019, that is, 6 years after the alleged offence. Therefore, 6 years already amounts to unreasonable delay;
+7.4 The police have failed to study the cheque, such that, they failed to ascertain that the accused is engaged in the company Luxmi Car Rental Co Ltd and that the cheque was not issued in the accused’s personal name but instead in the said company’s name. Therefore, the information itself is defective, as according to the case of Jhummun v State of Mauritius (2016 SCJ 296) and section 44 (1)(b) of the Interpretation and General Clauses Act, the information should have mentioned that the accused is concerned in the management of the company Luxmi Car Rental Co Ltd whereas the cheque neither makes any mention of the capacity of the accused in the company nor the company in which the accused is engaged.
+Analysis 8. I have conspicuously assessed the evidence on record and the submissions of Learned Defence Counsel.
+9. With respect to the charge against the accused, the law which governs the offence of issuing a cheque without provision is in accordance with section 330B of the Criminal Code and the constitutive elements of the offence have been described in the case of Anne Marie Chantal v the State4, as follows:
+(a) the cheque must have been issued. For a cheque to be issued, it must have been sufficiently filled in and signed to confer a right or title to the beneficiary and it must have been put in circulation, that is, remitted to the beneficiary and it must have also been put into circulation, that is, remitted to the beneficiary;
+(b) there was no provision in the bank to meet the cheque; and
+(c) the person issuing the cheque was of bad faith at the material time.
+10. Notwithstanding the fact that the accused is entitled to remain silent5, I have taken note of the defence statement of the accused wherein he has admitted having issued the cheque in question for the sum of Rs 300,000 to Autoworld Ltd, whilst being aware that there was no sufficient provision in the account number 030100171121 of the State Bank of Mauritius, on the 14th of March 2013. It is therefore not disputed that the accused had issued the said cheque and remitted it to the beneficiary, Autoworld Ltd. It is also common ground that there was insufficient provision in the bank account in order to honour the cheque.
+11. However, the question which arises is whether the accused was of good faith when he issued the cheque6. It has been explained by the Court that “the element of bad faith os proved if the drawer is shown to have known at the time the cheque was drawn, that he did not have sufficient funds in his bank account to meet the cheque”.7
+4 2003 SCJ 35 5 Andoo v The Queen (1989 SCJ 257)
+6 Dessaye v the Queen 1976 MR 278 quoted with approval in Soobren R v the State (2003 SCJ 21); Lee Shun Chee K S v The State (2011 SCJ 36)
+7 Chung King Sow G B v The State of Mauritius 2010 SCJ 112
+12. I also find pertinent the extract of Dalloz, Encyclopédie Juridique, 2ème édn., Répertoire de droit pénal et de procédure pénale, Vo. Chèque, nos. 53 cited in Dessaye v The Queen as follows:
+«C'est au jour de l'émission que la mauvaise foi doit exister, décide la jurisprudence... Il importerait peu que le tireur ait eu l'intention de constituer la provision avant la présentation... qu'il ait été convenu entre parties que le chèque ne serait présenté au paiement qu'après avis du tireur... ou que le titre ait été postdaté afin de donner le temps au tireur de constituer la provision...»The Supreme Court went on to say that
+“We are of opinion that the principles laid down by the decisions referred to in that note should be applied in prosecutions under article 330 B of the Penal Code Ordinance.”
+13. Despite the fact that the prosecution has been unable to secure the attendance of the witnesses nos.2 and 3, I find it apposite to note that the accused has himself admitted in his defence statement that he was aware that at the time he issued the cheque he did not have sufficient provision in his account to honour it and the fact that there was an agreement between the accused and the Managing Director of Autoworld Ltd to that effect is immaterial. I therefore have no doubt that there is clearly a prima facie case against the accused as all the constitutive elements for the offence under 330 B(1) of the Criminal Code have been established at the close of the prosecution’s case.
+14. However, in view of the submissions of Learned Defence Counsel, I have perused with care the information against the accused and the cheque that has been issued by the accused. I find that the charge in the information is against the accused himself, in his personal name whereas the cheque does not bear the name of the accused and instead displays the name of the company “LUXMI CAR RENTAL CO LTD”, in which the accused is engaged, as admitted by the witness no.1.
+15. I find it apt therefore to refer to the case of Desvaux de Marigny J.J.J v the State (1999 SCJ 414) where the Court clearly explained that:
+“If the Prosecution wishes to prosecute a company, it should direct the charge against the company as represented by a person entitled to be its
+representative. If the prosecution wishes to prosecute a person who was concerned in the management of a company for an offence committed by that company, in accordance with the provisions of section 44(1)(b) of the Interpretation and General Clauses Act, then the appropriate averments must be made in the Information to bring the charge within the ambit of that enactment” (emphasis added)
+16. In the present case, as rightly submitted by the Learned Defence Counsel, no mention of the company Luxmi Car Rental Co Ltd is made in the averments of the information and no mention is made of the accused’s capacity in the said company. It is clear through the
+(i) averments of the information;(ii) the evidence adduced; and (iii) the cheque of Rs 300,000, that the accused was not the issuer of the cheque in his personal capacity but is however being personally prosecuted.
+17. Further, in contrast with the facts of the case of Jhummun S v the State (supra), the accused in the present case has neither been described as a director of the company Luxmi Car Rental Co Ltd nor is he being prosecuted in a representative capacity. In addition, pursuant to section 44(1)(b) of the Interpretation and General Clauses Act, there is no averment in the body of the information that the accused, who is being prosecuted in his personal capacity, is concerned in the management of the company Luxmi Car Rental Co Ltd or was purporting to act in that capacity.
+18. Accordingly, in view of the lack of averments which constitute the very foundation of the charge as essential elements, I dismiss the present charge against the accused.
+[Delivered by: Bibi Azna BHOLAH (Ms), Temporary District Magistrate]
+[Delivered on: 29 September 2021]
