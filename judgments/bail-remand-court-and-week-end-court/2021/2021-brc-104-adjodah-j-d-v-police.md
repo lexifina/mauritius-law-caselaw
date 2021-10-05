@@ -1,0 +1,46 @@
+# ADJODAH J. D. v POLICE
+
+- Court: Bail & Remand Court and Week End Court
+- Delivered: 2021-10-05
+- Number: 2021 BRC 104
+- Source: <https://supremecourt.govmu.org/system/files/judgment/1094449/adjodah-j-d-v-police.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/1094449>
+
+ADJODAH J. D. v POLICE
+2021 BRC 104
+IN THE BAIL AND REMAND COURT Prov CN 9672/19, PLS BRC CN 4036/19
+JOSHUA DHARMESH ADJODAH v POLICE RULING The Applicant is provisionally charged with the offence of drug dealing with aggravating circumstances: - attempt to possess synthetic cannabinoids for the purpose of distribution with an averment of trafficking.
+At the bail hearing, he was represented by Counsel.
+The Respondent is resisting the present application on the grounds that the Applicant is likely to abscond and/or re-offend and/or interfere with witnesses if he is released. The Enquiry Officer (“E.O.”), Inspector Sadasingh, deponed in court on behalf of the Respondent. He explained that the Applicant was arrested during a controlled delivery exercise wherein he went to take delivery of a dummy parcel together with two other accused parties. The original parcel was sent to Mauritius by a Chinese company in the name of a Mr Kariman (one of the co-accused parties in the present case) and it was found to contain suspected synthetic cannabinoids in the value of Rs 3, 420, 000/-.
+In support of the grounds of objection, the E.O. stated as follows:
+(i) Risk of absconding Based on the seriousness of the offence and the severe penalty that the Applicant might incur if he is found guilty, the police believe that he is likely to abscond for fear of same. Further, the police have uncovered a conversation which the Applicant had with a Chinese national to the effect that the latter would be sending a boat to Réunion island, and the Applicant would
+thereafter need to collect a parcel therefrom. Given that the Applicant worked at a boathouse in 2019, the police believe that he might abscond by sea.
+(ii) Risk of re-offending Being given that the drug business is a lucrative one, the police believe that the Applicant shall indulge anew in similar offences to make quick and easy money. Moreover, at the present moment, there are three provisional cases against the Applicant and at the time of his arrest, he was on bail for a drug related offence.
+(iii) Risk of interfering with witnesses The case at hand is a complex one with international ramifications. The police have solicited the assistance of the Interpol in its enquiry, and they are awaiting a full report from the Interpol in this respect. It is believed that the Applicant is likely to interfere with suspects who are still unknown to the police if he is released.
+The enquiry is still short of the report from the Interpol, and since the itemised reports are bulky, the police require more time in order to peruse same.
+Analysis I have considered the evidence on record and the submissions of learned Counsel for the Prosecution and for the Applicant. I have also heard the Applicant and the Applicant’s father in court. I have had the benefit of the cases filed by Counsel, notably, Seewoochurn K M v The Commissioner of Police & Ors [2019 SCJ 189]; DPP v L J Marthe [2013 SCJ 386a];
+Nullatamby L v The DPP & anor [2011 SCJ 258]; DPP v P Sathebajee [2019 SCJ 8]; Jean Jacques R D & anor v The State [2020 SCJ 263].
+With regard to the risk of the Applicant absconding, the Respondent relies on the seriousness of the present offence and evidence which the police have gathered from the IT report of the Applicant’s telephone number. It has also emerged from the testimony of the E.O. that:
+(i) the Applicant worked for a Mr Moosun who allegedly is the one who gave instructions to the Applicant and to the other two co-accused parties to take delivery of the parcel containing drugs;
+(ii) the Applicant has admitted that he has been asked on at least three occasions in the past to take delivery of suspected drugs by Mr Moosun and he has done so;
+(iii) a co-accused has incriminated the Applicant stating that the latter had knowledge of the present drug transaction.
+Even though the Applicant has a clean record, in view of the above, it seems to me that the Applicant has in fact indulged in an organised drug network. Notwithstanding the fact that the instructions allegedly came from Mr Moosun, in the face of the evidence on record, it cannot be gainsaid that the Applicant had knowledge of the present drug transaction, particularly given that he has admitted to having done similar jobs for Mr Moosun in the past. It also seems that the Applicant has made connections in the drug business in view of the IT report of his phone entries. Given that he has not hesitated to take an active participation in a drug transaction for the fourth time, he might not show any hesitation in absconding if he wishes to do so; the more so being given that he has already, so to say, spilled the beans regarding the present (and past) drug transactions. It is also reasonable to have an apprehension that the more powerful protagonists in the drug chain might be tempted to help the Applicant in leaving this jurisdiction. In these circumstances, I find that the risk of absconding has been substantiated.
+As mentioned above, the Applicant was of clean record at the time of his arrest. However, he is currently facing two more provisional charges for drug-related offences out of which one is similar to the present offence. Moreover, the Court cannot disregard the fact that he has admitted to doing similar jobs for Mr Moosun in the past. In the present matter, he was caught red-handed by the police. It is therefore apparent that the Applicant has developed a propensity to indulge in drug-related offences. I therefore find that the risk of re-offending has been established.
+Regarding the risk of the Applicant interfering with witnesses, I note that there is no direct evidence to this effect. True it is that the police are short of a report from the Interpol and that there might be other unknown suspects, but this does not prove that there is a risk of the Applicant interfering with witnesses. So far, to his credit, the Applicant has fully co-operated with the police and his statements have led to the arrest of other suspects. Consequently, I am not satisfied that the risk of interfering with witnesses has been proved.
+The Applicant has been on remand since October 2019 and yet there is no indication as to when the main case shall be lodged. The Applicant was 19 years old when he was arrested;
+his father has testified in court in order to take his responsibility if he is released. It is on record that the Applicant has a fixed place of abode, and he has already surrendered his passport to the police.
+However, bearing in mind the nature of the evidence against the Applicant and considering that the risk of absconding and/or re-offending is real, I am of the view that the police should be given some more time to conclude its enquiry unhindered so as not to frustrate the whole purpose of the controlled delivery exercise. Even though the Court appreciates the testimony
+of the Applicant’s father regarding his willingness to ensure that the Applicant will abide by all conditions of release, it is appalling that he did not show more concern for his son prior to the latter indulging in drug-related offences in the first place.
+In view of the above, I find that the need for the continued pre-trial detention of the Applicant outweighs his right to be released on bail at this stage. Should there be no change in circumstances with respect to the present enquiry in three months’ time (Chowrimoothoo v The Commissioner of Police & Ors [2019 SCJ 46]; Director of Public Prosecutions v Jina Brigida Prosper [2021 SCJ 198]), I am of the view that the Applicant should then be granted bail on the following conditions which would render any possible risk of absconding and/or re-offending to a negligible level:
+(i) to furnish two sureties of Rs 250,000/- by bank cheque;
+(ii) to enter into a recognizance in his own name in the sum of Rs 5 million;
+(i) to reside at a fixed and permanent place of residence and to seek the consent of this Court prior to changing address;
+(ii) to report once daily at the nearest police station to which he resides between 06 00 and 18 00 hours;
+(iii) to inform the police of his daily movements each time he reports at the police station;
+(iv) to provide a telephone number to the police on which he shall remain reachable at all times;
+(v) to remain accessible and/or promptly available should the police request and/or require to see him at any given time for the purposes of the present enquiry;
+(vi) to undertake not leave the country without the prior consent of this Court;
+(vii) to remain under a curfew at his place of residence from 20 00 to 05 00 hours;
+(viii) to not engage in any sort of communication whatsoever with any person, other than the authorities, in connection with the present case either in person or by means of any technology or mobile phone or desktop/mobile application(s) or social media platform including but not limited to email, whatsapp, facebook, messenger, google, twitter, inter alia.
+D L Bismohun
+5th October 2021
