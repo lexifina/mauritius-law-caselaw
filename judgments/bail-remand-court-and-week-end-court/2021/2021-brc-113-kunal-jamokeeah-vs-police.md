@@ -1,0 +1,89 @@
+# Kunal JAMOKEEAH VS Police
+
+- Court: Bail & Remand Court and Week End Court
+- Delivered: 2021-10-12
+- Number: 2021 BRC 113
+- Source: <https://supremecourt.govmu.org/system/files/judgment/1147921/kunal-jamokeeah-vs-police.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/1147921>
+
+Kunal JAMOKEEAH VS Police Prov CN: 1044/21 and PCN 1135/21 (Flacq)
+Kunal JAMOKEEAH VS Police
+2021 BRC 113
+Kunal JAMOKEEAH VS Police
+Prov CN: 1044/21 and PCN 1135/21 (Flacq)
+THE BAIL AND REMAND COURT
+In the matter of:
+Kunal JAMOKEEAH
+Applicant V/s
+Police Respondent
+Ruling The Applicant is provisionally charged with the offence of ‘larceny scaling’ in Prov CN: 1044/21 and PCN 1135/21. He stood inops consilii at the bail hearing.
+The Enquiring Officer, PS 1193 Ramcharan has been deputed, by the Commissioner of Police to resist the bail application on the grounds of the risks of re-offending, absconding and tampering with evidence. He was called by the prosecution.
+In PCN 1044/21 In examination in chief, the Enquiring Officer deposed to the effect that on 27/04/2021, the Declarant, one M.R.F. reported a case of larceny which took place between 24/04/2021 and 27/04/2021 at the storeroom of Fashion bazar, in Flacq. He explained that a sum of Rs.1,270,140/-
+which was in a safe in that storeroom was missing. He further explained that police brought the
+Kunal JAMOKEEAH VS Police Prov CN: 1044/21 and PCN 1135/21 (Flacq)
+Applicant for enquiry and he confessed having committed the present offence. The Enquiring Officer further stated that a sum of Rs.899,000/- and a newly bought laptop have been secured by police.
+In PCN 1135/21 In examination in chief, the Enquiring Officer deposed to the effect that on 29/04/2021, the Declarant, one B.T.R., reported a case of larceny which took place between March 2021 and 28/04/2021 at her house. He stated that the Declarant has explained that 3 golden chains, 5 golden bracelets and 2 pairs of golden earrings were stolen from her house. The value stolen is Rs.241,000/- and no jewellery was recovered. He stated that the Applicant has confessed to the charge levelled against him.
+He added that the enquiries have been completed, that the case files have been referred to the Office of the DPP on 04/09/2021 but that same were returned with queries.
+Risk of re offending The Enquiring Officer explained that the Applicant is borne on record for several larceny cases and he produced the PF15 of the latter and which was marked as (Doc X). He also produced the document from PPU and which was marked as (Doc PPU) on record where the latter was on bail for 3 cognate offences.
+Risk of absconding The Enquiring officer stated that the Applicant has no fixed place of abode. He explained that the Applicant was living in a rented house and the owner has asked him to vacate the premises. He further explained that the Applicant’s family have already vacated the said house. He added that the Applicant is borne on record for ‘breach of condition of release’ on 2 occasions, and he produced the PF14 of the latter and which was marked as (Doc X1) on record.
+Risk of tampering with evidence
+Kunal JAMOKEEAH VS Police Prov CN: 1044/21 and PCN 1135/21 (Flacq)
+The Enquiring officer explained that in case bearing PCN 1044/21, a sum of money of Rs.300,000/- has not been recovered whilst in PCN 1135/21, not all of the jewellery has been recovered.
+The Enquiring Officer was not cross examined.
+The Applicant was informed of all his constitutional rights and he chose to make a statement from the dock. His statement was to the effect that he will abide by all bail conditions that may be imposed by Court, in the event that he is granted bail.
+The case was then closed for the Defence
+The Law s.4 of the Bail Act 1999
+The rationale of the law of bail at pre- trial stage was set out in the case of Maloupe v The District Magistrate of Grand Port [2000] SCJ 233 “The rationale of the law of bail at pre-trial stage is, accordingly, that a person should normally be released on bail if the imposition of the conditions reduces the risks referred to above – i.e. risk of absconding, risk to the administration of justice, risk to society – to such an extent that they become negligible having regard to the weight which the presumption of innocence should carry in the balance. When the imposition of the above conditions is considered to be unlikely to make any of the above risks negligible, then bail is to be refused’’
+In Labonne v. DPP & Anor 2005 SCJ 38 ‘A proper reading of Maloupe (supra) thus makes it clear that the two conflicting interests which the law of bail seeks to reconcile are, on the one hand, the need to safeguard the necessary respect for the liberty of the citizen viewed in the context of the presumption of innocence, and, on the other hand, the need to ensure that society and the administration of justice are reasonably protected against serious risks which might materialise
+Kunal JAMOKEEAH VS Police Prov CN: 1044/21 and PCN 1135/21 (Flacq)
+in the event that the detainee is really the criminal which he is suspected to be.’’[underlining is mine]
+Analysis of the grounds of objection
+In Deelchand v The Director of Public Prosecutions and Others [2005 SCJ 215] ‘5.6 It goes without saying that the risk of offending must be a real one, and that there must be adequate reasons to explain its existence. In Clooth v Belgium [1991] ECHR 71 (12 December 1991), at para 40, the Court said that the “danger” of a serious offence being committed by the applicant whilst on bail should be “a plausible one”.
+5.7 Several factors may be relevant in the assessment of the seriousness of the risk and the propriety of detention to avert the danger. The criminal record of the applicant is an important consideration. So, too, the nature of the offence or offences which the applicant is suspected to have committed as some offences are more likely to be repeated than others. (…)
+5.8 The sentence expected in case of conviction is also a relevant consideration because of the greater risk that the offender may think he has nothing to lose by offending whilst on bail. The extent to which the offences which the applicant is suspected to have committed are lucrative should also be considered as the temptation, in case the applicant is guilty, that he may wish to make as much money as possible whilst on bail, is likely to be greater.’’
+“Although the risk of re-offending would necessarily be based on conjecture, the nature of the offence charged and the record of an applicant are useful pointers for a court to decide on this issue”. [Dookhit S. v The District Magistrate of Pamplemousses, District Court, Pamplemousses
+(2011) SCJ 101]
+As regards to the risk of re-offending, I have considered the likelihood of the Applicant reoffending, should he, be granted bail.
+Kunal JAMOKEEAH VS Police Prov CN: 1044/21 and PCN 1135/21 (Flacq)
+As regards to the nature of the evidence, I find it appropriate to refer to the case Maloupe v The District Magistrate of Grand Port [2000] SCJ 223] where it was held that ‘It is not appropriate, in our view, for a magistrate, whilst considering an application for bail, to examine the precise evidence available to the police and to conclude as to whether it amounts to a prima facie case… Witnesses in the course of the hearing of an application for bail should only be allowed to depone as to the nature i.e. the kind of evidence available (including external circumstances which have a bearing on its quality) and not as to the actual precise evidence of the police”
+Without going into the merits of the cases, given the confession made by the Applicant to the charge levelled against him in both cases, the Court is of the view that the evidence appears strong against him in both cases. As such, the Applicant is more likely to think he has nothing to lose by re-offending vide Deelchand v The Director of Public Prosecutions and Others [2005 SCJ 215]
+(supra).
+(Doc X) shows that the Applicant is borne on record for several larceny related offences. (Doc PPU) shows that the latter was on bail for 3 larceny related offences. I bear in mind the principle of the presumption of innocence. The record of the Applicant shows his tendency to commit larceny related offences. I note that the Applicant is of ‘no calling’ as per the provisional information and that there is nothing on record to suggest to the contrary. I have taken into account the nature of these offences, the nature of the evidence which appears strong against the Applicant, the penalty applicable to these offences and all of the above factors. In light of all the above, I find that the risk of re offending is real and plausible.
+In Deelchand v The Director of Public Prosecutions and Others [2005 SCJ 215] citing Neumeister v. Austria [1968 1 ECHR 91] ‘In Neumeister v Austria (1968) 1 ECHR 91 (27 June 1968) at para 10, the European Court of Human Rights ruled that the severity of the sentence which the defendant would be likely to incur, if convicted, does not in itself justify the inference that he or she would attempt to evade trial if released from detention:
+Kunal JAMOKEEAH VS Police Prov CN: 1044/21 and PCN 1135/21 (Flacq)
+“The danger of flight cannot … be evaluated solely on the basis of such consideration..
+0ther factors, especially those relating to the character of the person involved, his morals, his home, his occupation, his assets, his family ties and all kinds of links with the country in which he is being prosecuted may either confirm the existence of a danger of flight or make it appear so small that it cannot justify detention pending trial.”
+5.4 Considerations relevant to the risk of absconding will include the strength, weakness or absence of family, community, professional or occupational ties and financial commitments as such ties, if strong, might be strong incentives not to abscond and, if weak might increase the risk of absconding. The strength of the evidence may also be relevant because if it is likely that the charge will not be proved, the defendant may be less likely to abscond. The court must ask itself:
+what would be likely to motivate the applicant to abscond and what would be likely to make him refrain from absconding? Is the risk too great to be taken or is the level of risk acceptable, such that it can be taken having regard to the presumption of innocence? Can the risk at least be reduced to an acceptable level by the imposition of conditions?’’ [underlining is mine]
+In Wemhoff v Germany [1968] ECHR 2 at para. 15, The European Court of Human Rights emphasised that – “When the only (…) reason for continued detention is the fear that the accused will abscond and thereby subsequently avoid appearing for trial, his release pending trial must be ordered if it is possible to obtain from him guarantees that will ensure such appearance.”
+Labonne J V v Director of Public Prosecutions & Anor [2005 SCJ 38] ‘The seriousness of the offence or the likelihood of the suspect being charged with a serious offence is obviously just a consideration to be weighed in the balance and not by itself a ground for refusing bail.’
+[underlining is mine]
+As regards to the risk of absconding, I have considered the likelihood of the Applicant absconding, should he, be granted bail. I note that the Applicant is of ‘no calling’. I further note that he is borne on record for ‘breach of condition of release’ on 2 occasions and that he has no fixed place of abode. I have considered the nature and seriousness of the present offence, the nature of evidence
+Kunal JAMOKEEAH VS Police Prov CN: 1044/21 and PCN 1135/21 (Flacq)
+which appears strong against the Applicant, the heavy penalty applicable to such type of offence and all of the above factors. In view of all of the above, I find that the ground of objection has been satisfactorily substantiated and as such succeeds.
+In Deelchand v. The DPP and others [2005 SCJ 215] at para 5.12, ‘It would be preposterous to hold the view that in each and every application for bail, it would suffice that an enquiring officer should express his fear that the applicant would interfere with one or more witnesses for the accused to be denied bail on that ground. To satisfy the court that there is a serious risk of interference with a witness, satisfactory reasons, and appropriate evidence in connection thereof where appropriate, should be given to establish the probability of interference with that witness by the applicant’ .(underlining is mine)
+In Deelchand (supra), reference was made to the book “Bail in Criminal Proceedings” (1990), Neil Corre, writing from sound practical experience, points out that the risk that the applicant may
+“interfere with witnesses or otherwise obstruct the course of justice” is “an important exception to the right to bail because any system of justice must depend upon witnesses being free of fear of intimidation or bribery and upon evidence being properly obtained”. He then goes on to point out:
+“The exception’s most common manifestations are in cases where:
+(a) the defendant has allegedly threatened witnesses;
+(b) the defendant has allegedly made admissions that he intends to do so;
+(c) the witnesses have a close relationship with the defendant, for example in cases of domestic violence or incest;
+(d) the witnesses are especially vulnerable, for example where they live near the defendant or are children or elderly people;
+(e) it is believed that the defendant knows the location of inculpatory documentary evidence which he may destroy, or has hidden stolen property or the proceeds of crime;
+(f) it is believed the defendant will intimidate or bribe jurors;
+(g) other suspects are still at large and may be warned by the defendant The exception does not apply simply because there are further police enquiries or merely because there are suspects who have yet to be apprehended”
+Kunal JAMOKEEAH VS Police Prov CN: 1044/21 and PCN 1135/21 (Flacq)
+As regards to the risk of tampering with evidence, the Court notes that the enquiries have been completed, that the case files have been referred to the Office of the DDP but returned with queries and that as at now the remaining exibits have still not been recovered. As such, I find that this ground of objection has not been satisfactorily substantiated and as such fails.
+s.4(2) of the Bail Act 1999 In considering whether or not to refuse bail on any ground mentioned in subsection (1), the Court shall decide the matter by weighing the interests of society against the right of the defendant or detainee to his liberty and the prejudice he is likely to suffer if he is detained in custody, taking into account every consideration which, in its opinion, is relevant, including –
+(a) the period for which the defendant or detainee has already been in custody since his arrest;
+(b) the nature and gravity of the offence with which the defendant or detainee is or is likely to be charged and the nature and gravity of the penalty which may be imposed on him;
+(c) the character, association, means, community ties and antecedents of the defendant or detainee, including any non-compliance with any condition imposed for his release on bail with respect to any other offence; and
+(d) the nature of the evidence available with regard to the offence with which the defendant is charged.
+In Deelchand (supra) ‘It follows from the rationale of our law of bail as expounded in Maloupe
+(supra) that even when one or more of the relevant risks are present, the court must, as part of its decision-making process, consider whether conditions appear imposable which are likely to reduce the relevant risk(s) to such an extent as to render them negligible, that is, of an acceptable level, as, for instance, most passengers about to board a plane would treat the risk of a plane crash. If the conditions contemplated can reduce the relevant risk(s) to that level, then bail should not be refused.’’
+The Court must as part of its decision making process consider whether conditions can be imposed on the Applicant to render the risks of re-offending and absconding , negligible, that is, of an
+Kunal JAMOKEEAH VS Police Prov CN: 1044/21 and PCN 1135/21 (Flacq)
+acceptable level. I have taken into account the statement of the Applicant from the dock to the effect that he will abide by all bail conditions that may be imposed by the Court in the event that he is granted bail. However, I note that the Applicant is of ‘no calling’ and that his record gives an indication of his tendency to commit larceny related offences. I further note that the Applicant has no fixed place of abode and that he is borne on record for ‘breach of condition of release’, in 2019 and 2020. I have also taken into account the nature of evidence against the Applicant, the nature of the offence with which the Applicant is likely to be charged, the penalty applicable to such type of offence and all of the above mentioned factors.
+I have considered a number of conditions namely: imposition of a surety and recognizance, reporting conditions, curfew order as well as some other conditions which could have been suitable in the present matter. Given all of the above mentioned factors, in order to minimize the risks of the Applicant re offending and absconding, a constant supervision is required. However, I am of the opinion that there are no conditions, even severe, which could be imposed to effectively reduce the risk of the Applicant re offending and absconding, as none of the above conditions would provide supervision on a 24 hour basis.
+After carrying out the required balancing exercise, I find that the need for Applicant to be in continued detention in the present circumstances outweighs his right to remain at large. The motion is therefore set aside.
+N.R.Patten, Senior District Magistrate Ruling delivered on 12/10/2021
