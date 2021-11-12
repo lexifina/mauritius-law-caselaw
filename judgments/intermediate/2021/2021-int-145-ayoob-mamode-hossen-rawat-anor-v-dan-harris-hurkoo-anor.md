@@ -1,0 +1,39 @@
+# Ayoob Mamode Hossen Rawat & Anor v Dan Harris Hurkoo & Anor
+
+- Court: Intermediate
+- Delivered: 2021-11-12
+- Number: 2021 INT 145
+- Source: <https://supremecourt.govmu.org/system/files/judgment/1425721/ayoob-mamode-hossen-rawat-anor-v-dan-harris-hurkoo-anor.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/1425721>
+
+Ayoob Mamode Hossen Rawat & Anor v Dan Harris Hurkoo & Anor
+2021 INT 145
+Cn: -393/20
+THE INTERMEDIATE COURT OF MAURITIUS (Civil Division)
+In the matter of: -
+1. Ayoob Mamode Hossen Rawat 2. Swiss DataVision Ltd Plaintiffs
+v
+1. Dan Harris Hurkoo 2. The Executive Business and Computational Institute Ltd
+Defendants
+JUDGMENT
+By way of a Proecipe dated 12.08.2020, the Plaintiffs are claiming from the Defendants a total sum of Rs 625,000/ -, Rs 600,000/- being the totality of a loan made by the Plaintiffs to the Defendants on 09.08.19 and Rs 25,000/- being agreed compensation on repayment of the said loan. Interests and costs are also claimed.
+The Defendants in the present matter have left default. It is worth to be noted that by virtue of an Order of the Ag. President of the Intermediate Court (Civil Division) dated 28.07.21, the Plaintiffs were authorised to cause substituted service of the Plaint with Summons to be effected upon the Defendants by way of publication. The said substituted service has been duly effected and an issue of L’Express newspaper dated 21-22 August 2021 to that effect is on record. The Defendants having left default, the case was fixed for Make Out on 22.09.21.
+On 22.09.21, the names of both Defendants were called inside and outside the Court room.
+However, both Defendants were absent. Learned Counsel for the Plaintiffs therefore moved to Make Out his case. His motion was accordingly granted.
+Learned Counsel for the Plaintiffs called Mr. Muhammad Kabir Ayoob Rawat who testified under solemn affirmation. He confirmed that he is the Director of Plaintiff No.2 and also the representative of Plaintiff No.1. He identified and moved to produce a proxy to the effect that Plaintiff No. 1 appointed him as his special agent and proxy to represent him in the present matter, both in his personal capacity and as representative/director of the Plaintiff No.2, marked a Doc A. He also identified and moved to produce an extract of the file of Plaintiff No.2 showing that he is also a Director of Plaintiff No. 2, marked as Doc B. He further stated that both Plaintiffs entered into a contract with the Defendants by way of a Promissory note dated 09.08.19 where the Promisor is one Mr Dan Hurkoo, the Defendant No.1, for a principal amount of Rs 600,000/- and the payee are both Plaintiffs. The Promissory note was identified, produced and marked as Doc C.
+He further added that it was agreed that the Promisor will hold the principal amount for a maximum of two weeks. Mr Rawat further identified and produced an email dated 09.08.19 exchanged between Defendant No.1 and the Plaintiff No.1 whereby the Promissory note was circulated, marked as Doc D. He also produced another email dated 09.08.19 emanating from the bank confirming that the sum of Rs 600,000/- had been paid into the bank account of the Defendants, marked as Doc E. A statement of account of Plaintiff No.1 (Doc F) was also produced showing the transfer of the sum of Rs 600,000/- on 09.08.19 to the Defendants. Mr Rawat further stated that the loan in terms of the Promissory note was given to the Defendants to help them in their business and it was a short term loan funding requirement. It was also agreed that the loan was payable within two weeks, i.e, by 23.08.19.
+However, at the maturity of the loan, the Defendants failed to repay the sum due. Despite several phone calls and visits made by Plaintiff No.1 to the Defendants asking them to repay the amount due, there was no answer between the months September and October. As from the month of November, the Defendant No.1 stated that he will pay but failed to do so.
+Subsequently, letters were sent to the Defendants through the Plaintiffs’ Attorney with advice of delivery dated 23.01.2020, 24.02.2020 and 10.06.2020, produced and marked as Doc G, G1 & G2 together with the receipts. Mr Rawat stated that all three letters have remained
+unanswered. He also produced a certificate of incorporation of Plaintiff No.2 marked as Doc H. Mr Rawat then moved for a judgment in terms of the Plaint, with interests and costs.
+Case was then closed for the Plaintiffs.
+The Defendants having left default, the present matter is therefore governed by S.16 (1) of the District and Intermediate Courts (Civil Jurisdiction) Act which provides as follows –
+“Where on the day so fixed in the summons, or at any continuation or adjournment of the Court or cause in which the summons was issued, the defendant does not appear, or does not sufficiently excuse his absence, the Court, upon the proof of the service of the summons, may give judgment in terms of the plaint or, where the cause includes a claim for substantial damages, proceed to the hearing of the witnesses and trial of the cause on the part of the plaintiff only, and in either case, the judgment shall, subject to subsection (2), be as valid as if both parties had attended.”
+And also the following extract from the case of D.Hurnam v K.B.Bholah & Anor [2009]
+SCJ 265, which provides as follows -
+“… A Court of law is under a positive obligation to ensure that any judgment given is soundly grounded both in law and on the facts of the case before it. This obligation is not in any manner reduced by the fact that the judgment is a judgment by default. On the contrary, that obligation assumes all its importance by that fact inasmuch as the absence of pleadings and enlightenment in law puts a burden on the court to ensure that as a court of law, any judgment may only be firmly grounded in law.”
+Now, I have duly considered the evidence adduced before this Court and find that the issue of breach of contractual obligations as contained in a Promissory note dated 09.08.19 by the Defendants has been duly proved on a balance of probabilities.
+Mr. Muhammad Kabir Ayoob Rawat, who deposed under solemn affirmation, in his capacity as Director of Plaintiff No.2 and also as representative of Plaintiff No.1 (Doc B & A respectively) was able to show that a Promissory note dated 09.08.19 existed between the Plaintiffs and the Defendant No.1 as the Promisor (Doc C refers). According to Doc C, the Promisor had to apply the principal amount of Rs 600,000/- in his business, i.e, the Defendant
+No.2, which had short term funding requirement. Doc C further shows that the Promisor, i.e, Defendant No.1, accepted to be personally liable for the repayment of the principal amount of Rs 600,000/- plus compensation of Rs 25,000/- and that should Defendant No.2 be unable to refund the principal amount plus compensation within the agreed period of two weeks, he will then repay the said amount from his own sources. It has also been proved that the transfer of Rs 600,000/- has been duly effected by the Plaintiffs to the Defendants on 09.08.19 (Doc E & F refer). However, the Defendants have failed to repay the short-term loan. Despite several phone calls, visits and letters sent to the Defendants (Doc G, G1, G2 refer), the amount of Rs 625,000/- has remained unpaid. Hence, based on the evidence, as supported by the documents produced, this Court finds that the Plaintiffs have proved their case on a balance of probabilities.
+For the reasons given above, this Court therefore, gives judgment in favour of the Plaintiffs by condemning and ordering the Defendants to pay to the Plaintiffs jointly and in solido the sum of Rs 625,000/- together with interests at the legal rate as from the date of entry of Plaint up to date of final payment. With Costs.
+Ms. D.R.Dhooky Magistrate Intermediate Court (Civil Division)
+12.11.2021
