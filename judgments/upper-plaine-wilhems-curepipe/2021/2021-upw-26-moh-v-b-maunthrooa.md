@@ -1,0 +1,32 @@
+# MOH v B. Maunthrooa
+
+- Court: Upper Plaine Wilhems (Curepipe)
+- Delivered: 2021-12-17
+- Number: 2021 UPW 26
+- Source: <https://supremecourt.govmu.org/system/files/judgment/1904627/moh-v-b-maunthrooa.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/1904627>
+
+MOH v B. Maunthrooa
+2021 UPW 26
+CN 1442/21
+THE DISTRICT COURT OF UPPER PLAINE WILHEMS (MAURITIUS)
+In the matter of: -
+Ministry of Health and Wellness Represented by Public Health and Food Safety Health Office
+v/s
+Bhardoiaj MAUNTHROOA
+JUDGMENT
+1. Accused stands charged, under sections 29 and 32(1) & (2) of the Public Health Act, for failing to comply with a written notice served upon him on 24 December 2020 requiring him within a period of 10 days to abate a nuisance at 50, Leclezio Street, Curepipe, to the satisfaction of the sanitary authority. Accused pleaded not guilty and conducted his own defence.
+Case for the prosecution
+2. Mrs. Gangabaksh (“W2”), Public Health & Food Safety Inspector, explained that following a complaint made for waste water, she attended 50, Leclezio Street, Curepipe on 23 December 2020 for an inspection. On spot, she met with the complainant, Mr. kritanand Ramlochun (“W5”) who indicated to her the spot in his yard where waste water coming from accused yard was flowing onto his yard and causing water to accumulate on to the yard of W5. She then inspected the yard of the accused and observed that water coming out of a water discharge pipe attached to a bathroom found on the first floor of accused’s house was accumulating in accused’s yard before flowing onto W5’s yard. She mentioned that the water accumulation was causing a foul odour.
+3. On 24 December 2020, she caused a notice bearing reference VGS/40/20 (Doc B) to be affixed on the door of the accused’s house. Therein, accused was being asked to cause all waste water generated from the bathroom to be diverted into an absorption pit and that the works should be done to the satisfaction of the sanitary authority within a period of 10 days failing which he shall commit an offence. On 30 November 2021, she again inspected the accused’s yard and observed that the situation is still persistent. No absorption pit was done and there was no work in progress. Thus, water was still accumulating in the yard.
+4. Mr. Chinan (“W4”), Public Health and Food Safety Inspector, explained that on 27 January 2021 at 10.00 hours in company of his colleague, he attended Leclezio Street, Curepipe for an inspection following the issuance of Doc B to accused. There reaching, he observed that no absorption pit was done and that the water discharge pipe coming out from the accused’s bathroom was still causing water to be accumulated in the latter’s yard and flowing onto W5’s yard. He informed accused that since the notice has not been complied within the delay; he had committed an offence and that he was being contravened for same.
+5. W5 explained that he is accused’s neighbour and that on 18 December 2020 he made a complaint against the accused to the sanitary authority for waste water coming from a water discharge pipe which was flowing from accused’s yard onto his yard. The water was accumulating and thus caused health issues to his wife and himself. Despite him making representation to various authorities, the accused took no measurements to curtail the problem and the situation is still persistent.
+Case for the defence
+6. Accused gave an out-of-Court statement on 27 January 2021 (Doc A) wherein he admitted having been served with Doc B and agreed that the works requested had not been completed within the delay as he had difficulties to find persons to do so. He undertook to complete the works. In Court, accused gave evidence under solemn affirmation. He mentioned that it’s been 28 years since he resides at the given address and that the present case is the first time he has to meet such complaint. He maintained that the allegations made by W5 are false and are being levelled out of spite after a case of larceny reported against the latter. The water accumulation according to him was due to the torrential rains and the fact that his house is found at a higher level than W5’s house.
+Analysis
+7. It is trite law that the prosecution bears the burden of proving the charge against the accused beyond reasonable doubt. I have duly assessed the evidence adduced before me as well as the demeanour of the prosecution’s witnesses and that of the accused in Court. I note that from the outset in his defence statement, Doc A, accused acknowledged that an inspection was carried out in his yard by W2 and that thereafter a notice was issued to him for measures to be taken to abate a nuisance. At no point in time did the accused in Doc A, mentioned any torrential rain which would have caused the water accumulation or works done for the absorption pit. Neither did he raise the issue of height between his property and that of W5 which would be causing the overflowing. On the contrary, he admitted the nuisance and undertook to do needful to remedy the situation. However, this was the line of defence he adopted during the course of the trial.
+8. Both W2, 4 and 5 denied vehemently his contentions and sustained cross-examination firmly. All three witnesses gave a clear and straight forward testimony in Court which was maintained during cross-examination. I note that accused put into cause the credibility of W4 who allegedly asked him for money not to record the present contravention. However, same was contested and denied by W4 and accused did not adduce any evidence to that effect during his testimony under oath nor did he ever refer to this whilst he was first confronted with the charge. Moreover, the evidence of W4 was supported by that of W2 who confirmed that on 30 November 2021 when she further inspected the accused’s yard,
+she observed that the nuisance had not been abated and that no measure had been taken by the accused. Given that the credibility of W2 and 5 was never tainted during the course of the trial and that the evidence adduced by each prosecution’s witness is coherent, I consider that I can safely rely on the evidence adduced by the prosecution. For the reasons mentioned above, I find that the prosecution proved its case against the accused beyond reasonable doubt and find accused guilty as charged.
+Delivered this 17 December 2021
+M. Lambert-Henry (Mrs)
+Senior District Magistrate
