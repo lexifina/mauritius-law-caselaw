@@ -1,0 +1,29 @@
+# Mangli v Police
+
+- Court: Bail & Remand Court and Week End Court
+- Delivered: 2022-01-14
+- Number: 2022 BRC 1
+- Source: <https://supremecourt.govmu.org/system/files/judgment/1986289/mangli-v-police.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/1986289>
+
+Mangli v Police
+2022 BRC 1
+IN THE BAIL AND REMAND COURT
+Provisional Cause Number: 1117/20 BRC C/N: 6816/20
+In the matter of:
+RAJ MANGLI Applicant v
+POLICE Respondent
+Ruling Applicant stands provisionally charged with the offence of “rape” in breach of section 249(1)(5)(a)(c) of the Criminal Code. The Applicant moved to be admitted to bail and appeared inops consilii at the hearing. PS 6329 Rohiman, the Enquiring Officer (E.O), was deputed by the Commissioner of Police to resist the present application under the grounds of (i) interfering with witnesses, (ii) risk of re-offending, (iii) risk of absconding, and (iv) own security. The Respondent was assisted by Counsel from the State Law Office.
+On 01/12/20 at around 21hr, Applicant allegedly raped his own mother, aged 73 years old. The Applicant made a confession and stated he was under the influence of alcohol.
+Interfering with witnesses The police substantiated this ground of objection from the fact that Applicant lives in the same house as that of his mother (the alleged victim), and that, he threatened to kill his mother should the matter be reported to the police. Deelchand v DPP [2005] SCJ 215 lists down numerous situations which would determine whether there is a risk of interference with witnesses. In that
+list, there are no less than three situations which apply directly to the present matter, and they are: (i)the defendant has allegedly threatened witnesses, (ii) the witnesses have a close relationship with the defendant, and (iii) the witnesses are especially vulnerable, for example where they live near the defendant or are children or elderly people.
+Therefore, given that the alleged rape victim was 73 years old at the time of the offence, and that the victim is Applicant’s mother, and that they live in the same house, I find no difficulty in finding that the risk of interference will be on the very high side.
+Risk of offending Section 4(1)(a)(ii) of the Bail Act provides for the risk of offending as a ground for refusing bail in that the suspect is likely to commit an offence other than an offence punishable only by a fine not exceeding 1000 rupees. “In practice, the ground of risk of offending is only likely to be invoked where the offence feared is quite serious and punishable by a custodial sentence,” vide Deelchand. In Clooth v Belgium [1991] ECHR 71, the Court said that the “danger” of a serious offence being committed by the applicant whilst on bail should be “a plausible one”. Not only the risk of offending must be a real one, but there must be adequate reasons to explain its existence.
+The police in the present matter apprehend that, if released on bail, Applicant could commit offences of the same type, as Applicant is on record for two counts of sodomy, and three counts of attempt on chastity. It is also on record Applicant tried to sexually abuse his daughter. As such, I find the risk of reoffending to be plausible, the moreso, Applicant’s previous convictions is a clear indication of Applicant’s inclination towards committing sexual offences.
+Risk of absconding and own security Section 4(1)(a)(i) of the Bail Act provides for the risk of absconding as a ground for refusing bail.
+The factors to be taken into consideration when assessing the grounds of absconding are: the seriousness of the offence, the severity of the sentence, the strength of the evidence, the Applicant’s criminal record and character, his occupation, assets, and family ties vide Deelchand
+(supra).
+It is on record that Applicant’s family does not want to see him, and as such, if he is released on bail, he will have no place of abode. The police therefore fear if released on bail, Applicant could abscond. The Judicial Committee of the Privy Council in Hurnam v The State (2004 PRV 53) held that “it is obvious that a person charged with a serious offence, facing severe penalty if convicted, may well have a powerful incentive to abscond ..., and this risk will often be particularly great in drug cases. Where there are reasonable grounds to infer that the grant of bail may lead to such result, which cannot effectively be eliminated by the imposition of appropriate conditions, they will afford good grounds for refusing bail.” Applicant made a confession, and therefore the evidence against him is thus strong and direct. If found guilty, Applicant might face a heavy penalty. Over and above, I take Judicial Notice that given Applicant’s family does not want to see him, there exist the possibility of animosity against his person.
+I find the grounds of objection to be well taken. The Applicant being a self-confessed rapist pending trial, has nothing to lose by interfering with his mother and/or abscond. In addition, the severity of the potential sentence that he may face coupled with the established propensity to committing sexual offences, I find that there are no conditions even severe, which could be imposed to reduce the risks under grounds (i) to (iv) to a negligible level. I have carried out a balancing exercise in line with section 4(2) of the Bail Act, and I find that the prolonged detention of the Applicant outweighs his right to remain at large. The motion for the Applicant to be released on bail is therefore set-aside. However, Applicant has the right to be tried within a reasonable time as per Section 5(3) of the Constitution. I note that the enquiry has been completed, and the file will be sent to the office of the Director of Public Prosecutions for advice.
+I accordingly urge the Prosecuting Authority to lodge the formal charge against the Applicant as expeditiously as possible.
+ARSHAAD TOORBUTH T.District Magistrate 14/01/22
