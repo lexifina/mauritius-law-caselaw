@@ -1,0 +1,39 @@
+# POLICE V JIOVANNI JULIUS AND ANOR
+
+- Court: Intermediate
+- Delivered: 2022-01-26
+- Number: 2022 INT 62
+- Source: <https://supremecourt.govmu.org/system/files/judgment/2395019/police-v-jiovanni-julius-and-anor-cn-12318-l9218-s9-ls231221-j26-psp-dismissed.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/2395019>
+
+POLICE V JIOVANNI JULIUS AND ANOR
+2022 INT 62
+IN THE INTERMEDIATE COURT OF MAURITIUS (CRIMINAL DIVISION)
+Cause Number: 123/18
+In the matter of:
+Police v/s 1. Jiovanni Julius 2. Marie Chrisna Prosper 3. Djina Anthony 4. Prinsley Michael Anthony JUDGMENT Accused 1 stands charged with the offence of “Larceny with violence” in breach of sections 301(1) and 305(1)(c) of the Criminal Code and alternatively with the offence of “Possession of property obtained unlawfully” in breach of sections 40, 301(1) and 305(c) of the same Code.
+Accused 2 stands charged under one count of the Information with the offence of “Aiding and abetting the author of a crime” in breach of sections 38(3), 301(1) and 305(c) of the Criminal Code and under two other counts of the Information with the offence of “Possession of property obtained unlawfully” in breach of sections 40, 301(1) and 305(c) of the same Code.
+Accused 3 stands charged under one count of the Information with the offence of “Aiding and abetting the author of a crime” in breach of sections 38(3), 301(1) and 305(c) of the Criminal Code and under another count of the Information with the offence of “Possession of property obtained unlawfully” in breach of sections 40, 301(1) and 305(c) of the same Code.
+Accused 4 stands charged under one count of the Information with the offence of “Aiding and abetting the author of a crime” in breach of sections 38(3), 301(1) and 305(c) of the Criminal Code.
+All accused have pleaded not guilty to the charges and they were duly represented by counsel at the trial.
+I have duly considered all the evidence on record as well as the submissions of counsel. My findings are as follows:
+Under count 1 The evidence for the prosecution in a gist reveals that witness 10 reported to the police that on the 24 August 2014 she was victim of a larceny in Morcellement Jubboo Trou aux Biches, where her motor car bearing registration number 875 ZS 03 make Nissan, containing a mobile phone make Samsung, was stolen. During police enquiry witness 10 positively identified accused 1 as being the one who pushed her and stole her car. The accused denied being the one having committed the larceny during the identification parade and he highlighted that the description of the person who committed the larceny as per the version of witness 10, did not match his own description.
+During the trial, the prosecution was however unable to secure the attendance of witness 10 in court. This court is therefore faced with only a mere allegation made by the complainant against accused 1. It is trite law that the declaration and/or contents of a witness statement are not evidence against an accused party. The witness ought to have deposed about the circumstances of the larceny in court and the defence ought to have been given a fair opportunity to test the said version under cross examination. In view of the prevailing circumstances, I find that the prosecution has failed to adduce any evidence to substantiate the present charge against accused 1and thus prove its case beyond reasonable doubt. The charge against the accused 1 is therefore dismissed.
+Under count 2 The prosecution has failed to adduce any evidence to show that accused 1 was found in possession of the stolen motor vehicle at any given time. The present count is also dismissed against accused 1.
+Under Count 3 It is being reproached of accused nos. 2, 3 and 4 that they were keeping watch whilst accused 1 was committing the larceny with violence and that in so doing they become accomplices in the said crime. All three accused have consistently denied the charge against them.
+After assessing the whole of the evidence adduced in court, I find that there is nothing on record to connect the accused parties to the offence charged, apart from the averment of witness 10 that they were in company of accused 1 when he committed the alleged larceny with violence. Since the prosecution has failed to establish the commission of the larceny by accused 1 in the first place, this court finds that the prosecution has also failed to establish the
+present charge against the accused parties to the required standard. For such reasons therefore, the present charge is dismissed against all three accused parties.
+Under Counts 4, 5,& 6 Accused 2 and 3 are charged with having, without sufficient excuse or justification, been found in possession of the mobile phone bearing IMEI number 353924051410292, which was in car bearing registration number 875 ZS 03, when it got stolen.
+In the case of Toofany v The Queen [1957 MR 186] the Supreme Court highlighted that:
+“… To raise a prima facie case of what is called “unlawful possession” the prosecution need prove two things and two things only; that the articles had been carried off, etc., by means of a crime or misdemeanour, and that they were found in the possession of the accused… The law says that once those two things have been proved there is a prima facie case and the defendant must then put forward sufficient excuse or justification. If, when the two bare elements have been proved, he fails to do so (to take the limiting case, if he remains mute) the court must convict. The burden of demonstrating that he has sufficient excuse or justification is, at that stage, upon him.”
+In the present case, the prosecution relied heavily on the report of witness 11, head of IT Infrastructure at Emtel Ltd, to establish their case against the accused parties. The said report was produced in court and marked as Documents J and J1. As per the said documents, the SIM cards of the accused parties were used on the stolen mobile phone on the dates averred the Information. It is therefore the case for the prosecution that the accused parties had been in possession of the stolen mobile, without any justification or excuse, on the alleged dates.
+The accused parties did not deny that the said SIM cards were issued in their respective names. Accused 2 deposed under oath and swore to the correctness of her defence statement.
+Accordingly, she cannot explain how her SIM card had been used in the stolen mobile phone.
+Accused 3 availed herself of her right to silence. She did not say anything when the charge was put to her during enquiry.
+I have carefully perused documents J and J1. I note that the name of witness 10 is not mentioned in the list of persons having used the mobile phone prior to the larceny. As per the document, the SIM number, which witness 10 had allegedly been using on the mobile phone, is ascribed to ‘New Mauritius Hotels - Trou aux Biches Resort and Spa Hotel’. The question that therefore prompts itself is whether the mobile phone bearing IMEI number 353924051410292 belonged to witness 10. This court notes that, although witness 2, the
+enquiring officer, stated in court that witness 10 reported that the mobile phone belonged to her, the documentary evidence does not support such version and tends to prove the contrary.
+Since the court has not been favoured with the testimony of witness 10, there is thus a doubt on the ownership of the mobile phone and on whether such article had been carried off to the prejudice of witness 10, as averred in the Information.
+In light of the above and since the tainted origin of the mobile phone has not been established to the required standard by the prosecution, this court finds that it will not be safe to rely on the evidence on record to convict the accused parties under the present counts of the Information.
+The charges against both accused are accordingly dismissed.
+I.Dookhy-Rambarun (Mrs)
+Ag. President, Intermediate Court 26 January 2022
