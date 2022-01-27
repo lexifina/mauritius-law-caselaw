@@ -1,0 +1,49 @@
+# Police v Johnyvan Jason Ross & Ors
+
+- Court: Port Louis 3rd Division
+- Delivered: 2022-01-27
+- Number: 2022 PL3 11
+- Source: <https://supremecourt.govmu.org/system/files/judgment/2100301/police-v-johnyvan-jason-ross-ors.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/2100301>
+
+Police v Johnyvan Jason Ross & Ors
+2022 PL3 11
+IN THE DISTRICT COURT OF PORT-LOUIS (DIVISION III)
+Cause Number: DR/S6869/2019
+In the matter of:
+POLICE v
+(1) JOHNYVAN JASON ROSS
+(2) GERYSSON CEDRIC ZEPHIR
+(3) ALLAN CHRISTOPHE PROSPER
+JUDGMENT 1. The accused no.1 is charge with the offence of “Larceny made by two individuals” in breach of sections 301(1) and 305(1)(b) of the Criminal Code under count I and “Possession of property obtained unlawfully” in breach of sections 40, 301(1) and 305(1)(b) of the Criminal Code under count II. The accused no.1 pleaded guilty to count I and the alternative count II was then dismissed against him.
+2. The accused no.2 and the accused no.3 are jointly charged with the offence of “Conspiracy” for having wilfully and unlawfully agree with another person to do an act which is wrongful to another person, namely, they conspired with one Jason Warren Codor, the witness no.5 (‘W5’) to dispose of stolen aluminium doors to the prejudice of one Phool Jyoti Reesaul, in breach of section 109(1) of the Criminal Code (Supplementary) Act.
+3. The accused no.2 has pleaded guilty to the charge under the third count whilst the accused no.3 has pleaded not guilty to the said offence.
+4. The three accused parties were inops consili during the proceedings which were conducted in Creole for the benefit of the accused parties.
+5. The out-of-court defence statements of the accused parties are on record and have been produced by the witness no.1 PC Naggea1, the witness no.2 PC Domun2 and the witness no.3 PC Nemdharry3.
+6. The prosecution’s case rests essentially upon the testimony of the W5 who stated under oath that by virtue of a formal charge lodged before this Court, bearing Cause Number 3168/19, he was found guilty under two counts of an information, namely, “Larceny scaling” and “Larceny by two individuals”. The W5 further explained that as per his out-of-court statements4 in the said case, the accused no.2 negotiated with him to keep in their possession stolen properties, namely several aluminium doors belonging to Phool Jyoti Reesaul, which are the properties for which the present information has been lodged against the accused parties. The W5 avers that the accused parties nos. 3 and 1, both unloaded the stolen goods at the place of accused no.2. According to the W5, the accused no.2 then helped him to drop the doors at the place of the accused no.3 and they all agreed to keep the said properties at the place of accused no.3.
+7. The prosecution’s case was further supported by the testimony of the witness no.4, who affirmed that the building located at Vishnu Kchetra Street, Port-Louis, where the alleged offences occurred, belongs to his sister and consisted of 7 aluminium doors worth more than Rs 100,000 and electric wires which were cut and removed. The witness no.4 stated that he was given the responsibility to manage the construction process as he lives next to the said building, but is not aware who committed the alleged offences.
+8. After having been explained of their constitutional rights and options the three accused parties have elected to remain silent and not to adduce any evidence. However, I have taken noted that in their out-of-court statements, they have denied of being aware that the aforementioned properties were stolen. The accused no.3 stated in his defence statement that when he met with W5, he was told that he works at the aforementioned building which
+1 Defence statements of accused no.2, Doc A and Doc A1 refer 2 Defence statements of accused no.1, Doc B and Doc B1 refer 3 Defence statements of accused no.3, Doc C and Doc C 1 refer 4 Folio no 494094 and 494095
+was under renovation and there were aluminium doors for sale and when he brought the said aluminium doors in the neighbourhood where the accused no.3 resides, he asked the W5 to bring one of them at his place and when he looked at the aluminium door, he noticed it was new and he informed W5 that he was not interested in purchasing the said doors. The accused no.3 then left to fetch his wife at GRNW and is not aware of what happened after that. The accused no.3 further denied the alleged of conspiracy against him under count III.
+9. Since the accused parties nos. 1 and 2 have pleaded guilty to count I and count III respectively, “there is an express and conclusive admission of the offence in respect of which the plea is made, for the purposes of that trial, and dispenses with the necessity of proving the facts alleged in that count of indictment”5. I therefore find the charge under count I established against the accused no.1 and the charge under count III established against the accused no.2.
+10. With regard to the offence of conspiracy against the accused no.3, the Supreme Court has on numerous occasions listed the elements of the offence6, notably:
+(a) there need to be an agreement;
+(b) by two or more persons;
+(c) to carry out an unlawful act
+11. The essence of the offence of conspiracy is the unlawful agreement whereas the unlawful act must be taken in the ordinary sense of the word. 7 As such, in order to determine the guilt of an accused party for the offence of conspiracy, it is not necessary that the accused was a party to the original scheme and that the defendants met to concoct or originate the scheme. A conspiracy may exist between persons who have neither seen not corresponded with each other. Even if a conspiracy is already formed, and a person joins it afterwards, he is equally guilty with the original conspirators.8 I equally find pertinent the extract cited by the Supreme Court in DPP v D Pardessy9 which provides that:
+5 Halsbury’s Laws of England, Criminal Procedure, Volume 28, 5th Edition, para.659, Judicial admissions 6 Deedaran v The Queen (1987 SCJ 152); Mohit v The State (2012) SCJ 30 7 Chakooree & Ors v R (1984) MR 20; DPP v Noordally (1989) MR 48 8 Reg v Murphy (1837) 8 C. & P. 297 , Coleridge J 9 2014 SCJ 15
+“The crime of conspiracy is completely committed ... the moment two or more have agreed that they will do, at once or at some future time, certain things. It is not necessary in order to complete the offence that any one thing should be done beyond the agreement. The conspirators may repent and stop, or may have no opportunity, or may be prevented, or may fail. Nevertheless the crime is complete: it was completed when they agreed”: R. v. Aspinall
+(1876) 2 Q.B.D. 48 at pp. 58-59, per Brett J.”
+12. It is the established principle that the offence of conspiracy involves the making of an agreement to do an unlawful act, as averred in the information at hand. However, it is the character and content of the agreement which are of essence and the knowledge of the accused party of what in fact has been done which is relevant. Hence the proof of conspiracy in most cases depends on the inferences to be drawn from the conduct of the parties.10
+13. In the present matter, it is to be noted that the accused no.3 is charged with conspiracy for having agreed with W5 to dispose of stolen aluminium doors to the prejudice of one Phool Jyoti Reesaul and not to commit larceny. Bearing in mind that conspiracy is a matter of inference, deduced from certain criminal acts of the accused parties in pursuance of an apparent criminal purpose in common between them,11 I have noted from the evidence on record the following:
+13.1 The accused no.3 did not challenge or question any of the prosecution witnesses, although he was given the opportunity to do so, which makes it that the prosecution’s version has remained unchallenged and unshaken. At no stage, did the accused no.3 put his version to any of the prosecution witnesses;
+13.2 W5 confirmed that he knows all the three accused parties and that he has been found guilty for the offences “Larceny scaling” and “Larceny made by 2 individuals” involving the aluminium doors of the case at hand, in another case bearing Cause Number 3168/19;
+10 Churchill v Walton (1967) 2 AC cited in Mohit v The State (2012 SCJ 130)
+11 Rex v Brisac (1803) 4 East 164
+13.3 Having perused the out-of-court statements of the accused no.3, it is apposite to note that he knows W5 and has even met him in connection of the aluminium doors and has even requested W5 to bring the said properties to his place. The accused no.3 further admitted to having seen the aluminium doors and one of them were at his premises. The accused no.3 has merely denied being aware of whether the aluminium doors were stolen and what happened to the said doors after he declined to purchase them but he saw them with W5 near his house;
+13.4 The accused no.3, opted not to adduce any evidence and to remain silent to his own risk and peril, as he constitutionally entitled to12. However, where the evidence of the prosecution establishes a strong and unshaken prima facie case and the accused elects not to swear to his statement and expose himself to cross examination, the Court is entitled to reach to the conclusion that the evidence of the prosecution has remained unrebutted13.
+14. In light of all the above, I find that the prosecution has established a prima facie case against the accused no.3 and that the prosecution has proved its case beyond reasonable doubt against the accused parties no.1 and no.2.
+I accordingly find the accused no.1 guilty as charged under count I and the accused parties nos. 2 and 3 guilty as charged under count III.
+[Delivered by: Ms Bibi Azna BHOLAH, Temporary District Magistrate]
+[Delivered on: 27 January 2022]
+12 Fuller v R (1992) SCJ 77 13 Andoo v R (1989) MR 241
