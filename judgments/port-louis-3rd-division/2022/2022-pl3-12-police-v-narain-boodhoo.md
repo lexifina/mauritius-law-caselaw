@@ -1,0 +1,57 @@
+# Police v Narain Boodhoo
+
+- Court: Port Louis 3rd Division
+- Delivered: 2022-01-31
+- Number: 2022 PL3 12
+- Source: <https://supremecourt.govmu.org/system/files/judgment/2126033/police-v-narain-boodhoo.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/2126033>
+
+Police v Narain Boodhoo
+2022 PL3 12
+Police v Narain Boodhoo
+CN: 9154/19
+IN THE DISTRICT COURT OF PORT LOUIS (3rd Division)
+In the matter of
+Police v/s Narain Boodhoo
+Judgment
+In an information lodged against the accused, the latter stands charged with the offence of ‘‘Drug Dealing – Possession of synthetic Cannabinoids for the purpose of distribution’’ in breach of sections 30(1) (f) (ii) and 47(5) (a) of the Dangerous Drugs Act. The accused pleaded not guilty to the charge and was represented by counsel at trial stage.
+The prosecution called PS Pertaub who deposed to the effect that on the 17th of October 2016 he was escorting one prisoner by the name of Luckeenarain Boodhoo from Court to drop the latter at Melrose prison. He explained to the Court that by ‘‘Lislet Geoffroy Street Port Louis’’, he was approached by the accused who requested him to give a bag to his son, that is to the said Luckeenarain Boodhoo. Upon being informed by the officer that this was not authorised, the accused insisted for the bag to be given to his son. The
+said bag was verified on spot and 5 black parcels were found in a loaf of bread namely;
+4 black parcels each wrapped in 2 aluminium foils and 1 black parcel wrapped in one aluminium foil suspected to be drugs. Same were shown to the accused in Court and the latter admitted to have been in possession of the said drugs on the 17th of October 2016.
+The drugs were resealed in Court and marked as ‘‘exhibit 1’’.
+Under cross examination, the officer stated that the accused claimed to have bought the said bread from a shop without furnishing any precise information pertaining to the name of the shop and or the shopkeeper.
+PS Luckmun under oath conveyed to the Court that he recorded a statement from the accused after the appropriate warning and constitutional rights were explained to him.
+The statement was duly produced to the Court and marked as ‘‘Doc A’’. The value of the drugs is estimated to be Rs 8000. In his out of court statement, the accused stated to have bought bread and a ‘‘grapetiser’’ to give to his son on that material day. During the inquiry stage, upon being asked by the recording officer concerning the place where he purchased the said bread, the accused pointed out that he shall answer same in Court.
+The officer confirmed that during the investigation, the accused did not mention the name of the shop whereby he purchased the bread and as a result thereof the police was unable to carry out an inquiry upon any specific shop.
+An FSL report marked as ‘‘Doc B’’ was produced to the Court and as per the said report the drugs secured revealed the presence of synthetic cannabinoid.
+PS Pokiri, the main enquiring officer produced a further statement recorded from the accused and same was marked as ‘‘Doc C’’. He explained his attempt to find out about the source of the drugs by ‘‘Lislet Geoffroy Street’’ but same could not be established. He denied that the accused explained to the police officers that it was someone by the name of ‘‘Dario’’ who remitted him the bread to give to his son.
+The accused testified under oath and stated that the bread was remitted to him by one ‘‘Dario’’ and he was requested by the latter to deliver it to his son. He claimed to have given this version to the police at the investigation stage and further denied any knowledge of the drugs found inside the loaf of bread. Under cross examination, he conceded that he doesn’t know the said ‘‘Dario’’ personally and in his first statement tendered to the police, the details of ‘‘Dario’’ or name of the shop were not mentioned by him.
+Learned counsel for the accused submitted that the accused was not aware of the existence of the drugs in the bread and further emphasis was laid upon the version of the accused under oath to the effect that the said bread was given by one ‘‘Dario’’. The line of investigation adopted by the enquiring officer was also referred and it was contended by learned counsel that there was no reason for PS Pokiri at that material time to try establishing the source of the drugs through informers inasmuch as the name of ‘‘Dario’’ was mentioned for the first time during the proceedings.
+The relevant provision under the Dangerous Drugs Act is as follows;
+‘‘30. Drug dealing offences
+(1) Any person who unlawfully –
+…
+(f) possesses, purchases or offers to purchase any dangerous drug for the purpose of any activity in this section, shall commit an offence and shall, on conviction, be liable –
+(ii) where the offence is in respect of a dangerous drug specified in Part II of Schedule I, to a fine not exceeding one million rupees together with penal servitude for a term which shall not be less than 5 years and not more than 25 years.’’
+The elements to be proved by the prosecution are as follows namely; (i) possession of the dangerous drugs and (ii) for the purpose of distribution.
+The legal notion of ‘‘possession’’ was explained in the case of Yow Ok Cheung v The State [1997 SCJ 192] whereby the Supreme Court referred to the judgment of Director of Public Prosecutions v Brook [1974 2 AC 862] and the Judicial Committee expressed the following;
+‘‘In the ordinary use of the word ‘possession’ one has in one’s possession whatever is to one’s own knowledge, physically in one’s custody or under one’s physical control. This is obviously what was intended to be prohibited in the case of dangerous drugs.’’
+Further guidelines are derived from the case of R v Lambert [2001 UKHL 37] whereby it can be read that;
+‘‘61.… there are two elements to possession. There is the physical element, and there is the mental element. The physical element involves proof that the thing is in the custody of the defendant or subject to his control. The mental element involves proof of knowledge that the thing exists and that it is in his possession.’’
+Therefore, in the present matter ‘‘possession’’ consists of both knowledge and control including the physical custody of the said drugs.
+How does the Court assess the concept of ‘‘knowledge’’?
+In the case of The State v Kanojia Kamala Pannalal [1992 SCJ 381], the Supreme Court pointed out that, “Knowledge is of course an abstract concept which unless a person tells of what he has behind in mind can only be revealed by examining his conduct in the light of the circumstances surrounding the case.”
+Adverting to the case at hand, the prosecution witnesses have under oath coherently described the sequence of events that took place on the 17th of October 2016 and the line of inquiry that was adopted in view to establish the source of drugs. PS Pertaub has explained in a very clear manner as how the bag of the accused was searched including the discovery of the drugs inside the loaf of bread. The officers have impressed the Court as credible witnesses the moreso their versions were not materially shaken under cross examination.
+In his out of court statement and during the proceedings the accused admitted to have been in possession of the said bread for same to be remitted to his son but denied having knowledge of the drugs therein. I have also assessed the testimony and credibility of the accused who deposed under oath. The following observations have been made by the
+Court pertaining to the version of the accused. In his first out of court statement dated the 17th of October 2016, the accused stated that he bought bread and a ‘‘grapetiser’’ to give to his son and further conveyed to the recording officer that he shall state in Court the place where the bread was purchased. However, in relation to his version given under oath, the accused contended that it was someone by the name of ‘‘Dario’’ who remitted him the bread to give to his son. Further, the accused stated that he doesn’t personally know the said ‘‘Dario’’ except the fact that the latter lives in Quatre Bornes.
+PS Pertaub has highlighted to the Court how the accused insisted for the bag containing the bread to be remitted to his son though he was informed that this was not authorised.
+The officer also explained that the accused kept quiet on spot after being questioned about the discovery of the said drugs in the bread. The following extract pertaining to the evidence of the accused is of relevance which can be reproduced as follows;
+‘‘Q: what happened on that day, alleged day of incident A: someone called Dario took a bread…He gave me the bread and I asked him to open the bread Q: was the bread opened? A: I didn’t expect that there would be drugs under the curry.’’
+At a later stage during the proceedings, the accused stated that if he knew the bread contained the said drugs he would not have given it to his son. The Court is of the view that material inconsistencies have been duly noted in the out of court statement given by the accused and regarding his version in Court. These elements described above have impeached the credibility of the accused.
+For the reasons given above, there is sufficient evidence on record to establish the control and knowledge on the part of the accused over the drugs secured. I find that the element of possession has been established beyond reasonable doubt against the accused.
+Concerning the second element of the offence namely, ‘‘for the purpose of distribution’’ it is important to refer to the case of Bernard v The State [2012 SCJ 31] where it was stated that;
+‘‘… it is not necessary under a charge under section 30(f) of the Dangerous Drugs Act 2000 (possession for the purpose of any of the activities specified under the section) for the prosecution to prove that any of the intended and specified activities did actually take place. It is enough for the prosecution to adduce such facts as to show that the possession
+was for the purpose of the activities: i.e. sale, import, export, production, manufacture, extraction, preparation, transformation, distribution, brokering, delivery, transportation, cultivation etc as the case may be.’’
+Furthermore, in the case of Lobine v State [2004 SCJ 326] it was held that a Court may make proper inferences concerning the element of distribution provided that “...there were no other co-existing circumstances which could...weaken or destroy the inference that the drugs were meant to be distributed.’’ From the facts of the present matter, PS Pertaub has highlighted the circumstances in which the said drugs were secured. The police secured in a loaf of bread four black parcels each wrapped in two aluminium foils and one black parcel wrapped in one aluminium foil having an estimated value of Rs 8000. Further, there is evidence on record to the effect that the accused has admitted that the said bread was meant to be delivered to his son. On the whole, in the absence of any ‘‘other co-existing circumstances which could...weaken or destroy the inference that the drugs were meant to be distributed’’, the Court can infer that possession of the said drugs in the present matter was meant for the purpose of distribution.
+For the reasons given above, I find that the prosecution has proved all the elements of the offence beyond reasonable doubt. As such, I find the accused guilty as charged.
+Devinash Oozageer Temporary District Magistrate 31st January 2022.
