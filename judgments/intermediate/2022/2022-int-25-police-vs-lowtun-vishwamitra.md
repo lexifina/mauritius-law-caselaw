@@ -1,0 +1,40 @@
+# Police VS Lowtun Vishwamitra
+
+- Court: Intermediate
+- Delivered: 2022-01-31
+- Number: 2022 INT 25
+- Source: <https://supremecourt.govmu.org/system/files/judgment/2126079/police-vs-lowtun-vishwamitra.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/2126079>
+
+Police VS Lowtun Vishwamitra
+2022 INT 25
+CN 612/2020 In the matter of:
+IN THE INTERMEDIATE COURT OF MAURITIUS (CRIMINAL DIVISION)
+POLICE
+V/S
+LOWTUN VISHWAMITRA
+RULING
+Accused is charged under the present information with the offence of possession of articles obtained unlawfully in breach of Sections 40, 301(1) and 305(1)(b) of the Criminal Code. Accused pleaded not guilty and was represented by Me. J. Seetaram of Counsel. Me. Seetaram moved that the charge against Accused “be struck out” on the ground that the evidence secured by the Police during enquiry, that is 2 ingots of gold, will not be produced as exhibit before this Court and it will be highly prejudicial as the Accused will not benefit from a fair hearing.
+It was submitted by Mr. J. Seetaram, that in this case the charge is that of possession of articles obtained unlawfully and the information, says “two ingots weighing 27.4 and 12.3 grams melted from stolen jewels abstracted by means of larceny made by
+two individuals to prejudice of one Maya Devi Ramsahaye”. The defence was informed that the exhibit will not be produced in Count, as evidence and defence objected strongly and stated that in such circumstances in case of possession of articles obtained unlawfully it is paramount that at least the exhibit itself should be produced. i.e. the stolen property itself should be produced before the Court. The information says:
+“found to have been in his possession certain articles which have been obtained by means of a crime”
+It was submitted that regarding the information, the element that has to be proved is to have been in his possession and this is sustained by the case of Toofany. Being given the jewellery is the alleged articles which have been unlawfully obtained, it has to be produced to the Court in all fairness inasmuch as the Court has to know which case the Accused party is facing and in a case of possession of articles obtained unlawfully the article itself, whatever it may be should be put to the Accused whether these are the same articles that have been recovered or not. In the event the jewellery will not be produced as exhibit in Court, no evidence will be produced in Court. We do not know which stolen property the Accused party is faced with so which stolen property he is supposed to have stolen or not.
+Me. Seetaram referred to the case of Toofany and submitted that here the excuse and the justification is that we do not have an exhibit before this Court and such is quite a major excuse and it raises a major doubt in the mind of the Court. In a case of possession of articles obtained unlawfully, where are the exhibits? This is the point the defence is trying to make that this is the excuse, the purport of the excuse or the justification and it does raise a reasonable doubt in the mind of the Court.
+It was submitted by Ms Khodabuccus for the Prosecution that the way that the motion has been couched is devoid of merits. Defence has moved that the charge be
+struck out however, in this matter the case has already been lodged, therefore the charge cannot be struck out. It can only be dismissed for a want of prosecution or a DOP could be filed. At the best, Defence can make a submission of a no case to answer when the Prosecution has closed its case. At this stage, when the Prosecution has not even started the case it would be difficult to know as to how the Accused is going to be prejudiced. The motion of the defence is therefore premature at this stage.
+It was submitted that there is no such obligation on the Prosecution to produce the exhibit to prove its case. Therefore, producing the exhibit will not determine whether or not the Prosecution has proved its case. It is only after we have called the witnesses, we have produced the defence statement that the Court can determine whether the Prosecution has established the charge against the Accused. Hence, the motion made by the Defence at this stage is premature.
+Now, I have considered the submission of both Counsels and duly perused the authorities relied upon by both the Defence and the Prosecution in support of their arguments.
+Section 40 of the Criminal Code provides that:
+“40. Possession of property obtained unlawfully Any person who knowingly receives, in whole or in part, or who without sufficient excuse or justification, is found to have in his possession, articles carried off, abstracted or obtained by means of a crime or misdemeanour shall be deemed to be an accomplice in the crime or misdemeanour.”
+In the case of J. Nowbuth V The State 2005 SCJ 157, the appellant was charged under section 40 of the Criminal Code for “having criminally and without sufficient cause or justification found to have in their possession certain articles ..... .” In relation to the elements of the offence, it was held that:
+“In this connection, we may appropriately reproduce from the oft quoted case of Toofany v Queen [1957 MR 186] where the court has set down the elements of the offence that the prosecution is required to prove in a case of unlawful possession of stolen property.
+It is to the following effect:
+“..... To raise a prima facie case of what is called “unlawful possession” the prosecution need prove two things and two things only; that the articles had been carried off, etc., by means of a crime or misdemeanour, and that they were found in the possession of the accused. Statutory language and intention vary infinitely, but in the particular case of this section (and we speak of no other) the law does not, expressly or impliedly, put upon the prosecution a general obligation to prove mens rea; the obligation is there but the law says that prima facie it will be discharged by proving only the carrying off, etc., and the possession. The law says that once those two things have been proved there is a prima facie case and the defendant must then put forward sufficient excuse or justification. If, when the two bare elements have been proved, he fails to do so (to take the limiting case, if he remains mute) the court must convict. The burden of demonstrating that he has sufficient excuse or justification is, at that stage, upon him.” Furthermore, in Seeneevassen v Q [1974 MR 225], the court referring to the Toofany case, held that
+“As far as mens rea is concerned, all the trial court has to be satisfied about, upon a consideration of the whole evidence, including whatever justification the accused chooses to put forward, is that his possession is not bona fide.
+The possession contemplated by section 40 of the Criminal Code is not actual physical possession but sole or joint control over the stolen property as held in Ammerbeg v R
+[1981 MR 208]. (Vide also Prayag v The State [2004 SCJ 29].)”
+It follows that in order to establish a case of possession of articles obtained unlawfully, which is the case here, the Prosecution needs to prove that Accused was in possession of the articles, which were subject of a larceny. There is no burden on the Prosecution to produce the stolen property as exibit in Court. Neither the legislation nor any case law imposes such an obligation upon the Prosecution in cases of this nature.
+In the present matter, there is no evidence adduced by the Defence as to how Accused will be prejudiced should the exhibit not be produced in Court and there is nothing on record as to how Accused will not benefit from a fair hearing. The authorities produced by Me. J. Seetaram do not substantiate his contention that should the exhibit not be produced in Court, Accused will not benefit from a fair hearing.
+I find no substance in the point raised by the Defence, the motion of the Defence is accordingly set aside.
+Ruling delivered by: RANJEETA RAJKUMARSINGH, Magistrate Intermediate Court.
+Ruling delivered on: 31 st January 2022.
