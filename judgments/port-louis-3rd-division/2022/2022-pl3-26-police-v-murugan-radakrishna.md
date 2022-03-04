@@ -1,0 +1,52 @@
+# Police v Murugan Radakrishna
+
+- Court: Port Louis 3rd Division
+- Delivered: 2022-03-04
+- Number: 2022 PL3 26
+- Source: <https://supremecourt.govmu.org/system/files/judgment/2408635/police-v-murugan-radakrishna.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/2408635>
+
+Police v Murugan Radakrishna
+2022 PL3 26
+IN THE DISTRICT COURT OF PORT-LOUIS (DIVISION III)
+Cause Number: DR/S8737/2021
+In the matter of:
+POLICE v RADAKRISHNA MURUGAN
+RULING 1. The applicant, through his counsel, moved this Court to exercise its discretion for the British passport of the applicant, which is in the possession of the Passport and Immigration Office (‘PIO’) to be returned to the applicant.
+2. From the Court records, I have noted the following facts chronologically, leading to the present motion made on behalf of the applicant:
+15.11.2021 The applicant has been provisionally charged with the offence of “Giving instruction to swear a false affidavit” in breach of section 38(1) of the Criminal Code coupled with section 195 of the Courts Act.
+15.11.2021 The prosecution moved for a prohibition order (‘PO’), to which the applicant did not object and same was granted by this Court. The applicant was thereby released on bail upon furnishing a surety of Rs 150,000 and a
+recognisance of Rs 200,000 together with reporting conditions 08.12.2021 The applicant, through his counsel, has moved for a variation of his prohibition in order to travel to America on the 14th of December 2021 until the 12th of April 2022 for personal reasons by travelling through multiple entries, namely Istanbul, Frankfurt to New York and his return to Mauritius, through Europe, as per his itinerary1.
+10.12.2021 The prosecution did not object to the proposed departure of the applicant provided that the applicant complies with the conditions imposed by the Court.
+10.12.2021 The PO of the applicant was subsequently varied on the 10th of December 2021 in order to enable the applicant to travel on 14th of December 2021 until the 13th of April 2022, through multiple entries in accordance with the destinations listed on his itinerary 2on the following conditions:
+(a) that the applicant travels on a restricted passport as per itinerary; and
+(b) that the applicant furnishes a security of Rs 35,000 in cash or by cheque.
+10.12.2021 The applicant furnished the security of Rs 35,000 in cash and was warned to appear before this Court on the 14th of April 20223 07.02.2022 The applicant through his counsel moved for a variation of his PO in order to enable him to travel from the 09th of February 2022 until the 13th of April 2022 to Memphis and Tennessee through Istanbul, Frankfurt and New York 08.02.2022 The prosecution reiterated its stand to the effect that there was no objection for the applicant to travel provided that he abides by the conditions to be imposed by the Court
+3. However, counsel for the applicant highlighted to the Court that the passports of the applicant, both Mauritian and British passport are in the possession of the PIO and that
+1 Doc A 2 Doc A refers 3 CN 8737/2021
+the applicant can only travel to the American countries as per his itinerary, using his British passport and as such the motion for variation of the PO made is with respect to the British passport as the applicant has obtained his Visa to travel using his British passport bearing number 551034780.
+4. The representative of the PIO, under oath, affirmed its stand that the British passport will remain in possession of the PIO by virtue of the definition of “passport” under section 2 of the Passport Act and regulation 14 of the Passport Regulations. Counsel for the prosecution affirmed that the stand of the Office of the DPP (O’DPP) is that in view of the conditions imposed by the Court that the applicant may travel on a restricted passport and the fact that the restrictions can only be imposed on a Mauritian passport, the applicant should abide by the Court’s Order and travel on a restricted Mauritian passport and not a British passport.
+5. Counsel for the applicant further submitted that albeit the applicant has been allowed to travel to USA, it is on the basis of the terms and conditions imposed by the Government of the USA and that the British passport is the exclusive property of the Government of the UK, hence the motion is made for the Court to exercise its discretion for the British passport to be returned to the applicant.
+6. Counsel for the prosecution further reiterated its stand and submitted that:
+6.1 the PO cannot be varied in relation to the British passport;
+6.2 restrictions can only be imposed on Mauritian passports and not the British passport;
+and 6.3 the motion of the applicant is indirectly in breach of the Court’s ruling and thus should not be allowed;
+6.4 the Court has the prerogative to add other conditions to the ruling which varied the PO of the applicant; and 6.5 the applicant, being in possession of the British passport will tantamount to him travelling unrestrictedly to other countries.
+7. Having duly considered the arguments of both parties and evidence on record, I shall firstly deal with the variation of the PO of the applicant.
+Variation of the PO
+8. It is apposite to note that notwithstanding that section 15 of our Constitution guarantees the freedom of movement of all persons in Mauritius and that section 15(3) of the Constitution provides for the possibility of restricting such freedom in law where it is reasonably justifiable, notably by virtue of a PO under section 14 of the Bail Act, in the present matter, following the stand of the prosecution that there is no objection to the proposed departure of the applicant, the PO against the applicant has indeed been varied in accordance section 16 of the Bail Act, to enable the applicant to travel by his Mauritian passport on a restricted basis and upon furnishing a security of Rs35,000 which the applicant has already furnished.
+9. However, the ruling for the variation of the PO was for the period starting on the 10th of December 2021 until the 13th of April 2022 for which the applicant furnished a security of Rs 35,000. In view of the fact that (i) the applicant has willingly opted not to travel during this period and has moved the Court for another variation of PO for another timeframe, notably from the 09th of February 2022 until the 13th of April 2022, the ruling given by this Court on the 10th of December 2021 has lapsed.
+10. With respect to the second motion for the variation of the PO for the period starting on the 02nd of February 2022 until the 13th of April 2022, it is clear that the prosecution did not object on the basis that the motion variation of the PO is in relation to the Mauritian passport of the applicant. However, no ruling has been given to that effect inasmuch as Counsel for the applicant has subsequently highlighted that the said motion is with respect to the British passport of the applicant.
+11. As rightly argued by counsel for the prosecution, a variation of an order under section 14 of the Bail Act, is not in relation to a foreign passport. It is also noted that no restriction may be imposed by the authorities on the British passport of the applicant or on his foreign travel documents. Accordingly, the application for a variation of the PO from the 02nd of February 2022 until the 13th of April 2022 with respect to the British passport of the applicant, is set aside.
+British passport of the applicant
+12. I shall now deal with the motion of the applicant for the PIO to surrender his British passport which is in itself another issue at hand. In this regard I shall firstly consider the power of the PIO to withhold the British passport of the applicant.
+13. The combined effect of the regulation 14(b) of the Passport Regulations and the definition of “passport” under section 2 of the Passport Act, indeed empowers the PIO to withhold even the British passport. Accordingly, I find it pertinent to quote the following from the Supreme Court judgment of Dookhy vs Passport and Immigration Officer (1987 MR 75) which clearly stipulates that:
+“The measures taken by the police to ensure that the enquiry is concluded and that the applicant is present to face the charges that are likely to be preferred against him are two-fold, first, the withholding of the applicant's passport -at least the one that the police has been able to lay hands on - and, secondly, an objection to his departure. The first measure can be taken by virtue of regulation 14(b) of the Passport Regulations which, given the definition of passport, indeed empowers the police to withhold even the British passport. It stands to reason that the purpose of withholding a passport is to prevent a Person from leaving the country.” (emphasis added)
+14. The issue at hand is, however, not whether the PIO is entitled to withhold a British passport but whether the applicant is entitled to the return of the British passport on which no restrictions can be imposed as averred by the Passport Officer under oath.
+15. In the absence of any provisions in our law on this specific issue, coupled with the fact that the prosecution has failed to give a proper stand on the matter and to substantiate same to be it on law or on the facts of the case, save and except to state that the motion of the applicant should not be allowed and that the applicant should abide by the ruling of this Court, which in itself has lapsed, I shall refer to the jurisprudence in English law.
+16. It has been established in Re Suwalsky [1928] B & C R 142 that in the case of a British passport, the passport is “the property of the Crown” rather than the passport holder.4 It was further held that the passport holder, remaining the person entitled to possession of the passport, was entitled to the return of possession of the passport.5
+17. After having duly assessed all of the above, and keeping in mind that the British passport is the “property of the Crown” I am of the view that the PIO has no basis for not returning the British passport of the applicant who, as the passport holder, remains the person entitled to possession of the passport and is hence entitled to the return of possession of his British passport.
+[Delivered by: Ms Bibi Azna BHOLAH, Temporary District Magistrate]
+[Delivered on: 04 March 2022]
+4 Referred to in The Queen on the application of Atapattu Luyanaralalage Luck Saman Atapattu v The Secretary of State for the Home Department [2011] EWHC 1388 (Admin)
+5 Ibid
