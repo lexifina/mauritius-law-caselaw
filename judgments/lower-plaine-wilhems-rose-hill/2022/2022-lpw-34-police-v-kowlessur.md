@@ -1,0 +1,28 @@
+# POLICE V KOWLESSUR
+
+- Court: Lower Plaine Wilhems (Rose-Hill)
+- Delivered: 2022-03-04
+- Number: 2022 LPW 34
+- Source: <https://supremecourt.govmu.org/system/files/judgment/2408583/police-v-kowlessur.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/2408583>
+
+POLICE V KOWLESSUR
+2022 LPW 34
+IN THE DISTRICT COURT OF LOWER PLAINES WILHEMS
+CN: 2621/21 IN THE MATTER OF:-
+POLICE V NUHOOKOOL KOWLESSUR
+JUDGMENT The Accused stands charged with the offence exceeding speed limit (Photographic Enforcement Device) in breach of the Road Traffic Act, Road Traffic (speed) Regulations 25/2011 and GN 203/10. Accused pleaded not guilty and was unrepresented at trial stage.
+At the outset, Prosecution produced NTA certificate for motorcycle bearing registration number 4015Y and same marked as Doc A. Prosecution called witness 2 who deposed to the effect that the accused has declined to give a written statement in connection with the present case after he was duly apprised of the charge against him and informed of his constitutional rights. Under cross examination, witness 1 stated that the Accused had told him that he was not driving the said motorcycle at the material time.
+Witness 1, PC Babanah was called and he related that on 13.12.18, he was on duty at the Photographic Enforcement Unit and he processed a contravention for motorcycle bearing registration number 4015Y. The said motorcycle was on 09.12.18 exceeding the speed limit and was being ridden at 77hm/hr instead of 60 km/hr. He further explained that a notice was served on the owner, one Mr Kowlessur Nuhokool and the fine has remained unpaid. He explained that the said notice was served by registered post. He identified and produced a certified copy of the relevant Photographic Enforcement Device Notice (Doc B) and a photograph taken by the cameral located at Coromandel (Doc C). Witness 1 was not cross examined.
+Accused elected to depose under oath and denied the charge against him. He explained that at the material time he was not riding the said motorcycle. He stated that one Fazoolee Rassooly who was working at his place at that time had taken his motorcycle in his absence. He stated that he gave the said Photographic Enforcement Device Notice to the said Fazoolee Rassooly for him to pay the fine and he also mentioned that he had given the name of the rider to the Police, namely the said Fazoolee Rassooly. He was cross examined.
+I have duly assessed all the evidence on record.
+196. Non-payment under section 195
+“Where the owner or driver of a motor vehicle, as the case may be, who is served with a PEDN fails to pay the specified penalty within the specified period, he shall —
+(a) be presumed to have been the driver of the vehicle at the time of the offence; and
+(b) where criminal proceedings are instituted against him for the offence in respect of which he was served with the PEDN, be liable, on conviction, to a fine which shall not be less than twice the amount specified in the Eighth Schedule in respect of that offence.”
+In order for the presumption laid down in section 196 to apply the prosecution has to prove beyond reasonable doubt that the Accused is the owner or driver of the vehicle, that he was served with a Photographic Enforcement Device Notice and that he has failed to pay the specified penalty within the 21 days of the date of issue of the Photographic Enforcement Device Notice. It is only upon proving the above elements beyond reasonable doubt that the Accused will be presumed to have been the driver of the vehicle at the material date and time of the offence.
+It is not being disputed that there was a Photographic Enforcement Device Notice issued to the owner of motorcycle bearing registration number 4015Y. It is also not being disputed that the said motorcycle was exceeding the speed limit on the 09.12.18.
+Accused also admitted having received the said Photographic Enforcement Device notice. However, the Accused has made it a live issue in Court and at enquiry stage that he was not riding the said motorcycle at the material time. This was confirmed by witness 2 who stated in Court that when he had interviewed the Accused and requested him to give a written statement, the latter had stated to him that he was not the one riding the said motorcycle at the material time and as mentioned by the Accused under oath, he even gave to the Police the name of the one who was riding the said motorcycle at the material time.
+True it is that the Accused did not fill part B of the Photographic Enforcement Device Notice to mention that he was not the rider at the material time and when the Accused was confronted with same under cross examination, he replied that he gave the Photographic Enforcement Device Notice to the said Rassooly for him to pay the fine. I take note that the Accused is an old person and is a pensioner. It would appear that he was genuinely confused as to the procedure to follow as far as part B of the Photographic Enforcement Device Notice is concerned. I had the opportunity to see the demeanour and hear the deposition of the Accused in Court. I have no difficulty in believing the version of the Accused. I also note that the Police chose not enquire further into the matter when the Accused had at enquiry stage provided the name of the rider at the material time. I find that the Accused has successfully rebutted any presumption that he was the rider at the time of the commission of the said offence.
+In the light of the above, I find that this is a fit and proper case to grant the Accused the benefit of the doubt and I therefore dismiss the present charge against the Accused.
+P. VEERABADRAN- MUDALIAR Ag. District Magistrate 04 MARCH 2022
