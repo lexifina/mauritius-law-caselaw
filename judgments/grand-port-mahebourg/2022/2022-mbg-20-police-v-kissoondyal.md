@@ -1,0 +1,38 @@
+# POLICE V KISSOONDYAL
+
+- Court: Grand-Port (Mahebourg)
+- Delivered: 2022-03-08
+- Number: 2022 MBG 20
+- Source: <https://supremecourt.govmu.org/system/files/judgment/2443107/police-v-kissoondyal.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/2443107>
+
+POLICE V KISSOONDYAL
+2022 MBG 20
+CN: 5724/19
+THE DISTRICT COURT OF GRAND PORT
+IN THE MATTER OF:-
+POLICE V KRISHAN KISSOONDYAL
+JUDGMENT The Accused is being prosecuted under count I for the offence of failing to provide a specimen of breath for a breath test, under count II for failing to provide specimen of blood or urine for analysis and under count III for being in charge of motor vehicle with alcohol concentration above prescribed limit in breach of sections 123 F, 123 G and 123 H of the Road Traffic Act. Accused pleaded not guilty to all counts and was unrepresented at the beginning of the trial but at some point during the trial, Accused was represented by Counsel.
+At the outset Prosecution produced NTA certificate for vehicle 2699 SP 96 which was marked as Doc A and a statement recorded from the Accused which was marked Doc B.
+Prosecution then called witness 4, Inspector Sookun, who stated that on 25.10.16, he saw a car which had stopped on the main road in L’Escalier and he saw someone getting out of the car from the driver’s side. The said person was unable to stand up or speak properly.
+Witness 4 identified the Accused as being the person he saw on the material day. He also
+noticed that the Accused was under the influence of alcohol. The witness was cross examined. He confirmed that the car engine was off and the headlights were on.
+Witness 1 PC Bholla deposed and explained that following a request from witness 4, he attended to the present case. Once he was near Omnicane in L’Escalier he saw a person sitting near a car. He identified the Accused as being the said person. He noticed the Accused was under influence of alcohol and he was unable to stand or talk. The Accused was brought to the Police station. The accused was informed of his rights and was requested to do a preliminary breath test which he refused. The Accused was then requested to give a specimen of blood or urine and the Accused refused to provide same. The Accused was informed that his refusal to provide a specimen of breath, urine or blood amounts to an offence. He was further informed that if he refuses to provide a specimen of breath, blood or urine, same can be used as evidence that he was in charge of a vehicle whilst being under the influence of alcohol. The witness was cross examined.
+Upon being informed of his constitutional rights, Accused elected to remain silent. A witness was then called on behalf of the Accused. The witness stated that Accused his cousin and he was the one driving the car at the material time. The said car broke down and he left the car with the Accused to go and seek help. When he came back, Police had already brought the Accused and the car to the Police station. He was cross examined.
+I have duly assessed all the evidence on record and submission of Defence Counsel.
+Section 123 G (2) (a) (ii) of the Road Traffic Act provides as follows:
+(ii) A person who, without reasonable excuse, fails to provide a specimen of his breath for a breath test following a requirement under subsection (1)(b) to (f), shall commit an offence and shall, on conviction, be liable to a fine of not less than 20,000 rupees nor more than 25,000 rupees.
+Sections 123 H (4) and (5) of the Road Traffic Act provides as follows:
+(4) A person who, without reasonable excuse, fails to provide a specimen when required to do so in pursuance of this section shall commit an offence.
+(5) A police officer shall, on requiring any person to provide a specimen for a laboratory test warn him that a failure, without any excuse to provide it may render him liable to prosecution and may be used against him as evidence.
+It is not being disputed that the alleged offences occurred on a road and that the Accused was in charge of a motor vehicle. I note that in Accused’s out of court statement or in the
+testimony of the witness called on behalf of the Accused, it was a live issue that the Accused was not driving at the material time. I bear in mind that the Information before this Court speaks of the Accused being in charge of a motor vehicle. Now the questions that arise are whether the Accused has failed to provide a specimen of breath, urine or blood without a reasonable excuse and whether the presumption created by section 123 H (6) of the Road Traffic Act would apply in the present case. It is the contention of Counsel for the Accused that the mandatory warning provided by the law has not been administered to the Accused.
+Sections 123 G (2) and 123 H (5) of the Road Traffic Act are similar in as much as they both read as follows: “A person who, without reasonable excuse, fails to provide a specimen of...” It is therefore incumbent on the Police to give a warning to the Accused when he is required to provide a specimen of breath, blood or urine for analysis. The warning has to be to the effect that if the Accused refuses to provide specimen of breath, blood or urine without reasonable excuse, he may be prosecuted for same.
+Section 123 H (6) (a) of the Road Traffic Act provides as follows:
+(6) (a) In a prosecution under section 123D or 123F of this Act, a refusal without reasonable excuse by a person to submit himself to a breath test or to give a specimen of his blood or specimens of his urine when required to do so in pursuance of this section shall be held against him as prima facie evidence that at the material time the proportion of alcohol in his blood exceeded the prescribed limits.
+(b) Paragraph (a) shall not apply where the person has not been warned by a police officer in accordance with subsection (5).
+Section 123 H 6 (a) of the Road Traffic Act creates a presumption on which the prosecution can rely only if a warning as per section 123 H (5) of the Road Traffic Act is administered to the Accused. I refer to the case of Luximon v State [2012] SCJ 276 in which the relevant principles as regards the mandatory warning under section 123 H (5) are set out. I bear in mind that the legislator intended to give to the Accused the opportunity to put across a reasonable excuse which could justify his refusal to provide a specimen of breath, blood or urine and there would be a legal burden on the Accused to adduce sufficient evidence to prove same. The mandatory warning would only be a valid one if the Accused is properly informed that should he refuse to provide a specimen of breath, blood or urine without a reasonable excuse, he will be liable to prosecution and his refusal can be used as evidence against him.
+In the present case, at no point in time did witness 1 use the terms ‘reasonable excuse’ or any other words which would give to the Accused the opportunity to give a valid reason to justify why he could not provide a specimen of breath, blood or urine. Therefore, it is clear from the evidence on record that the proper warning, as provided by section 123H(5) of
+the Road Traffic Act, was not given to the Accused in as much as the latter was not given the opportunity to put forward a reasonable excuse. In these circumstances, I find that no conviction can ensue under sections 123G and 123H of the Road Traffic Act and the prosecution cannot rely on the presumption created by section 123H (6) of the Road Traffic Act. I therefore find that the Prosecution has failed to prove its case beyond reasonable doubt.
+In the light of the above, I dismiss count I, II and III against the Accused.
+P. VEERABADRAN- MUDALIAR Ag. District Magistrate 08 MARCH 2022
