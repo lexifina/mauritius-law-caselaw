@@ -1,0 +1,26 @@
+# Police v. Quan Lin
+
+- Court: Intermediate
+- Delivered: 2022-03-31
+- Number: 2022 INT 84
+- Source: <https://supremecourt.govmu.org/system/files/judgment/2681595/police-v-quan-lin.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/2681595>
+
+Police v. Quan Lin
+2022 INT 84
+IN THE INTERMEDIATE COURT OF MAURITIUS
+CN: - 421/2018 In the matter of: -
+Police v.
+Quan Lin JUDGMENT
+Accused stands charged with the offence of wilfully and unlawfully using a firearm with intent to intimidate another person in breach of section 37 (1) of the Firearm Act. Accused pleaded not guilty and was represented by counsel.
+It is the case for the prosecution that on 22 March 2016 at 10 00 hrs, the declarant was on duty at Le Bocage International School, where he works as Security Manager, when there occurred an incident. He explained that there was a parents’ conference at the school and he was talking to Mr Amolo, who also works at the school as head librarian, when he felt a hand on his shoulder. When he turned around, he saw a Chinese man, whom he identified as accused. He was acquainted with the accused; whose children attended Le Bocage International School. He stated that he had never encountered any problems with the accused but that on two occasions he had escorted the accused out because he had come to see the headmaster without taking an appointment. The accused took out a black firearm from his trouser pocket and with the other hand took out a bullet from the other trouser pocket. As the declarant was not impressed, the accused then uttered the following words: “Si sa rentre dans to les corps lerla to pou conner to pu senti”. The declarant stated that he then felt scared. He emailed the management of the school to inform it of the incident and reported the case to the police on the next day.
+In cross examination, the declarant denied that he had levelled a false charge and he further denied that the accused had only showed him his fingers shaped in the form of a gun.
+Learned counsel for the accused submitted that the accused should be given the benefit of the doubt because, firstly, there is a discrepancy in the evidence of the prosecution as to whether the gun was old or new, secondly, there is a contradiction in the evidence of the declarant and Mr Amolo as to whether Mr Jenkins was present and thirdly, the declarant did not report the case immediately and instead according to him, made up a story with the management of the school. It was also submitted that the version of accused remained unshaken.
+I have considered the evidence adduced as well as the demeanour of the respective witnesses and I am satisfied that the prosecution has proved its case beyond reasonable doubt. Firstly, I have carefully considered the testimony of the declarant in court and I find him to have been a reliable witness inasmuch as he deposed consistently and withstood the test of cross examination. I have taken note of the contents of the FSL report which refers to the gun as old and rusty and the version of the declarant in his statement to the police referring to the gun as a new gun as well as the explanations of the declarant in cross examination that there were lights but maintaining that he saw a gun and am satisfied beyond reasonable doubt that the declarant saw the accused pull out a gun on the material day.
+Secondly, I find that the version of the declarant was corroborated by the version of Mr Amolo on the material aspects. In particular, both the declarant and Mr Amolo maintained in cross examination that they saw the accused take out a gun as well as a bullet from the pockets of his trousers. I have taken into consideration the contradiction in the version of the two witnesses as to whether Mr Jenkins was present but find same not to materially undermine the version of the two witnesses on the material part of the alleged incident. Furthermore, there is no evidence on record to suggest that Mr Amolo was a “temoin de complaisance”. In fact, Mr Amolo, maintained in cross examination, that the declarant was a colleague and that he had deposed as to what he had witnessed on the material day.
+I have also given due consideration to the submission of learned counsel that the fact that the declarant did not report the matter immediately, showed that the declarant made up his version with the help of the management of the school and I do not find same to have been substantiated. The declarant reported the matter on the following day and I find his explanations as why he did so to be reasonable. Furthermore, no evidence was adduced to support the version that the management of the school was involved in helping the declarant concoct a false allegation.
+Now, accused deposed under oath and his sworn version is that he had an argument with the declarant in the course of which he showed his right hand in the shape of a gun to the declarant. For the reasons, highlighted above and after having considered the versions of the witnesses, I do not believe the version of the accused and prefer the version of the declarant.
+For all these reasons, I find that the prosecution has proved its case beyond reasonable doubt and I find the accused guilty as charged.
+S Chui Gunness
+[Judgment delivered by S Chui Gunness (Mrs) Intermediate Court Magistrate]
+[Judgment delivered on 31st March 2022]
