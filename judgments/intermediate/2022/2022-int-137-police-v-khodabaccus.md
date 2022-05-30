@@ -1,0 +1,35 @@
+# Police v Khodabaccus
+
+- Court: Intermediate
+- Delivered: 2022-05-30
+- Number: 2022 INT 137
+- Source: <https://supremecourt.govmu.org/system/files/judgment/3276911/police-v-khodabaccus.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/3276911>
+
+Police v Khodabaccus
+2022 INT 137
+Cause No. 619/19 IN THE INTERMEDIATE COURT OF MAURITIUS (CRIMINAL DIVISION)
+In the matter of:-
+Police v Bibi Schenaz Khodabaccus Judgment Accused is charged for the offences of “Drug Dealing: Importation of Dangerous Drug (Tramadol)” in breach of section 30(1)(b)(i) and section 47(5)(a) of the Dangerous Drugs Act (count 1), “Drug Dealing: Importation of Dangerous Drug (Codeine)” in breach of section 26(1) and section 45(5)(1)(a)(2) of the Dangerous Drugs Act (count 2) and “Drug Dealing: Importation of Dangerous Drug (Morphine)” in breach of section 30(1)(b)(i) and section 47(5)(a) of the Dangerous Drugs Act (counts 3). Accused pleaded not guilty to the 3 counts in the information and was represented by counsel at the trial.
+Analysis of the evidence on record The Prosecution produced a FSL report prepared by witness no.5 which was marked as Document A and an addendum which was marked as Document A1. According to the report, the analysis of the substances examined revealed the presence of Tramadol, Codeine and Morphine.
+According to Documents B, B1 and C emanating from the Ministry of Health and Quality of Life, Accused was not authorised to deal or import these substances.
+Witness no.3 stated that on the 11th June 2017, Accused was on a wheel chair and she entered the Red Channel. Accused was in possession of 3 luggage and he examined them. Accused told him that she had nothing to declare and she replied that she had nothing with the exception of medicines. He stated that there were pills listed on the list of prohibited goods in her possession. The pills were in an unregistered shoulder bag. There were 362 pills which were in boxes. The pills were Tramadol, Codeine and Morphine. Accused gave him 3 medical prescriptions which were not on her name. The 3 prescriptions were under the name of her niece who resides in France. Accused told them that the tablets of pills are for her niece’s father.
+Whilst being cautioned Accused told them that the pills were for her brother and that her niece gave them to her. The pills were secured and sealed in presence of witness no.2, witness no.3. The witness was not cross examined by defence counsel.
+Witness no.1 stated that he recorded the 3 defence statements form Accused which he produced to court and were marked as Documents E, E1 and E2. He stated that the value of the drugs were Rs 27150. He was not cross examined by Defence Counsel.
+The defence did not adduce any evidence as it was entitled to.
+Conclusion I have given due consideration to the facts and circumstances of the case.
+From the evidence on record i.e. from witness no.3, Accused was found in possession of 362 pills which she brought from France.
+In the present matter Accused stated in her unsworn out of court statement (see Document E) that she was remitted the pills by her niece one Wayeda Dusmohamed who gave them to her for her father Reshad Dusmohamud. According to her the medicine was for the treatment of diabetes and pain. She did not know the content of these medicines. She agreed to the fact that the pills were in her possession. She produced the 3 prescriptions that her niece gave her and they were under the name of Bibi Dusmohamud. When being cautioned under the charge of importation of dangerous drugs, Accused replied that the pills were remitted to her by her niece who resides in France for her father. She stated that her niece who prepared her luggage and who put the pills in a black bag. She stated that she trusted her niece. She stated that it is in Mauritius that she took cognizance that the prescriptions were on her niece’s name. She denied the fact that she imported dangerous drugs. A search was effected at her premises and nothing incriminating was found. In Document E1, Accused stated that she was unaware of the content of the pills. For her the pills were for the treatment of diabetes and pain.
+The Supreme Court in the case of Regina v Kunnath 1989 SCJ 288, referring to Archbold Criminal Pleading and Practice, 43rdEd., para. 22-12b and 22-12c, stated that “Mere detention without knowledge of the contents or nature of the object or substance does not necessarily amount to possession and everything depends on the circumstances of the case.” (emphasis added)
+In the case of Hussain Shaik v The State 1994 SCJ 233, the Court of Criminal Appeal went further and stated “the onus is on the prosecution to show that the persons charged are not only in possession of the container but also if its contents, and hence that they knew what the contents were.”
+Moreover, the Court of Criminal Appeal in the case of Rossan v The State 2015 SCJ 454, after it referred to the case of State v Dalziel 2007 SCJ 330, State v Ali Shaik 1998 SCJ 145 and Warner v Metropolitan Police Commissioner (1962) 2 ALL ER 356– stated that
+“Indeed, to establish a prima facie case of possession in “container cases”, the prosecution has to prove that –
+(a)the container and its contents were under the physical control of the accused;
+(b)the accused knew that there was something in the container;
+(c)the contents turned out to be dangerous drugs; and
+(d)the “mode and events” by which the accused obtained custody of the container and its contents are such that it can be inferred that he has, or ought to have imputed to him, the intention to possess, or knowledge that he does possess, what is in fact a prohibited substance. It is not necessary for the prosecution to prove that the accused knew that the contents were actually drugs.”
+True it is that that the pills were under the physical control of Accused and that the pills were dangerous drugs. However, from the facts and circumstances of the case, there are doubts whether Accused had the required knowledge that the pills were dangerous drugs. She maintained all along in her defence statements (see Documents E, E1 and E2), that the pills according to her were for the treatment of diabetes and pain. The more so, Accused stated that she attended school up standard 6 and she cannot read and write properly. This raises doubts in the prosecution’s case that Accused had the required knowledge that the pills were dangerous drugs. As enunciated in Gros Coissy v The State 2015 v SCJ 420 “whilst the evidence could have raised suspicion as against the Accused, it fell short of proving the guilt of the Accused beyond reasonable doubt,”
+In light of the above, this court finds that the Prosecution has not been able to prove its case beyond reasonable doubts. Accused is given the benefit of the doubts. Count 1, count 2 and count 3 are dismissed.
+Prohibition order to lapse after delay of Appeal.
+Exhibit I to be forfeited.
+Yorgesh BHOOKHUN Magistrate, Intermediate Court (Criminal Division), This 30th May 2022
