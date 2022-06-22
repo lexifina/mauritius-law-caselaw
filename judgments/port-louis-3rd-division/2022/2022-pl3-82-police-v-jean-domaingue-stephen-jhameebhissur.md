@@ -1,0 +1,48 @@
+# Police v Jean Domaingue Stephen Jhameebhissur
+
+- Court: Port Louis 3rd Division
+- Delivered: 2022-06-22
+- Number: 2022 PL3 82
+- Source: <https://supremecourt.govmu.org/system/files/judgment/3498203/police-v-jean-domaingue-stephen-jhameebhissur.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/3498203>
+
+Police v Jean Domaingue Stephen Jhameebhissur
+2022 PL3 82
+IN THE DISTRICT COURT OF PORT-LOUIS (DIVISION III)
+Cause Number: DR/S3393/2021 In the matter of:
+POLICE v/s JEAN DOMAINGUE STEPHEN JHABEEMISSUR JUDGMENT 1. The accused stands charged under two counts of the information, namely under count I, for the offence of “Larceny on public road”, in breach of sections 301(1) and 305(1)(e) of the Criminal Code and under count II, for the offence of “Possession of an article obtained by means of a crime” in breach of sections 40, 301(1) and 305(1)(e) of the Criminal Code.
+2. The case for the prosecution is that on the 27th of August 2020 at Royal Road, La Tour Koenig near the main gate of La Tour Koenig Shopping Complex, the accused, whilst being on a public road at the aforesaid place, criminally and fraudulently abstracted an article not belonging to himself, notably a sum of Rs200 belonging to one Kenny Wong Kwet Kim Ah-Sian, hereinafter referred to as the complainant.
+3. It is also the case for the prosecution that the accused was criminally and without sufficient excuse or justification, found to have in his possession, the said article which had been obtained by means of a crime to the prejudice of the complainant.
+4. The accused pleaded not guilty to the charges and was not legally represented during the proceedings which were conducted in Creole.
+5. The case for the prosecution was supported by the testimony of the witness no.1, PC 2679 Dooky (‘W1’) who recorded and produced the two out-of-court statements of the accused1 on the 31st of August 2020.
+6. The prosecution further relied upon the testimony of the witness no.2, PC 9632 Pragass Roy (‘W2’) who explained under oath that he went to examine the premises of the present case accompanied by the complainant who was a minor at that time with his mother.W2 explained that the complainant indicated the locus of the incident but the money was not retrieved.
+7. The witness no.3, PC 4215 Lindor, (‘W3’) further deponed to the effect that on the 27th of August 2020 at 15.00hrs after the declarant lodged a complaint against the accused, the accused was arrested and a search was performed on the accused with his consent after he was brought to the police station. W3 claims that a Rs 100 bank note was found on the accused to which he stated that the money belongs to him. The bank note was produced during the proceedings.2
+8. With regard to the arrest of the accused, the witness no.4, PC 9953 Labonté (‘W4’)
+further explained that following a request from the complainant, he went to the Commercial Center of La Tour Koenig and saw the accused on the said premises with a Rs100 bank note. When the accused was questioned, he replied that he was going to return the money to the complainant. The bank note was secured and produced by W4 in Court.3
+9. The case for the prosecution however rests essentially on the evidence of the complainant, whose version in a nutshell is to the effect that on the material date when after his working hours, he was at the Ceriden Commercial Center of La Tour Koenig
+1 Doc A and Doc A1 refer 2 Exhibit 1 3 Exhibit 2
+and was about to buy food when the accused took the two hundred rupees bank notes which were in his right hand and told him to leave. The complainant claimed that when he asked the accused to return his money, the accused tried to fight with him, following which he went to the police station to report the accused. The complainant further explained that the money was his salary and affirmed that he does not owe money to the accused who tried to steal money from him once before when he was still a minor. At that time, he had reported the matter to the police in presence of his mother.
+10. On the other hand, the accused, after having been explained of his constitutional rights and options, the accused denied the charges under oath and averred that the complainant owes him money, as a result of which, on the material date, he asked the complainant for money which he gave to the accused who took the money. The accused denied having snatched the money from the complainant. The accused was duly crossexamined.
+11. I have duly assessed the evidence on record and the demeanour of the parties during the trial.
+12. It is not disputed that the accused met the complainant on the material date and at the material time and that the alleged offence occurred at the Commercial Center of La Tour Koenig, which is a public area.
+13. I shall firstly consider the charge under count I. In accordance with the wording of section 301(1) of the Criminal, the prosecution bears the legal burden to prove (i) an act of abstraction; (ii) of an article; (iii) not belonging to the accused.
+14. As such, find the following extract pertinent wherein it is noted that:
+« Une soustraction c'est donc, tout à la fois, une appréhension et un enlèvement. Aussi la Cour de cassation décide “qu'il ne peut y avoir lieu à l'application des lois pénales sur le vol, qu'autant que la chose enlevée à autrui a été soustraite, c'est-à-dire appréhendée contre le gré du
+propriétaire”; que “le vol consiste à soustraire frauduleusement la chosed'autrui; d'où il suit qu'il n'y a vol, dans le sens de la loi, que lorsque la chose, objet du délit, passe de la possession du légitime détenteur dans celle de l'auteur du délit à l'insu et contre le gré du premier; pour soustraire, il faut prendre, enlever, ravir. »
+15. It has also been established that the elements of abstraction and the intent to appropriate must be concomitant4.
+16. Now, I shall refer to the notes 45 to 59 of Garçon's Code Pénal Annoté5 which provides that « […] La notion de la soustraction est tout entière dans ces principes, et le professeur Garçon pouvait maintenant la définier avec une précision et une rigueur juridiques. C’est la prise de possession à l’insu et contre le gré du propriétaire ou précédent possesseur ; c’est l’usurpation, invito domino, de la véritable possession dans ses deux éléments simultanés et concomitants du corpus et de l’animus. » In Garraud, Droit Pénal Français6 it is further explained that “[…] Une soustraction c’est donc, tout à la fois, une appréhension et un enlèvement… »
+17. On the basis of the above principles and the evidence laid before this Court, I have taken note of the following:
+17.1 The charges under counts I and II of the information relate to the sum of Rs 200, which the complainant has explained under oath that the accused, whom he positively identified during the trial, took the amount of Rs 200 which were in two Rs 100 bank notes from his right hand;
+17.2 W3 and W4 have secured the Rs 100 bank notes from the accused on the material date after the offence and this shows that there has been abstraction of a property by the accused;
+4 Rima v The Queen and Anor (1975) MR 128 5 Referred to in Teeluck v The State (1986) MR 84 6 3rd edition, volume 6, paragraph 2373 at page 105 referred to in Teeluck v The State (1986) MR 84
+17.3 W1, W2, W3 and W4 have further explained in a clear and coherent manner, the circumstances which have led to the arrest of the accused and their version, which supports the testimony of the complainant, have not been challenged or rebutted by the complainant. Hence, I have no hesitation in finding them as being witnesses of truth;
+17.4 The contents of the out-of-court statement of the accused, produced by W1 shows that the accused has admitted that he snatched the money of the complainant and left and reads as follows:
+« […] et mo fine rasse sa cash la dans so la main et mo fine aller… »7. In addition, the contents of the out-of-court statement have not been challenged nor rebutted by the accused during the trial.
+17.5 During his cross-examination, the accused admitted that he took the money from the complainant, albeit the reason being that he had no money at that time and that the complainant owes him money. Moreover, no evidence has been provided by the accused to sustain his averments during the trial;
+18. As such, it is clear that there has been no “enlèvement” and “soustraction” which tantamount to the abstraction of an article not belonging to the accused. I therefore found that the sum of Rs 200 has been carried away by means of a crime, notably larceny, so that the prosecution has proved the element of the offence under count I against the accused beyond reasonable doubt.
+19. With regard to count II, it is the settled principle in law that in order to raise a prima facie case of “unlawful possession”, the prosecution needs to prove that the articles had been carried off by means of a crime or misdemeanour and that they were found in possession of the accused8
+7 Doc A page 19 8 Nowbuth v State (2005 SCJ 157) quoted in Toofany v Queen (1957 MR 186)
+20. I have applied the rationale in the case at hand and I find that the evidence shows that the money of the complainant was carried off by means of a crime and that same was found in the possession of the accused. In the circumstances I am of the view that the prosecution has established the elements of the count II quad the accused.
+21. In light of the above, I am of the view that the prosecution has proved its case against the accused beyond reasonable doubt. I accordingly find the accused guilty as charged under both counts.
+[Delivered by: Bibi Azna BHOLAH (Ms) Temporary District Magistrate]
+[Delivered on: 22 June 2022]
