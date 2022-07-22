@@ -1,0 +1,51 @@
+# POLICE V GOURY
+
+- Court: Lower Plaine Wilhems (Rose-Hill)
+- Delivered: 2022-07-22
+- Number: 2022 LPW 101
+- Source: <https://supremecourt.govmu.org/system/files/judgment/4056571/police-v-goury.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/4056571>
+
+POLICE V GOURY
+2022 LPW 101
+IN THE DISTRICT COURT OF LOWER PLAINES WILHEMS-ROSE HILL
+CN: 7645/21 IN THE MATTER OF: -
+POLICE V BINAYE KUMAR GOURY
+JUDGMENT The Accused stands charged with the offence of Driving without due care and attention in breach of section 123 C (1) (a) and section 52 of the Road Traffic Act. The Accused pleaded not guilty and was represented by Counsel at trial stage.
+In support of its case, the prosecution produced NTA certificates of the Accused’s car and of the motorcycle of witness 3, one road accident report, one rough sketch of the locus and the out of court statements of the Accused
+Ps Khooduruth (witness 1) was the first witness called on behalf of the Prosecution. He deposed to the effect that on the 07.04.19, he went on the locus following accident which occurred on the 02.04.19 involving Accused’s car and the motorcycle of witness 3. He took notes and measurements in the presence of the Accused and witness 3. The following were borne out during cross examination:
+-
+On the day of the accident witness 1 was not the police officer who went on the locus, -
+No alcotest was performed on the Accused and witness 3, -
+The spot where the accident occurred is usually crowded, -
+No independent witness came forward during the enquiry, -
+There were no brake marks on the spot, -
+That the car of the Accused was still on St Jean Road when the accident occurred as shown on the rough sketch produced in Court (Doc A),
+-
+Witness 3 was coming from St Jean and going towards La Louise, -
+The vehicles coming from La Louise have to ascertain that there are no incoming vehicles from St Jean before they turn into Sir William Newton Street.
+Prosecution then called witness 3, who explained that on the 02.04.19, he was driving along St Jean Road and he was going towards La Louise. Near Quatre Bornes market fair, as traffic lights were green, he continued his way along St Jean Road. At some point in time, Accused’s car coming from the other direction came on the lane where witness 3 was and hit against the latter’s motorcycle. Witness 3 was injured and his motorcycle was damaged. The Witness was duly cross examined.
+The Accused deposed under oath and confirmed that the content of his out of court statements are correct. He then explained that on the material day he was driving along St Jean Road and he was coming from La Louise. At some point in time when he was about to turn right on Sir William Newton Street, all of a sudden, the motorcycle ridden by witness 3 hit against his car. The Accused produced two photographs taken by him on the day of the accident. The Accused was cross examined.
+I have duly assessed all the evidence on record and submissions of Counsel.
+Section 123C of the Road Traffic Act provides-
+“(1) Any person who drives a motor vehicle on a road or other public place –
+(a) without due care and attention; or
+(b) without reasonable consideration for other persons using the road or public place,
+shall commit an offence…”
+The Court must determine whether the Accused departed from the standard of a reasonable, prudent and competent driver.
+In Wilkinson’s Road Traffic Offences 11th Edition at page 257, “careless driving” was described as follows:
+“…may be said to mean departing from the standard of driving which would be exercised by a reasonable, prudent, competent driver in all circumstances of the particular case. It follows that a person who drives without reasonable consideration for other road users can be convicted of driving without due care and attention”
+The test to be applied is to see whether the Accused fell below the standard of a prudent, competent and reasonable driver taking into account all the circumstances of
+the case. I bear in mind that each case has to be decided on its own facts and circumstances. The prosecution has to prove its case beyond reasonable doubt that the Accused has departed from the standard of care and skill that would have been exercised by a reasonable, prudent and competent driver. That is, the driver must have
+“failed to do any act or all the acts which a normally prudent driver would have done and which act or omission caused the accident” – Hossenally v The State (2001) SCJ 221.
+I deem it fit to refer to the case of Chaddee V The State (2011) SCJ 149 as follows:
+“On a charge of imprudence, the focus should not be on the choice of versions between that of the prosecution and the defence but whether objectively speaking the driver in question may be stated to have driven his motor vehicle with the standard required in the given conditions of light, weather, time and traffic as revealed generally by the particular facts and circumstances of the case of which the trial court is the sovereign judge. The test is an objective one as decided in McCrone v Riding [1938] 1 All ER 157. What the prosecution have to prove is “that the defendant has departed from the standard of a reasonable, prudent and competent driver in all the circumstances of the case.” (see also Walker v Talhurst [1976] 1 RTR 513; R v Lawrence 1981 RTR 217; Marot v R
+[1990 SCJ 17]; Ramloll v R [1990 SCJ 237]; Affoque v State [2005 SCJ 108]”
+It is not disputed that an accident occurred on the 02.04.19 involving a motorcycle ridden by witness 3 and a car driven by the Accused. The said accident occurred whilst witness 3 was riding his motorcycle along St jean road and the Accused was trying to turn into Sir William Newton Street. As per Document A, namely a rough sketch of the locus, produced in Court, the point of impact shown by both drivers is found on St Jean Road and same was confirmed in Court by witness 1 and witness 3. The Road accident report produced in Court (Doc D) shows that the damages of the car of the Accused are found in the front bumper, the radiator grill, bonnet dented, scratch marks in front part of the car and the registration plate is dented. The damages mentioned in Doc D are confirmed by the photographs produced by the Accused, namely Doc E and E1. The report also elaborates on the damages sustained by the damages of the motorcycle of witness 3.
+The version of witness 3 is that the accident occurred when Accused’s car all of a sudden came in front of him on the left side lane where witness 3 was riding his motorcycle. As per Doc A, the point of impact is found on the left side lane when the Accused’s car should have been on the other lane given that the Accused was going towards St Jean and coming from La Louise. I further note that the said point of impact was shown to the Police by both witness 3 and the Accused. Doc D also confirms the version of witness 3 since the damages mentioned in the said report are found on the front part of the Accused’s car. After having heard witness 3 depose in Court and seen his demeanour, I find that he deposed in a clear and straight forward manner. He precisely explained the circumstances in which the present accident occurred. The version of witness 3 tallies with the real evidence produced in Court. Moreover, I find that
+witness 3 stood the test of cross examination. He confidently answered all questions put to him and denied that he was riding at a high speed on the material day, the more so that St Jean Road is a busy road and it is not possible to ride fast on that road. Witness 3 also denied that he was the one who was imprudent.
+As far as the testimony of the Accused is concerned, this Court had difficulties to follow the version of the Accused as far as the circumstances of the accident are concerned.
+The latter could not give a clear account of what happened on the material day. He was at times speculating on what could have been the circumstances which led to the accident and gave different possibilities of how the accident occurred. He stated that he was about to turn into Sir William Newton Street when all of a sudden the motorcycle of witness 3 hit against his car. He further explained that he did not see any vehicle coming from the opposite direction when he was about to turn right onto Sir William Newton Street. He stated that either traffic lights were red on the opposite direction but still witness 3 continued his way ahead or witness 3 was coming too fast. He then stated that another option would be that the traffic lights were green for witness 3 but he was coming very fast. In his opinion, it was witness 3 who was imprudent as he should have seen the Accused’s car turning right and should have been able to avoid the accident.
+As per the version of the Accused, he was already turning into Sir William Newton street when the accident occurred. I note that as per Doc A, the point of impact shown by both the Accused and witness 3 is found on St Jean Road. Same was confirmed under oath by witness 1 and witness 3. If the Court was to believe the version of the Accused, namely that it was whilst turning into Sir William Newton Street that the accident occurred, then the damages on the car of the Accused would have been on the nearside instead of the front of the car. As per Doc D, most of the damages on the Accused’s car are found at the front of the car. The damages found on the car of the Accused seem to confirm the version of witness 3, namely that his motorcycle hit against the front part of the Accused’s car as the latter suddenly came in his lane in front of his motorcycle. This Court finds it hard to believe the version of the Accused, the more so that the Accused deposed in a confusing manner. The version of Witness 3 tallies with the real evidence on record and moreover witness 3 was very clear and precise in his testimony.
+In view of the evidence on record, I find that the Accused did depart from the standard of a prudent and reasonable driver as he did not ensure that the road was clear before turning right, thus causing the accident. I find that the Prosecution has proved its case beyond reasonable doubt and I accordingly find the Accused guilty as charged.
+P. VEERABADRAN- MUDALIAR Ag. District Magistrate 22 JULY 2022
