@@ -1,0 +1,49 @@
+# Pce vs Oodhub
+
+- Court: Port Louis 3rd Division
+- Delivered: 2022-08-05
+- Number: 2022 PL3 110
+- Source: <https://supremecourt.govmu.org/system/files/judgment/3900771/pce-vs-oodhub.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/3900771>
+
+Pce vs Oodhub
+2022 PL3 110
+IN THE DISTRICT COURT OF PORT LOUIS (DIVISION III)
+In the matter of:
+PCN 7638/22
+POLICE
+VS
+HUNAR NEEL OODHUB
+The Accused
+RULING
+1. The Accused stands provisionally charged with the offence of “Unlawful access to a computer system with intent to commit forgery” in breach of section 4(1) of the now repealed Computer Misuse and Cybercrime Act 2003, for having allegedly, on 3 June 2021, used a scanner to edit and change the wordings “March 2021” into “May 2022” in a Motor Vehicle Licence.
+2. On 15 July 2022, the prosecution moved to file a prohibition order against the Accused and the said motion was objected to by the defence on the grounds that the Accused lives in Dubai, he has made himself available for the purpose of the enquiry and the offence was allegedly committed in the year 2021.
+3. The matter was then fixed for arguments and on the day thereof, the prosecution moved for a postponement as the file had not been communicated to the Office of the Director of Public
+Prosecutions (“ODPP”). The case was then fixed for arguments on 1 August 2022 on which day the state counsel was absent, and upon her request, the prosecution moved for particulars of the grounds of objection to be communicated by the defence. The particulars, which in essence were an elaboration of the grounds raised on 15 July 2022, were communicated during the sitting of 1 August 2022. The matter was then fixed for stand on 2 August 2022 and on the said day, the stand of the prosecution was still not ready. The case was thereafter fixed for arguments and argued on 4 August 2022.
+4. The enquiring officer testified to the effect that the prohibition order was warranted in light of the seriousness of the offence and the ensuing heavy penalty in the event of a conviction.
+He stated that there were no other grounds for a prohibition order. In cross-examination, he agreed that the Accused fully cooperated with the police during the enquiry. Upon being questioned by the court, the officer explained that the enquiry was nearly completed.
+5. The Accused, who deponed under oath, stated that he has strong family ties in Mauritius and has a house therein where he lives with his fiancé. The Accused works in Dubai as Head of Investments and Risk Officer under a contract of determinate duration. As per his contract of employment, which was produced in court, the same was renewed on 1 October 2021, for a period of 24 months. The Accused also produced his resident identity card issued by the Federal Authority for Identity and Citizenship of the United Arab Emirates which was issued on 31 August 2021 and is expiring on 30 August 2022. Since his visa is expiring this month, the Accused must be in Dubai for administrative purposes by latest 12 August 2021. In fact, the Accused stated that he was granted an extension for the renewal of his visa. He also explained that he travels to several countries such as Dubai, as well as countries in Southern Africa and in Europe for work purposes. He is given a short notice of one to two weeks prior to his travels. As per his testimony, if he cannot travel to Dubai for the renewal of his visa, and if he can no longer travel for work purposes, he will lose his employment. Since July 2021, the Accused has travelled on several occasions and to that effect, he produced extracts of his passport which show that he returned to Mauritius on 11 November 2021, 5 January 2022, 10 April 2022 and 20 May 2022.
+6. In cross-examination, the Accused stated that he would be attending any court sitting which he is required to attend and will be in Mauritius for his scheduled court sitting of 5 October 2022.
+7. In a gist, the contentions of learned counsel for the defence are that:
+(a) The risk of absconding was never raised by the enquiring officer as a ground warranting the prohibition order. In any event, until now, despite no prohibition order having been made against the Accused, the Accused has not absconded or attempted to abscond;
+(b) The conduct of the prosecution throughout the proceedings, and their failure to treat the present case with urgency, demonstrates the absence of any risk of absconding, and undermines any justification for a prohibition order;
+(c) If a prohibition order is granted, this will cause irreparable prejudice to the Accused;
+(d) In view of the nature of the Accused’s work and his frequent need to travel on short notice, recurrently applying for a variation of a prohibition order is not a viable option;
+(e) As to the seriousness of the provisional charge levelled against the Accused, the alleged acts of the Accused would constitute an offence under section 161 of the Road Traffic Act relating to the forging of documents, which is a less serious offence and would give rise to a lesser penalty.
+8. During his submissions, learned counsel for the defence referred to and relied upon the judgments in the cases of Peerthum vs The District Magistrate of Riviere du Rempart
+[2009 SCJ 283] and Police vs Dahoo [2018 INT 296].
+9. Learned counsel for the prosecution argued that the very nature of the prohibition order is to address and mitigate the risk of absconding, hence, there was no need for the enquiring officer to testify upon such a risk. According to the prosecution, the seriousness of the offence and the heavy penalty associated thereto warrants a prohibition order, the more so that the Accused has failed to show irreparable damage in the event that a prohibition order is made. Further, it was the contention of learned counsel that since the Accused works abroad, he may evade justice and not return to Mauritius. In support of his submissions, learned counsel for the prosecution cited the cases of Peerthum (supra), Dookhy vs Passport and Immigration Officer [1987 SCJ 196], Police vs Oolun [2015 PL3 171], Police vs Chady [2012 BRC 126] and Police vs Badhain [2014 LPW 2].
+Assessment 10. The question to be addressed by this court is whether a prohibition order is warranted in the present circumstances. As provided for under section 14(1) of the Bail Act:
+“A Court may, upon application made by the Commissioner of Police and being satisfied that an order should be made preventing defendant or detainee from leaving Mauritius, make an order to that effect.”
+11. In light of the aforementioned provision, it is for the prosecution to satisfy the court that such an order is warranted.
+12. Several observations are called for in the present case. Firstly, at the time of lodging of the provisional charge, I note that the prosecution had no objection that the Accused be admitted to bail. In my views, this shows that at that stage, there were no identifiable or plausible risks that the Accused was likely, amongst others, to fail to surrender to custody or to appear before a court of law as and when required. Secondly, there is no evidence on record that the Accused is needed for the purpose of the enquiry which, according to the enquiring officer, is nearly completed. Thirdly, the Accused’s testimony under oath to the effect that he will be attending the court sittings for the present provisional charge, despite working abroad, has remained unchallenged. Lastly, despite no prohibition order being made in this case since the lodging of the provisional charge and until now, the Accused has been present at every court sitting.
+13. Turning to the reasons put forth by the prosecution to justify the necessity of a prohibition order, as expatiated upon by the enquiring officer, the basis for the prohibition order is solely the seriousness of the charge and the severity of the penalty. Whilst I do appreciate that an offence under section 4(1) of the now repealed Computer Misuse and Cybercrime Act 2003 is treated with severity under the said law, and the Accused, may, if convicted, be sentenced to undergo a term of imprisonment of up to twenty years, I also note that a fine or a noncustodial sentence may be imposed by the Intermediate Court which has jurisdiction to try the present case. In my views, the nature of the present offence is not a compelling ground, on its own, to warrant a prohibition order, the more so considering the following factors:
+(a) The Accused has strong family ties in Mauritius and has a fixed place of abode here;
+(b) The Accused has no history of absconding. He has in fact fully cooperated with the police during the enquiry;
+(c) The Accused is 22 years of age, is of clean record and is not on bail;
+(d) In view of the nature of his profession and work obligations, the Accused has to travel frequently and on short notice. A prohibition order would impact directly on his livelihood, putting at risk his employment and his professional opportunities, present and future;
+(e) The Accused frequently returns to Mauritius and is employed under a contract of determinate duration, subject to a residence visa;
+(f) There is no indication as to when a main case, if any, will be lodged against the Accused.
+14. Considering the foregoing, I take the view that if a prohibition order is made, the prejudice caused to the Accused would outweigh the risk that the order may curtail or preempt. I wish to further add, at this juncture, that the fact that a prohibition order may be varied, does not, in my views, justify that it be made in the first place.
+15. In light of all of the above and having addressed my mind to the submissions of the learned counsel for the defence and the prosecution, I am not satisfied that a prohibition order should be made in the present case. Accordingly, no order is made to that effect by the court.
+M. V. MAYER Temporary District Magistrate 4 August 2022
