@@ -1,0 +1,34 @@
+# Police v Joseph Israfil Raphael
+
+- Court: Lower Plaine Wilhems (Rose-Hill)
+- Delivered: 2022-08-26
+- Number: 2022 LPW 103
+- Source: <https://supremecourt.govmu.org/system/files/judgment/4090295/police-v-joseph-israfil-raphael.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/4090295>
+
+Police v Joseph Israfil Raphael
+2022 LPW 103
+IN THE DISTRICT COURT OF LOWER PLAINE WILHEMS (MAURITIUS)
+CN: 8472/20
+In the matter of:
+POLICE
+v
+JOSEPH ISRAFIL RAPHAEL
+JUDGMENT Applicant is prosecuted for the offence of “Drug Dealing: Possession of cannabis seeds for the purpose of cultivating cannabis plants” in breach of Sections 30(1)(f)(i) and 47(5)(a) of the Dangerous Drugs Act. Accused pleaded not guilty to the charge and appeared inops consilii at the trial. The proceedings were held in creole.
+PC 3785 Oogur explained that on 22/11/19, the police searched the residence of the accused, and in his bedroom, and in the presence of the accused, a transparent plastic bag containing 82 seeds of cannabis seeds was found on a table. The accused was questioned on the spot to which he replied “la grain gandia pou mo planter ça”. The cannabis seeds were secured, sealed, and sent to the FSL for examination. The FSL report confirmed the seeds to be cannabis seeds, and the value of the drugs is estimated to be RS 8200.
+The accused cross-examined PC Oogur by asking “where is the matchbox which you found at my place?”, to which, the officer replied “mo ti trouve la grain dans plastic transparent”. The accused further put to the officer that at no time he said he will be cultivating the seeds, to which the officer replied “non”. PC 1167 Pitchacaren confirmed the version of the PC Oogur.
+The accused, under oath, explained that there was a matchbox containing used materials for smoking cannabis. He admitted he was a consumer of the drug, and added that, on the material day, but much later, at the police station, a police officer came to him with the matchbox, where the accused was informed that the matchbox contained 82 cannabis seeds. The accused further stated he was then asked to sign on an envelope, which he did. The accused maintained there were never any cannabis seeds at his place, and that, he had never stated “la grain gandia pou mo planter ca”.
+There is undisputed evidence to confirm that indeed cannabis seeds have been secured from the accused bedroom. Both police officers deponed to the effect that the said seeds were found on a table in the accused’s bedroom. The evidence of the police officers remained unshaken.
+However, with regards to “cultivation”, Section 2 of the Dangerous Drugs Act provides as follows:
+“cultivation includes the entire process of supervising the growth of a plant, from preparation of the soil up to and including harvest;” In C. Chelumbron v R [1990 MR 364], Ahmed and Boolell, JJ. stated that “to cultivate is to bestow labour, care and attention upon land in order to raise crops or produce”.
+The same explanation can be found in the case of Avinash Bhoyrub v The State [2004 SCJ 307]
+where the Court stressed that: “…In effect, what constitutes cultivation is the act of bestowing labour, care and attention in order to raise the plant. The presence of a packet of fertilizer near the bowl is a clear sign that the plant was not abandoned on its own but that it was bestowed with care and attention to flourish into a healthy plant. In the circumstances the contention of learned counsel cannot stand.” More recently in the case of Jeff Nundlall v The State [2022 SCJ 146], the Court found that the definition of “cultivation” would apply directly to the appellant as (a) he planted the seeds in pails he found at his place of work, that is in a residential complex where he was employed as watchman; (b) he looked for a spot in the residential complex which was hidden from sight to place the pails with the seeds; (c)he bestowed care by putting pesticide around the pails containing the gandia plants to repel snails and also watered the plants; (d)all the eight seeds grew into eight plants ranging between 10 –60 cm in height and(e) the reason for planting them was on account that gandia was expensive.
+In Bernard v The State [2012 SCJ 31], the Court made the following pronouncement:
+[14] Under ground 3, learned counsel for the appellant submitted that, at best, the appellant was guilty of possession and not possession for the purposes of sale. We have stated above that this case is not one of offering to sell but for possession “for the purpose of selling,” a new offence introduced by the Act of 2000. It is not necessary under a charge under section 30(f) of the Dangerous Drugs Act 2000 (possession for the purpose of any of the activities specified under the section) for the prosecution to prove that any of the intended and specified activities did actually take place. It is enough for the prosecution to adduce such facts as to show that the possession was for the purpose of the activities:
+i.e.
+sale, import, export, production, manufacture, extraction, preparation, transformation, distribution, brokering, delivery, transportation, cultivation etc as the case may be.
+[15] In that regard, all that was incumbent upon the prosecution to do was to adduce evidence of facts from which the court could draw the inference that the drug was meant for the specified activity or activities...
+Just as in Bernard, the present matter is not one of offering to sell but for possession “for the purpose of selling,”. And as per the same case, it was incumbent upon the prosecution to adduce evidence of facts from which this court could draw the inference that the drug was meant for a specified act, that is, for cultivation.
+Here, save and except the seeds were found in a transparent plastic bag in the accused’s bedroom, no related paraphernalia were secured from his house to suggest he was indeed cultivating cannabis plants. In fact, there is no evidence to show that the accused had kept the seeds in such a way for the purpose of cultivation. No land nor soil were found at the accused’s residence to show that same have been prepared to cultivate the seeds. And, further, no equipment was found at the accused’s place which could lead to the inference that the accused was indulged in cannabis cultivation. It might be there is a strong suspicion that the seeds were meant for cultivation, but strong suspicion is insufficient to infer guilt (See Lam Chan Kee and Ors. The State [1994 SCJ 74].
+In light of the above, I find that the prosecution has failed to establish beyond reasonable doubt that the cannabis seeds were meant for the purpose of cultivation. However, I find it proved beyond reasonable doubt that the accused was found in possession of the seeds. I accordingly find the accused guilty for the possession of the cannabis seeds.
+ARSHAAD TOORBUTH T.District Magistrate 26/08/22
