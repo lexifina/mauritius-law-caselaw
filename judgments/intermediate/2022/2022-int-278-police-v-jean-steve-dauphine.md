@@ -1,0 +1,58 @@
+# Police v Jean Steve Dauphine
+
+- Court: Intermediate
+- Delivered: 2022-09-06
+- Number: 2022 INT 278
+- Source: <https://supremecourt.govmu.org/system/files/judgment/4551073/judgment-police-v-jean-steve-dauphine.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/4551073>
+
+Police v Jean Steve Dauphine
+2022 INT 278
+Cause Number: 400/2021
+IN THE INTERMEDIATE COURT OF MAURITIUS (Criminal Division)
+In the matter of:
+POLICE
+Vs
+JEAN STEVE DAUPHINE JUDGMENT
+The Accused stands charged under count 1 of the present information with the offence of Drug Dealing: Attempt to possess heroin for the purpose of selling, in breach of sections 2 and 45 of the Interpretation and General Clauses Act, coupled with sections 30(1) (f) (ii) and 47(5) (a) of the Dangerous Drugs Act. Under count 2, Accused stands charged with the offence of Money Laundering, in breach of sections 39(1) (a) (2), 47(5)(a) and 48 of the Dangerous Drugs Act. Accused pleaded guilty to count 1 and not guilty to count 2 and he was not represented by Counsel.
+The case for the prosecution was that on 4th June 2020, following information received, ADSU officers proceeded to La Rue La Chaux, Mahebourg at the residence of Accused by virtue of a duly signed search warrant. Following the search, PC Valsain, witness 2 secured a pouch, containing a plastic container with a cap in which there were
+21 aluminium foil parcels wrapping a substance suspected to be dangerous drugs. In the same pouch, witness 2 also secured Rs 39,100 in different denomination suspected to be proceed from the sale of drug. He informed Accused of the evidence and after he was duly cautioned and explained of his constitutional rights; Accused replied “mo dans beze, mo pe trace ene la vie avec ca banne doses heroin la”. For the money, Accused stated “cash la drogue ca missier” Accused was informed that he was being arrested.
+Accused was taken to the ADSU office, Mahebourg, where the drug was weighed and sealed in an envelope, coded JYB I/2020. The pouch was sealed in an envelope, which was coded JYB II/2020, while the money was put in a police evidence bag coded JYB III/2020. The Accused, signed only on the Police evidence bag declining to sign on the envelopes. PC Valsain left the Exhibits coded JYB II/2020 and JYB III/2020 at the ADSU Head Quarters, while Exhibit coded JYB I/2020 was left at the Forensic Science Laboratory for examination. The witness collected the report (Doc A, A1) which he identified in Court and he produced the 3 exhibits as Exhibit I, II, III.
+PS Philidor, read and produced the defence statements of Accused recorded under the usual warning, (Doc B, B1).
+At the close of the case for the Prosecution, Accused was explained his constitutional rights and he elected to speak from the dock. Accused begged for excuse for the drug found in his possession. He stated that the drug was meant for his consumption. Accused added that he was in jail for a long time and he has overcome his addiction, and is no more dependent on any drug.
+The version of Accused as per his defence statement is to the effect that he works as a stonemason and earns Rs 1000 daily. His monthly income is about Rs 24,000.
+However, since the beginning of the lockdown he has not been working at all. Accused explained that his expenses consist of Rs 10,000 for food, Rs 3000 for bills, and the remaining are spent in groceries and his personal expenses. His earnings cover his living expenses but he cannot save. He has no other source of income. Accused admits that
+following a search a plastic container containing 21 aluminium foil parcels, wrapping white substance was found together with the sum of Rs 39,100. Accused added that upon being confronted with the evidence he stated “Heroin pou mo consommer ca” and in respect of the money, he stated “Mo cash ca”. Accused denied that he stated “mo dans beze, mo pe trace ene la vie avec ca banne doses heroin la”. He further denied that he stated “cash la drogue ca”, in respect of the money. Accused could not explain where he derived the money for the purchase of the drugs, nor could he give any explanation in relation to the Rs 39,100 secured from him.
+In his second statement, it was put to the Accused that following analysis of the substance found in the 21 aluminium foils secured from him, the report of Forensic Science Laboratory, revealed that there was no presence of drug in the white substance.
+Accused stated that he has nothing to say about it and that he had purchased 21 doses of heroin with a person at Bateau Roche, Mahebourg, for his personal consumption.
+According to him, he knew he was purchasing heroin.
+I have assessed all the evidence and documents on record. I have noted that under count 1, Accused has pleaded guilty. I have also noted that in his statement to the Police (Doc B), Accused admitted the possession of the drug, and in (Doc B1), Accused admitted that when he purchased the substance, he believed it was heroin. I have also borne in mind the substance secured from the Accused was wrapped in 21 aluminium foils found in a small plastic container. I have noted that Accused was not working at that time and he had no other source income. He could not explain where he got money to purchase what he believed to be drugs. I find that in light of the evidence on record the only irresistible inference, that can be drawn from the above is that what Accused believed to be heroin was not for his own personal consumption but for selling.
+I find that the evidence on record substantiate the offence under count 1, beyond reasonable doubt against the Accused. I therefore find Accused guilty as charged under count 1 of the information for the offence of Drug Dealing: Attempt to possess heroin for
+the purpose of selling, in breach of sections 2 and 45 of the Interpretation and General Clauses Act, coupled with sections 30(1) (f) (ii) and 47(5) (a) of the Dangerous Drugs Act.
+In relation to count 2, Accused has pleaded not guilty to the charge of Money Laundering.
+Section 39 of the Dangerous Drugs Act provides that:
+39. Money Laundering
+(1) Every person who unlawfully –
+1. (a) acquires, possesses, uses, converts or transfers goods, resources or rights thereto derived or realised, in whole or in part, directly or indirectly, from any offence under this Act;
+2. (b) conceals or disguises the genuine nature, origin, location, disposition, movement or ownership of the goods, resources or rights thereto derived or realised, in whole or in part, directly or indirectly, from any offence under this Act, where he suspects or has reasonable grounds for suspecting that the goods, resources or rights thereto are derived or realised, in whole or in part, directly or indirectly, from any offence under this Act, shall commit an offence and shall, on conviction, be liable to a fine not exceeding one million rupees and to imprisonment for a term not exceeding 20 years.
+(2) A person may be convicted for an offence under this section notwithstanding the absence of a conviction in respect of an offence under this Act, which generated the goods, resources or rights thereto alleged to have been laundered.
+(3) In this section, “goods” or “resources” includes possessions.
+Now Section 2 of the Dangerous Drugs Act defines “possessions” as follows:
+“possessions” –
+(a) means property of any kind, nature or description, whether movable or immovable, tangible or intangible; and
+(b) includes –
+(i) any cash in a bank account or bank deposit, whether in a person’s own name or in a fictitious name;
+(ii) any currency, whether or not the currency is legal tender in Mauritius, and any bill, security, bond, negotiable instrument or any instrument capable of being negotiated which is payable to bearer or endorsed payable ggto bearer, whether expressed in Mauritius currency or otherwise;
+(iii) any balance held in Mauritius currency or in any other currency in accounts with any bank which carries on business in Mauritius or elsewhere;
+(iv) any balance held in any currency with any bank outside Mauritius;
+(v) motor vehicles, ships, aircraft, boats, works of art, jewellery, precious metals or any other item of value; and
+(vi) any right or interest in property;
+In order to prove the offence under count 2, the prosecution bears the burden of establishing that Accused “did wilfully and unlawfully possess resources thereto derived, in whole or in part, directly or indirectly, from the offence of Drug Dealing “and further that Accused “had reasonable grounds for suspecting that the said resources are derived, in whole or in part, directly or indirectly, from an offence under this Act,” as averred in the information.
+Now, in relation to the element of possession, Accused has admitted in his out of Court statement that the money belonged to him. Further, Accused signed on the Police evidence bag containing the money, while declining to sign on the envelopes containing the other exhibits at enquiry level. In Court he neither objected to the production of the
+Exhibits and neither challenged the admissibility of his statement. In the circumstances, I find that Prosecution has successfully proved beyond reasonable doubt that Accused was in possession of resources, that is Rs 39,100.
+In relation to the second element of the offence, that the resources were derived, in whole or in part, directly or indirectly, from the offence of Drug Dealing. In the present matter, there is no direct evidence that the sum of Rs 39,100 were derived from the offence of Drug Dealing. However, I have noted that Accused has pleaded guilty to count 1, which is an offence of Drug Dealing. Further, the money was secured in the same pouch as the substance Accused believed to be drug, consisting of 93 bank notes of different denominations. Accused has stated in his out of Court statement that he was not working and had no income during the lockdown. He also stated that he did not have any savings. I find that, the circumstantial evidence are such that when summed up together lead to the only irresistible inference that the money was derived from an offence of Drug Dealing. Accused was unable to give any explanation as to where he derived the Rs 39,100 from. Therefore, there is no other co-existing circumstances which could weaken or destroy such an inference.
+I find that there is no doubt that the Rs 39,100 secured at Accused’s place is derived from the offence of Drug Dealing.
+In relation to the mens rea of the offence, I find the fact that Accused has pleaded guilty to count 1, which pertains to the offence of Drug Dealing, suggest that Accused had the required mens rea. In the present case, the drug dealing activity was that of “selling” which is indicative that Accused derived money from selling. I therefore find that Accused knew that the resources were derived from an offence of Drug Dealing. In the circumstances, I find that Prosecution has established that Accused had reasonable grounds for suspecting that the said resources are derived, in whole or in part, directly or indirectly, from an offence under this Act.
+In light of the above, I find that Prosecution has been successful in establishing all the elements of the offence under count 2, beyond reasonable doubt. I find that Prosecution has proved count 2 of the information beyond reasonable doubt against the Accused. I accordingly find Accused guilty as charged under count 2 of the present information for the offence of Money Laundering, in breach of sections 39(1) (a) (2), 47(5)(a) and 48 of the Dangerous Drugs Act.
+Judgment delivered by RANJEETA RAJKUMARSINGH, Magistrate Intermediate Court.
+Judgment delivered on 06/09/2022.
