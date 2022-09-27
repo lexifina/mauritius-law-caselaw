@@ -1,0 +1,53 @@
+# Police v Hamant Kumar Dulthummon
+
+- Court: Port Louis 3rd Division
+- Delivered: 2022-09-27
+- Number: 2022 PL3 138
+- Source: <https://supremecourt.govmu.org/system/files/judgment/4483873/police-v-hamant-kumar-dulthummon.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/4483873>
+
+Police v Hamant Kumar Dulthummon
+2022 PL3 138
+IN THE DISTRICT COURT OF PORT-LOUIS (DIVISION III)
+Cause No: DR/S10950/2019
+In the matter of:
+POLICE v HAMANT KUMAR DULTHUMMON RULING 1. The accused stands charged with false and malicious denunciation in writing in breach of section 297 of the Criminal Code.
+2. The particulars of the charge are to the effect that on or about the 26th of October 2010, at Line Barracks police station, the accused wilfully and unlawfully made a false denunciation in writing against an individual to an officer of police for the offence of demanding money by threat.
+3. The accused pleaded not guilty and was legally represented during the proceedings which were conducted in English. The prosecution was legally represented by prosecuting counsel.
+4. During the testimony of the witness no.6 Senior Investigator Mr Moontaz Koussa from ICAC (‘W6’), the prosecution questioned him on the investigation concerning an allegation of soliciting bribe by a public official and to state what the enquiry revealed to which learned counsel for the defence objected on the following grounds:
+4.1 the witness being an officer of the ICAC is bound by duty of confidentiality under section 81 of the Prevention of Corruption Act (‘POCA’);
+4.2 the decision and/or outcome are solely within the premises of the Board of ICAC which W6 cannot bypass and give evidence 5. The prosecution’s stand is that W6 should be allowed to depose. Arguments were heard on both sides, hence the present ruling.
+6. The crux of the present matter is whether the question asked to W6 by the prosecution falls within the purview of section 81 of POCA to which W6 is bound by the duty of confidentiality under section 81 of the POCA.
+7. The prosecution submitted to the effect that pursuant to section 81(3) of the POCA, it is a prohibited for officers of the ICAC to divulge information deemed to be confidential but if the literal rule of statutory interpretation is be given to this section of the law, no officer from the ICAC can disclose anything with which they come across during the investigation to anyone including any Court of law and consequently no ICAC officer would have been able to attend any Court of law to testify as a witness.
+8. Learned counsel for the prosecution made reference to the different rules statutory interpretation to submit that the literal rule cannot apply and instead the golden rule, that is, the purposive approach has to be adopted. The duty of confidentiality is for the investigation stage for the investigation not to be hampered. This was the intention of parliament while drafting section 81(3) of POCA.
+9. On the other hand, learned counsel for the accused argued that section 81 of POCA has to be read in its entirety in order to understand its purpose inasmuch as it relates to confidentiality to be taken by the members of officers of ICAC. According to defence counsel, section 81(2) of POCA has not been referred to by the prosecution and pursuant to section 81(4) of POCA, if an officer of ICAC is allowed to give information obtained in pursuance of his duties the approval of the Director General and the present case is to be distinguished from an ICAC case where ICAC officers record out of Court statements.
+10. It is further submitted by defence counsel that the case at hand is a police case where ICAC officers have to depose as witnesses and the testimony of W6 cannot be allowed the more so no aspect of ICAC cannot be ushered before this Court provided the conditions under section 81(2) of POCA have been applied, namely the approval of the Director General has been obtained which is not the case here.
+11. The prosecution further submitted in reply that the presence of the officers of ICAC in Court is an implied approval to depose in Court and they are exercising their duty and the Court ought to take into account that W6 swore under oath that he will reveal everything in his knowledge.
+12. For the purposes of clarity in the present matter, I shall reproduce section 81 of POCA as follows:
+“81.Confidentiality
+(1)Every member of the Board and every officer shall take the oath specified in the Second Schedule.
+(2)No member of the Board or officer shall, except in accordance with this Act, or as otherwise authorised by law –
+(a) divulge any information obtained in the exercise of a power, or in the performance of a duty, under this Act;
+(b)divulge the source of such information or the identity of any informer or the maker, writer or issuer of a report given to the Director of the Corruption Investigation Division.
+(3)Every member of the Board and every officer shall maintain confidentiality and secrecy of any matter, document, report and other information relating to the administration of this Act that becomes known to him, or comes in his possession or under his control.
+(4)Notwithstanding subsections (2) and (3), the Director-General may disclose, for the purposes of publication in the press, such information as he considers necessary in the public interest.
+(5)For the purpose of an investigation in respect of an offence committed in Mauritius under this Act and the Financial Intelligence and Anti-Money Laundering Act, the Director-General may, with the express written concurrence of the Director of Public Prosecutions, impart to an agency in Mauritius or abroad, such information, other than the source of the information, as may appear to him to be necessary to assist an investigation into money laundering or any other offence.
+(6) Any person who, without lawful excuse, contravenes this section shall commit an offence and shall, on conviction, be liable to a fine not exceeding 10,000 rupees and to imprisonment for a term not exceeding 2 years.”
+13. Bearing the wording of section 81 of POCA, I shall firstly refer to the Hansards of the Parliamentary Debates 20021wherein it has been made clear by the Parliament that the purpose of setting up the ICAC is for the ICAC to “[…] take care of the investigation of cases whenever there is an anti-money laundering offence disclosed” and further emphasises that “[…]the different powers granted to the Commission regarding the entry, search, arrest and seizure of property will be subject of the supervision of the Judiciary”.
+14. Although it is clear that this duty of confidentiality is in relation to matters at the investigation stage such that a member of the board of ICAC or an officer of ICAC cannot come in public and reveal any matter which is under investigation so as not to hamper the proper course of the enquiry, it has been further established by the Supreme Court that the obligation of confidentiality under section 81 of POCA imposed on the members of the board of the ICAC and on the officers of the Commission is not absolute
+1 Second Reading Debate No.01 of 04.02.2002, The Prevention of Corruption Bill (No. IV of 2002) The Financial Intelligence & Anti-Money Laundering Bill (No.V of 2002) pages 11 and 27
+and is subject to exceptions “[…] in accordance with the Act, or as otherwise authorized by the law”.2
+15. In order to assess the nature and obligation of confidentiality by a law enforcement agency such as the ICAC I also find it pertinent to refer to the following extract which provides that:
+“in relation to information that is volunteered or compulsorily obtained, there is an obligation on a law enforcement agency to use it only for the purposes for which it was provided or acquired but otherwise to keep it confidential” 3
+16. It is apposite to note that the present matter is at trial stage where a main charge has been preferred against the accused after the enquiry has been completed in contrast to a provisional charge where the investigation is still ongoing. Moreover, the question asked to W6 is in relation to what the investigation revealed and not for W6 to inform the Court the identity the identity of an informer or of any person who gave assistance to the ICAC voluntarily or under compulsion, and whose identity may be concealed on grounds of public interest4 and where there is an obligation on the ICAC, as a law enforcement agency, to use such information for the purposes for which it was provided or acquired and otherwise to keep it confidential. 5
+17. I shall further refer to the Hansards in which it was clearly explained that the purpose of the POCA was to give protection to informers and witnesses who come forward with information they may have about corrupt practices because of the risks that they take and one of the aims of the POCA is to give such witnesses protection and immunity against prosecution.6
+2 ICAC v Ramdoyal K. Anor (2010 SCJ 156)
+3 Bribery and Corruption Law in Hong Kong by Ian Mc Walters [2003] page 417 referred to in ICAC v Ramdoyal K & Anor n2 4 Taylor v Director of the Serious Fraud Office (1999) 2 AC 177 at page 211B-D 5 n 3 6 n 1 page 15
+18. In addition, as established and explained by the Supreme Court, “[…] the imperative of affording to an accused party a fair trial is one of the instances where under section 81(2) of the Act, the disclosure of relevant investigative material should be considered as
+“authorised by law”. Similarly where public interest requires that material which is otherwise confidential, be disclosed to ensure a fair trial in civil proceedings, such disclosure will necessarily be considered as “authorised by law”, for the purposes of section 81(2).”7
+19. The present matter being a criminal one and the accused being subject to his constitutional right to have a fair trial, I am of the view it is one instance where under section 81(2) of the POCA, the disclosure of the relevant investigative material particularly what the enquiry has revealed should be considered as “authorized by law”.
+20. It is to be noted that as per the statutory provisions whether the case is conducted by the DPP or the ICAC has no bearing inasmuch as by virtue of the section 82(1) of POCA the ICAC cannot prosecute otherwise than by or with the consent of the DPP and it is only in terms of investigation that the ICAC has its independence as stated in section 47 of the POCA.
+21. Accordingly, I set aside the objection raised by learned counsel for the defence and rule that the question asked by the prosecution be allowed.
+[Delivered by: Ms Bibi Azna BHOLAH, Temporary District Magistrate]
+[Delivered on: 27 September 2022]
+7 n 22, ICAC v Ramdoyal
