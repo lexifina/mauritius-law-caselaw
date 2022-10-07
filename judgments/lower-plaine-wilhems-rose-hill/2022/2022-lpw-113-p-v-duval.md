@@ -1,0 +1,43 @@
+# P v Duval
+
+- Court: Lower Plaine Wilhems (Rose-Hill)
+- Delivered: 2022-10-07
+- Number: 2022 LPW 113
+- Source: <https://supremecourt.govmu.org/system/files/judgment/4665597/ruling-duval.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/4665597>
+
+P v Duval
+2022 LPW 113
+PCN 1904/22
+THE DISTRICT COURT OF LOWER PLAINES WILHEMS
+In the matter of:-
+Police v/s Adrien Charles DUVAL RULING
+The defendant is provisionally charged with the offence of conspiracy to pervert the course of justice in breach of section 109(1) of the Criminal Code (Supplementary) Act. The prosecution moved to file a prohibition order against the defendant and counsel for the defence objected to the said motion. The matter was fixed for arguments and on the said date, the prosecution moved to call Police Sergeant Rojodawa to justify why an order should be made prohibiting the defendant from leaving Mauritius. Counsel for the defendant objected that the Police Sergeant be called to depose for the following reason: “Under section 14(1) of the Bail Act, the only person who can file the prohibition order is the Commissioner of Police in person and not an officer who is deputed by him”. Since both counsel were ready with their submissions, the Court proceeded to hear the argument on the same day.
+THE CASE FOR THE DEFENDANT
+In the present case, counsel submitted that bail has already been granted as there was no objection by the police and that we are presently concerned with section 14(1) of the Bail Act which deals with prohibition order. Counsel further argued that one should not tamper with the
+constitutional rights of any person because a prohibition order restricts the freedom of the defendant from leaving Mauritius to travel abroad.
+According to counsel, given that the application for the prohibition order has been made by the prosecutor and not the Commissioner of Police, the present application is void ab initio.
+He further submitted that section 14(1) of the Bail Act expressly mentions the Commissioner of Police and not the Commissioner of Police or any other officer deputed by him. The section of the law is very specific and had the legislator intended that the constitutional right of freedom of movement of any citizen were to be restricted by any police officer, same would have been clearly spelled out under section 14 of the Bail Act. As such, since the aforesaid section mentions Commissioner of Police without any derogation on his behalf, the whole procedure is null and void.
+In reply, counsel further submitted that: (i) a penal legislation has to be interpreted strictly in favour of the defence; (ii) in bail applications it is the Commissioner of Police or the Director of Public Prosecutions (or the police prosecutor on behalf of the Director of Public Prosecutions) who calls the police officer to depose whereas in the present application, the Director of Public Prosecutions is not mentioned; (iii) the freedom of an individual should not be interfered with lightly; and (iv) the prosecution is making a ‘mistake’ as a prohibition order is not there for the mere asking.
+THE CASE FOR THE PROSECUTION
+Counsel for the prosecution submitted as follows: (i) the present application is within the parameter of the Bail Act which concerns the conditional release of a person who has been provisionally charged; (ii) section 14 of the Bail Act specifically deals with prohibition order and that section refers to the Commissioner of Police as the applicant; (iii) section 14 of the Bail Act cannot be given a strict interpretation as the legislator could not have intended for the Commissioner of Police to depose in every single case where a prohibition order is being filed or where bail is being resisted; (iv) the Commissioner of Police is fully entitled to depute an officer to represent him; (v) as an analogy, counsel submitted that in cases where bail is being objected to, it is not the Commissioner of Police who attends Court in person but a representative of the Commissioner of Police; (vi) even bail applications have a bearing on the constitutional rights of a defendant; and (vii) the Commissioner of Police is perfectly entitled to depute an officer to depose on his behalf under the Bail Act.
+THE COURT’S ASSESSMENT
+Section 14(1) of the Bail Act reads as follows: “A Court may, upon application made by the Commissioner of Police and being satisfied that an order should be made preventing defendant or detainee from leaving Mauritius, make an order to that effect”.
+I also find it apt to reproduce sections 29 and 30 of the Interpretation and General Clauses Act:
+29. Exercise of powers by holder of office
+Where an enactment confers a power or imposes a duty on the holder of an office as such –
+(a) the power may be exercised and the duty shall be performed by the holder of the office for the time being, or by an officer appointed to act for him and, in the case of the head of a Ministry or department, by an officer who may be appointed to act as head of that Ministry or department or to be in charge of that Ministry or department, as the case may be;
+(b) the holder of the office may, if he is unable on any occasion to exercise the power or perform the duty, unless he is by law expressly prohibited from so doing, by instrument in writing, appoint the deputy, of the office to exercise the power and perform the duty on his behalf.
+30. Fulfilment of duty and exercise of power
+(1) Where a person is required by any enactment to perform a duty in a prescribed manner, he may, where the nature of the duty so requires, perform the duty either by himself or by another person on his direction or authority.
+(2) Subject to subsection (3), where a person is required under any enactment to exercise a power, the power may be exercised by him or by another person whom he has authorised to exercise the power on his behalf.
+(3) Where a person has been empowered to make a subsidiary enactment or to hear an appeal, the power shall be exercised only by the person so empowered.
+(4) No delegation by the President or a Minister shall have any effect until public notice of the delegation has been given.
+The relevant part of section 29 above provides that where an enactment confers a power or imposes a duty on the holder of an office as such, the power may be exercised and the duty shall be performed by the holder of the office for the time being, or by an officer appointed to act for him. As for section 30 above, it states that where a person is required by any enactment to perform a duty in a prescribed manner, he may, where the nature of a duty so requires, perform the duty either by himself or by another person on his direction or authority.
+Furthermore, in Carltona v Commissioners of Works [1943] 2 All ER 560, it was held as follows: “In the administration of government in this country the functions which are given to ministers…are functions so multifarious that no minister could ever personally attend to them…The duties imposed upon ministers and the powers given to ministers are normally exercised under the authority of the ministers by responsible officials of the department. Public business could not be carried on if that were not the case.”
+From the above, a parallel can be drawn between the Commissioner of Police and a Minister, since both fall under the aegis of the executive. The Court therefore finds the reasoning adopted in the case of Carltona (Supra) to be highly relevant and applicable in the present case. Indeed, the functions of the Commissioner of Police ‘are so multifarious that no one person could ever personally attend to them’.
+The raison d’être of sections 29 and 30 of the Interpretation and General Clauses Act is clearly to cater for situations where a delegation of power is warranted to allow for the smooth running and operation of offices. Having regard to all the powers and duties to be discharged by the Commissioner of Police, it is simply inconceivable to require one individual to discharge them personally. In light of the above, the Court finds that the Commissioner of Police is fully entitled to depute a police officer provided that the latter is duly authorised by him to act on his behalf for the purposes of the present application.
+CONCLUSION
+For the above mentioned reasons, I set aside the objection raised by the defendant and allow the prosecution to call an officer who has been duly deputed by the Commissioner of Police for the purposes of the argument in relation to the motion for filing of the prohibition order.
+V. Ellayah
+Senior District Magistrate This 7th of October 2022
