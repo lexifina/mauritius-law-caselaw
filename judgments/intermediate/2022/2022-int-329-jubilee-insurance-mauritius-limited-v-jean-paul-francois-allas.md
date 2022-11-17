@@ -1,0 +1,49 @@
+# Jubilee Insurance (Mauritius) Limited v. Jean Paul Francois Allas
+
+- Court: Intermediate
+- Delivered: 2022-11-17
+- Number: 2022 INT 329
+- Source: <https://supremecourt.govmu.org/system/files/judgment/5030295/jubilee-insurance-mauritius-limited-v-jean-paul-francois-allas.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/5030295>
+
+Jubilee Insurance (Mauritius) Limited v. Jean Paul Francois Allas
+2022 INT 329
+THE INTERMEDIATE COURT OF MAURITIUS (Civil Division)
+In the matter of:
+CN 1418/2019 Jubilee Insurance (Mauritius) Limited PLAINTIFF v.
+Jean Paul Francois Allas DEFENDANT
+RULING
+1. By way of proecipe dated 29th November 2019, the Plaintiff is praying for a judgment ordering the Defendant to pay to it the sum of Rs.697,005.46, which, according to the Plaintiff, represents the amount due by the Defendant pursuant to the terms of an individual agency agreement dated 5th November 2013 and to the provisions of the Insurance Act. The Plaintiff avers that the Defendant has committed a breach of the aforesaid agreement, which was entered into by the Plaintiff and the Defendant, by failing to pay and remit to the Plaintiff punctually and regularly insurance premiums received from policy holders.
+2. In his plea dated 2nd August 2021, the Defendant denies being indebted to the Plaintiff.
+The Defendant avers that no payment was received from the alleged policy holders and this resulted in the cancellation of the policies by the Plaintiff. According to the Defendant, as a consequence of the Plaintiff’s action, no premium was received by the Defendant for those cancelled policies. The Defendant also avers that there is a sum due to be paid as commission by the Plaintiff to the Defendant.
+3. By way of a proposed amended plea dated 9th February 2022, the Defendant has made a motion to add the following two sub-paragraphs to paragraph 3 of his plea:
+“… (v) All premium were paid by the insured directly to the Plaintiff as Defendant Cash Account was freezed [sic] and he never received payment of premium from the insured.
+(vi) Defendant puts Plaintiff to the proof of insurance placement/instructions given to it by Defendant.”
+4. The Plaintiff is objecting to the proposed amendments. Learned Counsel for the Plaintiff submitted that the proposed amendments, which are being made at a late stage, will unfairly prejudice the Plaintiff and amount to a revocation of an admission made by the Defendant in his plea. Expatiating on his submission, Learned Counsel for the Plaintiff stated that one of the documents requested by the Defendant during the exchange of pleadings was a statement of account listing all the policy holders whom the Plaintiff is saying have not paid their required premiums. He argued that in spite of being in possession of that statement when filing his original plea, the Defendant did not contest that he issued the policies in the Plaintiff’s name to those policy holders. Learned Counsel for the Plaintiff contended that paragraph 8 of the proecipe has not been specifically denied. He argued that by not specifically denying issuance of those policies to the policy holders, the Defendant has admitted that these clients were, in fact, his clients. It is the contention of Learned Counsel for the Plaintiff that by way of the proposed amended plea, the Defendant is now seeking to revoke this admission by putting the Plaintiff to the proof that the insurance placement instructions have been given by the Defendant.
+5. Learned Counsel for the Plaintiff also submitted that the amendment to the effect that the insured paid directly to the Plaintiff as the Defendant’s account was frozen is in contradiction with the averment made by the Defendant that the policy holders never paid.
+6. In the course of his submissions, Learned Counsel for the Plaintiff relied on the cases of Omartex Rimach S.R.L v. Industrial Machineries & Electrical Co. Ltd 1980 SCJ 302 and Joyseery v. Pattar & anor 1971 MR 75.
+7. Learned Counsel for the Defendant, on the other hand, submitted that paragraphs 8 to 12 of the proecipe have been denied and the Plaintiff was put to the proof thereof.
+He argued that there was a complete denial such that the issue of “rétraction d’aveu” does not arise. He submitted that these amendments are being made in the interest of justice for the sake of clarity and to prevent the Plaintiff from being taken by surprise and will not in any manner prejudice the Plaintiff.
+8. I have thoroughly considered the submissions on both sides together with the authorities filed.
+9. The relevant rule, which deals with amendment of pleadings, is Rule 48 of the District, Industrial and Intermediate Court Rules 1992. It is similar to Rule 17 of the Supreme Court Rules 2000. It confers upon this Court the discretion to allow necessary amendments of pleadings for the purpose of determining the real question in controversy between the parties.
+10. In the case of Aimée v. Radio Plus Ltd 2020 SCJ 16, it has been held that the test consistently applied by the Supreme Court when faced with a motion for amendment of pleadings is “whether the amendment is required for the purpose of determining the real question in controversy between the parties and whether it is likely to result in any prejudice or injustice which cannot be compensated by an order for costs (see Mrs L. Tive Hive & Ors v Kam Tim [1953 MR 80], Soobhany & Ors v Soobhany & Ors (supra), Hems Apparels v State Bank of Mauritius Ltd & Ors (supra), Best Luck (Mauritius) Ltd v Murdhen & Anor (supra)and Bamford Excavators v Khadun Construction Ltd [2019 SCJ 138]), the rationale being that the Court exists to decide the rights of parties and not for the sake of discipline (see Marday C. & Ors v Marday B. [2008 SCJ 30])”.
+11. In the case of Hurnam v. The Commissioner of Police 2014 SCJ 87, when considering the timing of a motion to amend, the Supreme Court had the following to say:
+“With regard to the timing of a motion to amend, the practice of the Court has been to allow amendments proposed before the start of the trial and the hearing of evidence, even years after the case has been lodged, where such amendments are justified. This principle has indeed been reiterated by the learned Judge in the cases of Bawamia and Best Luck (Mauritius) Ltd [Bawamia v Tranquille & Ors [2013 SCJ 237] and Best Luck (Mauritius) Ltd v Murdhen & Anor [2013 SCJ 335]] …”
+12. It is also well settled that a party is bound by its pleadings and that any admission made by a Defendant in his plea constitutes an “aveu judiciaire” [vide Municipal Council of Vacoas/Phoenix v. FMA Mooraby-Shining Enterprises Co. Ltd 2013 SCJ 188]. However, to constitute an “aveu judiciaire”, as has been held in the case of A.N Boodhoo v. Lamco International Insurance Ltd 2015 SCJ 134, “… the admission should not be one in a general sense, it should be in clear and unequivocal terms.”
+13. Article 1356 of the Code Civil Mauricien, which governs “aveu judiciaire” stipulates:
+“L’aveu judiciaire est la déclaration que fait en justice la partie ou son fondé de pouvoir spécial.
+Il fait pleine foi contre celui qui l'a fait.
+Il ne peut être divisé contre lui.
+Il ne peut être révoqué, à moins qu'on ne prouve qu'il a été la suite d'une erreur de fait.
+Il ne pourrait être révoqué sous prétexte d'une erreur de droit. ”
+14. It follows from the above that an “aveu judiciaire” may be revoked if it is established that it has been made as a result of an error of fact.
+15. In the case at hand, it is the Plaintiff’s contention that the Defendant has, in his original plea, made an admission to the effect that he issued the policies to the policy holders in relation to whom the Plaintiff is claiming the non-remittance of premium and that the Defendant is seeking to revoke this admission by way of the proposed amended plea. A careful perusal of the pleadings reveals that this contention is misconceived.
+True it is that the Defendant has not in his original plea specifically averred that he denies having issued the policies to the alleged policy holders. However, the whole of paragraph 8 of the proecipe, in relation to which the Plaintiff is invoking the admission, and all subsequent paragraphs have been denied and the Plaintiff has been put to the proof thereof. Bearing in mind as stated in the case of Boodhoo (supra)
+that an admission must be clear and unequivocal to constitute an “aveu judiciaire”, it cannot be seriously contended that there was an “aveu judiciaire” within the intended meaning of article 1356 of the Code Civil Mauricien in the Defendant’s original plea.
+In fact, the Defendant’s plea contains no admission in clear and unequivocal terms that the Defendant issued those policies to the alleged policy holders. The question of
+“révocation d’aveu judiciaire” does not, therefore, arise.
+16. Coming to the amendments sought, it is noted that this Court has not yet started to hear the case on its merits. The Plaintiff has also not established any injustice nor any prejudice that it will suffer should the amendments be allowed. Without making any pronouncement on the merits of the case, I find that the amendments sought will shed more light on the facts of the case and will assist this Court to determine the real issues in controversy.
+17. The attention of this Court was drawn to the fact that the averments being introduced by way of amendment are in contradiction with the other averments made by the Defendant. Suffice it for me to say that in deciding on whether to allow the proposed amendment or not, I need not delve into that. The viability of the defence raised can only be assessed in due course when the evidence unfolds.
+18. For the reasons set out above, I overrule the objection raised on behalf of the Plaintiff and grant the motion for amendment.
+17th November 2022
+C. Servansing-Bhuruth Magistrate Intermediate Court
