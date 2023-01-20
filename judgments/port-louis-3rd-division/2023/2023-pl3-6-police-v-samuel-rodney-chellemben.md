@@ -1,0 +1,66 @@
+# Police v Samuel Rodney Chellemben
+
+- Court: Port Louis 3rd Division
+- Delivered: 2023-01-20
+- Number: 2023 PL3 6
+- Source: <https://supremecourt.govmu.org/system/files/judgment/5545825/police-v-samuel-rodney-chellemben.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/5545825>
+
+Police v Samuel Rodney Chellemben
+2023 PL3 6
+IN THE DISTRICT COURT OF PORT-LOUIS (DIVISION III)
+Cause No: DR/S3442/2021 In the matter of:
+POLICE V SAMUEL RODNEY CHELLEMBEN JUDGMENT 1. The accused is being prosecuted for involuntary wounds and blows by imprudence in breach of section 239 of the Criminal Code coupled with sections 133 and section 52 second schedule to the Road Traffic Act (‘RTA’).
+2. The accused pleaded not guilty and was legally represented during the trial which was conducted in Creole.
+3. The particulars of the charge are to the effect that on the 10th of July 2019 at Old Moka, Port Louis, the accused did unlawfully and by imprudence, whilst driving a private car bearing registration number 3453 DZ 14 on a road at the place aforesaid, involuntarily became the unwilling cause of wounds and blows in and upon the person of one Mohammad Nooruddin Jilani, herein referred to as the complainant.
+4. At the outset the prosecution produced the following documents, notably:
+(a) the PF58, which is the medical certificate of the complainant dated the 10th of July 2019;1
+(b) the rough sketch drawn up by witness no.1, PS 9139 Woozeerally (‘W1’)2;
+(c) the out of Court statement of the accused recorded by W13 on the 10th of July 2019;
+and
+(d) the examiner’s report of damages drawn up by witness no.2, PC 9769 Tuhaloo (‘W2’)4
+5. I have taken note of the testimony of W1 whose version in a nutshell is to the effect that on the material date he attended to the said accident at Soreze Motorway at Pailles implicating 2 vehicles namely (i) the private car bearing registration number 3453 DZ 14 which the accused was driving; and (ii) a motorcycle bearing registration number 5381 AB which the complainant was riding. According to W1 the complainant was injured and was conveyed to Dr Jeetoo Hospital for treatment. W1 explained that he noted down the points of impacts indicated by the accused and later on as indicated by the complainant following which the rough sketch produced in Court5 was drawn up.
+6. W1 further explained that:
+6.1 the road where the accident occurred consists of three lanes, amongst which two lanes were in the direction of Port Louis and one lane going in the direction towards the main road at Pailles;
+6.2 the position of the accused’s vehicle was such that it emerged on the two lanes going towards Port Louis from the yard of Impress Ltd and was in the middle of the two lanes;
+6.3 the position of the accused’s vehicle was in the middle of the two lanes when he reached the premises;
+6.4 the point of impact according to the accused and the complainant, point X is on the second lane going towards Port Louis;
+6.5 there was no debris on the road;
+1 Doc A 2 Doc B 3 Doc C 4 Doc D 5 Doc A
+6.6 the road was dry and not under repair;
+6.7 there was no independent witness to the accident; and 6.8 the traffic was quite jammed.
+7. W1 was duly cross-examined during which he explained that when a vehicle emerges from the yard of Impress Ltd, there is an interrupted white line where the vehicle has to stop to ascertain that the road is free, that is all of the three lanes. W1 further stated that the complainant was driving without licence at the time of the accident and had to produce same after the accident but was unable to remember whether he produced his licence.
+8. The case for the prosecution was further supported by the testimony of W2 who averred that the private car of the accused was damaged on the front offside bumper and the arc was dented, forced in and detached as well as the front offside point near the headlamp housing which was scratched and slightly out of alignment. According to W2, the damages on the private is the same place where the collision occurred.6
+9. W2 was duly cross examined during which W2 did not testify to the photograph shown by learned counsel for the accused to him and described the damages incurred by the motorcycle as per his report produced.
+10. However, the prosecution’s case essentially rests on the evidence of the complainant whose version in a nutshell is to the effect that on the material date, while he was riding his motorcycle along Old Moka Road, Port Louis, from Pailles to Port Louis, he was riding along the second lane alone at a speed of 30Km/hr. According to the complainant the traffic on the first lane stopped and the second lane along which he was riding, was free.
+11. The complainant further explained that he was riding a car which emerged from his left and entered into a collision with his vehicle on the second lane, following which he fell and his right hand was broken. The complainant affirmed that he received treatment at hospital but was not admitted. The complainant stated that he came on the same day to
+6 Doc D
+show the point of impact and the point of impact was in the middle of the 3 lanes and that the front part of his motorcycle was damaged.
+12. The complainant was duly cross examined.
+13. The accused averred under oath that prior to the road accident, he was leaving a company located on Pailles Road and had to go towards the motorway at Pailles. The road consisted of two lanes to Port Louis and one lane going towards Pailles. When the accused left, the traffic was jammed and there was traffic in all the three lanes as it was around 14.30 hrs and 14.45hrs. It is the contention of the accused that when he left, one vehicle allowed him to emerge and he went on the second lane. Another vehicle stopped and allowed him to go. The accused claimed that he waited for another vehicle to allow him to reach the lane towards Pailles and while waiting, he heard a noise of a motorcycle colliding with his car and the motorcyclist flew across his vehicle before falling.
+14. The accused contends that prior to changing lanes, he looked at the other drivers, stopped them and after they signalled him, then he proceeded towards the second lane.
+The accident occurred while he was waiting for the third vehicle to give him way when he heard the accident noise and that the motorcycle was going very fast on the basis of the impact.
+15. The accused was duly cross examined.
+16. I have carefully assessed all the evidence on record including the demeanour of the parties coupled with the lengthy submissions of learned counsel for the accused which I do not intend to reproduce.
+17. First and foremost, I have borne in mind the wording of section 239 of the Criminal Code in determining whether the accused has involuntarily caused the wounds and blows of the complainant while driving by imprudence.
+18. That being said, it is therefore important to understand the concept of “imprudence” as per section 239 of the Criminal Code. What amounts to imprudence is not defined in our
+legislative provisions but reference has been made by the Supreme Court in several cases to the French jurisprudence to the definition of “imprudence”, as being « […] des fautes…qui échappent à toute definition precise. Ces expressions, très comprehensives, embrassent toutes les fautes que leur auteur pouvait éviter avec plus de prévoyance, de soins, de diligence. L’agent est responsable parce qu’il aurait pu empêcher l’accident de se produire en agissant avec plus de prudence. La négligence parait viser plus spécialement les imprudences commises par voie d’omission d’abstention ou d’inaction.
+L’inattention est aussi une forme spéciale d’imprudence, consistant dans une étourderie ou une inexcusable légèreté» .7
+19. It has also been established that imprudence is another form of “l’imprévoyance” whereby “[…] L’agent, ici, connaissait la nature et les dangers de son activité, il savait quelles précautions il convenait de prendre, mais il a omis de conformer ses gestes à ce que la situation commandait. » 8
+20. The test as to whether the accused is guilty of driving by imprudence is therefore an objective one and the onus is on the prosecution to prove that the accused has departed from the standard of a competent and careful driver in all the circumstances of the case.9 It is to be further noted that a person is guilty of careless driving once he has departed from the required standard of driving notwithstanding whether this was due to negligence, incompetence, inexperience, recklessness or even his deliberate intention.10
+21. Having said that, I have taken note that it is not disputed that a road accident occurred between the car of the accused and the complainant’s motorcycle. It is common ground that at the time of the accident, the complainant had right of precedence. It is also noted that the point of impact is not disputed. However the circumstances leading to the road accident are highly disputed.
+22. According to the plan, it is clear that from the markings of the two vehicles after the accident, namely at points A (position of private car), M (position of the motorcycle) it is
+7 Garcon Code Pénal Annoté, articles 319-320 8 Traité de Droit Criminel- Droit Pénal Spécial by André Vitu (1982 Ed) Tome II, para 1772 2o, referred to in Mohamed v R (1988 MR 126)
+9 Dangerous, Careless and Inconsiderate Driving, Wilkinson’s Road Traffic Offences 29th Ed, Mainwork, Chapter 5- Dangerous, Careless and Inconsiderate Driving, etc Dangerous, Careless and Inconsiderate Driving, note 5-54 10 Ibid, note 5-55
+clear that the accused was emerging from a less important road to go on across the first two lanes of the main road towards the third lane towards Pailles when the accused’s vehicle was hit by the motorcycle of the complainant on the second lane towards Port Louis 23. Having said so, I have observed that the defence of the accused is that the complainant was riding at more than 30Km/hr and that he had only defence of the accused is that the motorcycle hit his car from the back whereas the case for the prosecution is that the accused emerged abruptly to go on the third lane and did not take the necessary precautions prior to doing so. Nevertheless there is no independent witness to substantiate either version save and except for the rough plan drawn up after the accident and the damages noted in the examiner’s report.
+24. With regard to the speed of the complainant, it is important to highlight that although learned counsel for the accused tried to put a number to the speed of the complainant, it is apposite to note that it has been established that “[…] In order to comply with the requisite standard of care (i.e. that of a reasonable, prudent and competent driver) a driver had to drive at such a speed as to be in a position to maintain control of his vehicle…”11. As such it is not necessary for the precise speed of the motorcycle of the complainant to be determined since what has to be determined is whether the accused had control of his vehicle or lost control of it as he was driving too fast in view of the prevailing conditions and had therefore been imprudent12
+25. Moreover, the implication of a yellow box on a road is to avoid congestion and to allow the traffic from less important roads to emerge on main roads. As such, when there is a heavy traffic along the two lanes towards Port Louis, particularly when it is a busy and congested, any emerging vehicle should be very careful in crossing the yellow box.
+26. I am therefore of the view that as rightly stated by counsel for the defence, the complainant had precedence and therefore the accused being the driver emerging from a less important road, as a reasonable and prudent driver, it was incumbent on the accused to stop and verify for any oncoming traffic despite having been signalled by other drivers, before proceeding further and crossing the yellow box.
+11 Para 5-66 of Wilkinson’s Road Traffic Offences,29th Ed, Chapter 5- Dangerous, Careless and Inconsiderate Driving, etc 12 Crossland v DPP [1988] 3 All ER 712
+27. I completely disagree with the line of reasoning of the defence with regard to the accused being in an idle position and being an obstacle of the road when in fact it is admitted under oath by the accused that he was proceeding towards the third lane.
+28. It is certainly not a situation where the driver was suddenly confronted by an emergency for instance an obstacle and therefore whether it was reasonable for him to have acted as he did13.
+29. However, in the present matter no evidence has been adduced to show that the accused was given permission to proceed towards the third lane. The evidence of the prosecution indeed shows that the manoeuvre of the accused falls short from a prudent, competent and reasonable driver which caused the injuries to the complainant as a result of the accident.
+30. On the basis of the aforementioned I find that the prosecution has proved its case beyond reasonable doubt and I accordingly find the accused guilty as charged.
+[Delivered by: Bibi Azna BHOLAH (Ms), District Magistrate]
+[Delivered on: 20 January 2023]
+13 R v Bristol Crown Court Ex p. Jones; Jones v Chief Constable of Avon and Somerset Constabulary [1986] R.T.R
