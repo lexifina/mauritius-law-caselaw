@@ -1,0 +1,41 @@
+# Mauritius Ports Authority v J. D. Lucien i.p.o SICOM (2)
+
+- Court: Intermediate
+- Delivered: 2023-01-30
+- Number: 2023 INT 24
+- Source: <https://supremecourt.govmu.org/system/files/judgment/5623473/mauritius-ports-authority-v-j-d-lucien-ipo-sicom-2.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/5623473>
+
+Mauritius Ports Authority v J. D. Lucien i.p.o SICOM (2)
+2023 INT 24
+THE INTERMEDIATE COURT OF MAURITIUS (Civil Division)
+Cause No.: 854/2016 In the matter of:
+The Mauritius Ports Authority Plaintiff v Mr. Jacques Desiré Lucien Defendant In the presence of:
+State Insurance Company of Mauritius Ltd Co-Defendant RULING
+Plaintiff has lodged an amended proecipe dated 26th October 2021, claiming from Defendant the sum of Rs. 405,049.71/-, made of Rs. 373,892.04/-, representing overpaid pension to the latter from 1st January 2010 to 31st December 2014, and Rs. 31,157.67/-, representing overpayment of end of year bonus to the latter for the years 1st January 2011 to 31 December 2014.
+In an amended plea dated 11th March 2022, Defendant has raised the following plea in limine litis:
+“Defendant avers that ex facie the pleadings, the cause of action of the Plaintiff is based on the consequences of a contract of employment. In these circumstances, as there is a cause juridique to the alleged claim of the Plaintiff, the latter cannot claim any refund from the Defendant. The Defendant therefore prays that the Amended Proecipe dated 26.01.2021 (hereinafter referred to as the ‘Amended Proecipe’) be set aside with costs.”
+Submissions were offered by both Learned counsel appearing for the Plaintiff and Defendant.
+No submission was offered on behalf of Co-Defendant, who at the outset, informed that Court that it will abide by the decision of the Court in this case.
+Submissions on behalf of Defendant Learned Counsel for Defendant contends that since there is a “cause juridique” to the payment in the first place in as much as there was a contract of employment between the parties which resulted into the payment of pension to Defendant. This contract of employment bars Plaintiff from trying to recover whatever has been paid to Defendant by it. Further, he submitted that Article 1238 of the Code Civil Mauricien (CCM) prevents an action to recover such funds.
+He referred the Court to commentary by Alain Bénabent, Professeur à la Faculté de droit de Paris X-Nanterre in a Cour de Cassation decision of 27th February 1987 in support of the “cause juridique” defence, as well as Jurisprudence Générale Dalloz, Code Annotés, Nouveau Code Civil, 1903-1905, Pandectes Françaises 1893 Volume Obligations and Code Civil Annoté 1936 in support of the application of Article 1238 to the present action.
+Submissions of Plaintiff Learned Counsel for Plaintiff submitted that the cause of action of Plaintiff is based on Articles 1376 and 1377 of the CCM and pertains to “paiement de l’indu”. Plaintiff, he submitted, is the owner of the money from which the payment arose, and Plaintiff does not have to demonstrate “bonne foi” or “mauvaise foi” because “bonne foi” has a different significance when it comes to “paiement de l’indu”. Article 1238 of the CCM finds no application therefore to the present action.
+He referred the Court to paragraph 32 of Notarial Repertoire Dr Français 1987. The case for Plaintiff is overpayment due to an erroneous conversion which is different from overpayment “en connaissance de cause”.
+Analysis Ex-facie the pleadings, the case for Plaintiff is aimed at recovering overpayment of pension and bonuses to Defendant and, following verifications, it was found that these overpayments resulted from wrong computation following an erroneous conversion of the latter’s salary.
+Although in the amended plea, Defendant only invoked the “cause juridique” leading to the payment of pension to Defendant by Plaintiff, in the answer to particulars in reply to Plaintiff’s demand of particulars on the plea in limine litis, Defendant further invoked the law, contained in Article 1238 of the CCM.
+Counsel on both sides argued the issues raised together, nonetheless.
+The articles relied upon by both Learned Counsel for Plaintiff and Defendant are here reproduced for ease of reference:
+“ 1238. Pour payer valablement, il faut être propriétaire de la chose donnée en paiement, et capable de l’aliéner.
+Néanmoins le paiement d’une somme en argent ou autre chose qui se consomme par l’usage, ne peut être répété contre le créancier qui l’a consommée de bonne foi, quoique le paiement en ait été fait par celui qui n’en était pas propriétaire ou qui n’était pas capable de l’aliéner.
+… 1376. Celui qui reçoit per erreur ou sciemment ce qui ne lui est pas dû, s’oblige à le restituer à celui de qui il l’a indûment reçu.
+1377. Lorsqu’une personne qui, par erreur, se croyait débitrice, a acquitté une dette, elle a le droit de répétition contre le créancier.
+Néanmoins ce droit cesse dans le cas où le créancier a supprimé son titre par suite du paiement, sauf le recours de celui qui a payé contre le véritable débiteur.
+’’
+It is undisputed that the payment of pension to Defendant arises out of a “cause juridique” from the initial contract of employment between Plaintiff and Defendant. It is the claiming back of an overpayment which was made in the pension of Defendant which is being contested. To a question from this Court, Learned Counsel for Defendant agreed that it was not the pension being claimed back, however, he submitted that it was “what they considered to be an overpayment” which is being claimed. It is worth noting that there is no contention that there has indeed been an overpayment by Plaintiff to Defendant in Defendant’s pleadings. Although, at paragraph 3 of the amended plea, it is averred that, after being made aware of the re-computation of pensions, he enquired with the Co-Defendant and a préposé of the latter who attended to him and confirmed to him that his monthly revised pension was Rs. 25,048.81. There is no evidence of these averments yet before this Court.
+This Court has not been offered any explanation by the Defendant as to how Plaintiff is precluded from claiming an overpayment which would technically be extraneous to the
+“cause juridique” giving rise to the pension payment in the first place.
+Further, in support of the plea in limine litis that the payments result from a “cause juridique” arising from the initial contract of employment between Plaintiff and Defendant,
+Defendant made reference to a commentary by Professeur Alain Bénabent (supra). This Court finds that Defendant has cherry-picked one sentence from the said commentary, which seemingly supports his contention, that is “Le «caractère volontaire du paiement» s’oppose à toute repetition de l’indu, alors même qu’il est certain que la dette n’éxistait pas”. This commentary however offers some guidance pertaining to what needs to be proved by the claimant who has paid an ‘indu’ to a ‘créancier’. If anything, this commentary supports the case for Plaintiff who has clearly ex-facie the pleadings, buttressed its claim upon Articles 1376 and 1377 of the CCM and averred that such payment arose through error.
+No arguments have been offered by Plaintiff on the non-applicability of Article 1238 in defending a claim under Articles 1376 and 1377. There are different elements to be satisfied for it to be effective. In Jurisprudence Générale Dalloz (supra) at paragraphs 54 and 55, it is set out that “ Lorsque le payement, fait par une personne incapable d’aliéner ou nonpropriétaire, a consisté dans une somme d’argent ou dans une chose qui se consomme par l’usage, le créancier n’est plus exposé à aucune répétition s’il l’a consommée de bonne foi… Pour que la disposition de l’art 1238, § 2 soit applicable, il faut 1⁰ que la chose ait été consommée ; 2⁰ que la consommation ait eu lieu de bonne fois…’’ (underlinings mine)
+In the present matter, this Court has no evidence before it to be satisfied of the applicability of Article 1238 at this stage of the proceedings. In the absence of any evidence, this Court finds that the plea in limine litis raised by the Defendant is premature and sets it aside.
+K. Poollay Mootien Magistrate 30th January 2023
