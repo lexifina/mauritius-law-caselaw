@@ -1,0 +1,30 @@
+# Police v. Vishal Kaitoo
+
+- Court: Intermediate
+- Delivered: 2023-01-31
+- Number: 2023 INT 30
+- Source: <https://supremecourt.govmu.org/system/files/judgment/5643983/police-v-vishal-kaitoo.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/5643983>
+
+Police v. Vishal Kaitoo
+2023 INT 30
+IN THE INTERMEDIATE COURT OF MAURITIUS
+CN: - 386/2018 In the matter of: -
+Police v.
+Vishal Kaitoo JUDGMENT
+Accused stands charged with the offence of unlawfully and by imprudence, whilst driving a motor vehicle, on a road, involuntarily commit a homicide in breach of section 239 (1) of the Criminal Code coupled with Sections 52 (Second Schedule) and 133 of the Road Traffic Act.
+Accused pleaded not guilty and was represented by counsel.
+It is the case for the prosecution that on 21st December 2015, there occurred an accident along New Link Road, Beau Songes, involving a taxi bus bearing registration number 3408 JU 11, driven by accused, and a private van bearing registration number 1973 AP 07, driven by one Jean Andy Thierry Chowrimootoo, which caused the death of six (6) persons. The circumstances of the accident as related by Mr Roohun Ramchurn, is that on the material day at around 04 00 hrs, he got a lift back home with the driver of the private van. He did not know the driver of the van. They were driving along the Beau Songes New Link Road, proceeding towards Vacoas from the direction of Flic en Flac, in the fast lane when he saw a car followed by a bus coming from the opposite direction. The bus overtook the car and collided with the private van in the fast lane.
+Mrs Lan Niouk Kiau Umrit, deposed and confirmed that she was driving her car at the material time and that there was a bus behind her, which overtook her over a continuous white line.
+Shortly afterwards, she heard a crash. She did not witness the accident itself.
+Accused as per his unsworn version in his statement given under caution to the police is that he had already overtaken the car and returned to his lane, on the left-hand side of the road when proceeding towards Flic en Flac, when the private van entered his lane and collided with his vehicle.
+I have considered the evidence adduced as well as the demeanour of the respective witnesses. It is the version of witness Mrs Umrit that the bus overtook her at point F and that shortly afterwards that she heard a crash. She was not cross examined and I am satisfied from her version that the bus overtook her at point F over an uninterrupted white line. I am further satisfied from Doc AA1 and the points indicated by the witness, that she had driven over a distance of 207 metres after the bus had overtaken her when she heard the noise.
+[Point F to G]
+Now, the fact that the bus overtook the car over an uninterrupted white line in itself does not mean that that the driver of the bus was responsible for the accident. As regards, the accident itself and more particularly, where the collision occurred, I have considered the testimony of witness Mr Roohun Ramchurn, on whose version the case for the prosecution essentially rests as well as documents produced in court. I note that Mr Ramchurn stated in examination in chief that the accident occurred when the bus overtook the private van and entered the fast lane. However, in cross examination, he then conceded that the bus had overtaken the white car and driven over a distance before the accident occurred and that in fact, the accident occurred when the bus was partially in the fast lane and partially back in its lane. The witness also stated that he had not drunk alcohol on the material day and when confronted with his statement to the police, that he had consumed alcohol stated that he could not remember. I find both inconsistencies to materially undermine his credibility. Furthermore, I am satisfied from the evidence of Mrs Umrit that she drove over a distance of 207 metres before she heard the collision and that this contradicts the version of Mr Ramchurn that the bus overtook the car of Mr Umrit and collided with the van in which he was travelling. I therefore find that I cannot safely rely solely on his testimony in court as regards the circumstances of the accident.
+Furthermore, in Doc AA2, it is noted that there are what is referred to in the plan as “tyre impressions” at point M which lead towards the point of impact [Point N] as indicated by Mr Ramchurn. These are referred to by PC Boodram as brake impressions in his evidence in court. I have given due consideration to same and find that I cannot safely rely on the evidence on record to find beyond reasonable doubt that these brake impressions belong to the bus, inasmuch as, firstly, it is the evidence of PC Boodram that there were no tyre impressions on the brake marks so that the FSL were not called to examine the tyres and confirm that these belong to the bus. Secondly, it is the version of PC Boodram in court, that he saw that the brake impressions stopped at the bus, near his offside tyre, but this is not supported in the plan, nor can this be seen in the photographs produced in court. In Doc R7, the brake impressions close to the uninterrupted white line appear to stop at the white line and never encroached it.
+Inspector Noorally also referred to a second set of brake impressions which he circled in Doc R 7, located closer to the interrupted white line. These are not mentioned by PC Boodram, are not in the plan and are very faint in the photograph itself, and I cannot safely rely on these brake impressions to draw any conclusions.
+Taking the above into consideration, coupled with the fact that as per Doc AA2, debris was scattered in several places between points U and N, I find that I cannot safely conclude on the evidence adduced, that the point of impact occurred at point N.
+I therefore find that the prosecution has failed to prove its case beyond reasonable doubt and I accordingly dismiss the case against the accused.
+S Chui Gunness
+[Judgment delivered by S Chui Gunness (Mrs) Intermediate Court Magistrate]
+[Judgment delivered on 31st January 2023]
