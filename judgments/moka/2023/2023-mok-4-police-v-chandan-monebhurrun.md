@@ -1,0 +1,31 @@
+# Police v Chandan Monebhurrun
+
+- Court: Moka
+- Delivered: 2023-03-17
+- Number: 2023 MOK 4
+- Source: <https://supremecourt.govmu.org/system/files/judgment/6142783/police-v-chandan-monebhurrun.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/6142783>
+
+Police v Chandan Monebhurrun
+2023 MOK 4
+In the District of Moka CN 2764/19
+Police
+v
+Chandan Monebhurrun
+Ruling 1. The applicant is being prosecuted for Larceny in breach of section 301(1) of the Criminal Code. Accused has pleaded not guilty to the charge and he is represented by counsel. At the start of trial, Defence has first made a motion that the case ought to be dismissed against the accused on the basis that the information was drafted in a vague manner and the date of the offence was too extensive a gap to afford the accused a reasonable opportunity to prepare its defence fairly. The matter was referred to the Director of Public Prosecutions who then moved to amend the information, more specifically so that the date of the offence be read “between 6th January 2018 to end of February 2018 instead of 28th December 2017 to 14th March 2018. This motion was objected to by the defence and arguments were heard on the matter.
+Submissions of Prosecution 2. Prosecution submitted that the whole purpose of the amendment was to bring greater precision to the date of the offence. It was the contention of prosecution that the amendment was not made to cure a fatal defect of the information. At the time that accused was duly cautioned, he had the opportunity to give his version of facts over a more extensive period and was made aware of all the elements pertaining to the offence.
+The amendment in question was therefore not to completely change the dates of the offence but rather bring more precision. Prosecution also relied on a list of authorities, i.e.
+Bungaroo v Queen 1975 MR 1 and Venkiah v The Queen 1984 MR 62.
+Submissions of Counsel 3. Defence counsel was of the view that the amendment was still extensive. Reliance was placed upon Hurry v The Queen 1958 MR 274, C.S Jean Louis v The State 2000 SCJ 153, Easton v The State & Anor 2013 SCJ 33 & Police v D.L Orion 2019 INT 71. It is his contention that accused was never confronted with the exact date of the offence and therefore, he is not in a position to properly prepare his defence in view of the extensive period on the information. He was therefore of the opinion that this defect could not be cured.
+Court’s appraisal 4. Section 73(1) of the District and Intermediate (Criminal Jurisdiction Act) reads that:
+“No objection shall be allowed to the information, for any alleged defect in its substance or form, or for any variance which, in the opinion of the Magistrate, is not material to the merits of the case between such information and the evidence adduced in support of the charge”.
+It is trite law than an amendment to the information can be made at any stage of proceedings. The basic principles for amendment of information is that “(a) an information may be defective, as distinct from being thoroughly bad (e.g. because it discloses no offence at all or is tainted with duplicity);
+(b) If the defect is of no consequence and the accused cannot have been misled in any way, there may not even be cause for amendment at all;
+(c) If the defect is material and there is any likelihood of prejudice, because the accused may have been misled into preparing and presenting a defence to a different set of circumstances or not presenting one at all, the information should be amended at the earliest opportunity and the accused must be given every opportunity, either by himself or through his counsel, to object to the proposed amendment and, if it is made, to present his defence to the new charge, if necessary by
+the biais of an adjournment and to cross-examine the prosecution witness again or call other witnesses in his defence;
+(d)If there is or can be no likelihood of prejudice, more particularly if it is patent that the accused was all along fully aware of the real charge against him and has had every opportunity of saying what he had to say, there is no need or duty to amend the information for the purpose of enabling the accused to put forward a new defence but there is simply a need and a duty to cure the defect in the information so that it discloses the proper offence and it can tally with the conviction.”
+5. The test for amending the date of an offence is set out in Easton v The State & Anor 2013 SCJ 33. The court has to consider whether the defect in the date of the offence as averred in the information can be cured by an amendment to the information which is not likely to deceive, mislead or cause prejudice to the accused. I have duly considered the submissions of both parties and the relevant case law. I note that the defence first complained that the dates were too extensive. In reply, the prosecution amended the information to shorten the period at which the alleged offence was committed.
+6. I do not believe that the amendment is a defect as such nor that it is even material. The amendment was brought only to bring more precision to the information. Accused cannot plead that he has been prejudiced or misled in his defence as he was not confronted to another set of facts or dates where he was duly cautioned for the said offence. In Venkiah v the Queen 1984 MR 62, the court held that “the longer the interval between arraignment and amendment, the more likely it is that injustice will be caused.” In this particular case, this amendment is being brought when trial has not yet started and no evidence has been adduced up to now. The court is also of the view that no evidence was adduced as to the possible prejudice which the accused may suffer. Accused was fully aware of the charge against him and the said charge remains the same even if an amendment is made on the date of the information. The accused will have every opportunity to present his defence and counsel representing him will also be able to cross examine all the prosecution witnesses.
+7. I therefore find the objection raised is untenable and allow the amendment to the information.
+Mrs Ngan Chai King Senior District Magistrate of Moka
+17/3/23
