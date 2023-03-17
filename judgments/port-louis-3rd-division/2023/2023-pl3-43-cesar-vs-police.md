@@ -1,0 +1,56 @@
+# Cesar vs Police
+
+- Court: Port Louis 3rd Division
+- Delivered: 2023-03-17
+- Number: 2023 PL3 43
+- Source: <https://supremecourt.govmu.org/system/files/judgment/6146347/cesar-vs-police.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/6146347>
+
+Cesar vs Police
+2023 PL3 43
+IN THE DISTRICT COURT OF PORT LOUIS (THIRD DIVISION)
+In the matter of:
+PCN1040/23
+JASON CEDRIC CESAR The Applicant VS
+POLICE The Respondent BAIL RULING
+1. The Applicant stands provisionally charged with the offence of “Money laundering” for having allegedly, on or about 26 September 2022, willfully and unlawfully, been in possession of property which, in whole or in part, directly or indirectly, represented the proceeds of crime.
+2. The provisional charge was lodged on 28 February 2023 and the Respondent objected to the Applicant’s release on bail on the basis that there is reasonable ground to believe that, if released on bail, the Applicant is likely to interfere with witnesses and tamper with evidence.
+3. On 7 March 2023, the Applicant, through his learned counsel, moved to be admitted to bail and the bail hearing was held on 13 March 2023 and 14 March 2023.
+Case for the Respondent 4. The enquiring officer testified to the effect that the Applicant was suspected of being a “prête nom” for Mr Jean Hubert Celerine, who was condemned to seven years of imprisonment by the Tribunal de Saint Denis for drug trafficking offences. An investigation was launched with regards to the properties of the said Mr Celerine. In the course of the investigation, it was
+revealed that the Applicant owned a vessel of which he was not the registered owner. The enquiry in respect of the Applicant was initiated on 24 February 2023 and the latter was arrested on 27 February 2023.
+5. The enquiring officer, in addressing the basis of the objection to the Applicant’s release on bail, testified to the effect that:
+(a) The Applicant may face a heavy penalty if he is found guilty;
+(b) There are documentary evidence in possession of the ICAC including the deed of sale;
+(c) There are several witnesses who have been interviewed and who will be interviewed and several identification exercises which will have to be carried out;
+(d) The ICAC anticipates that there will be more witnesses in view of the evolution of the enquiry, the statement recorded from the Applicant, and since the Applicant’s mobile phone has been secured;
+(e) The IT report is being awaited for and it is believed that incriminating evidence against the Applicant will be gathered therefrom;
+(f) The Applicant was called on 24 February 2023 to give his version of events. After his statement was recorded, he was allowed to leave. On Monday 27 February 2023, the ICAC received a correspondence from the person who sold the vessel. Accordingly, the Respondent believes that there has been communication between the Applicant and the witness, and that the former has interfered with the latter.
+(g) The vessel, subject matter of the provisional charge, was in the yard of a suspect at Tombeau Bay. The vessel was displaced and was found in a wasteland in Riche Terre without the engine. The Respondent believes that if the Applicant is released on bail, he will tamper with evidence i.e. deed of sale and contracts.
+6. It emanated from the cross-examination of the enquiring officer that the risk of interference stems from the letter which was sent by an individual on 27 February 2023 to the ICAC.
+According to him, since the version given by the said individual in his letter was the same as the version given by the Applicant, the Applicant has interfered with him. It is to be noted that no statement was recorded from the said individual. The explanation given by the enquiring officer was that there were other statements from other individuals to be recorded beforehand.
+7. It further emanated from his cross-examination that the Applicant’s version with regards to the vessel is that he sold the same in October 2022. According to the enquiring officer, the vessel was sold to a fictitious person. Additionally, as to evidence secured by the police, the enquiring officer agreed that the Applicant’s mobile phone, pen drive and laptop have been secured as well as the vessel and the engines thereof and that a search has already been conducted. When asked about the evidence with which the Applicant would tamper, the enquiring officer initially replied “witness”. When pressed to answer the question, he stated
+“there are documents”.
+8. It is to be noted that on several occasions, the enquiring officer was not in a position to answer questions in cross-examination, amongst the issues upon which he could not offer clarification, are:
+(a) whether in the five statements which were recorded from the Applicant, the name Jean Hubert Celerine or his alias “Franklin” were mentioned;
+(b) whether the letter received on 27 February 2023 was posted or hand delivered;
+(c) whether there were press articles disclosing the name of the Applicant and the fact that the vessel had been seized.
+9. Upon questions being asked by the court, the enquiring officer confirmed that the individual who sent the letter made no mention therein of having been contacted or approached by the Applicant. Further, the enquiring officer confirmed that the name of the Applicant had been published in the media when he was called to give a statement at the ICAC.
+Case for the Applicant 10. The Applicant, who made a statement from the dock, undertook to comply with all bail conditions which the court may impose.
+Assessment 11. The relevant provisions of the Bail Act 1999 can be found under sections 3 to 7 thereof.
+Further, the guiding principles governing bail have been clearly laid down in the cases of Maloupe vs The District Magistrate of Grand Port [2000 SCJ 233], Hurnam vs The State [2005 UKPC 49] and Deelchand vs Director of Public Prosecutions & Ors [2005
+SCJ 215]. I do not propose to repeat the guiding principles set out in these judgments, which principles shall be applied to the present case.
+12. Since in the present matter, the objections raised relate to the risk of interference and tampering, the following extract from the case Deelchand (supra) finds all of its relevance:
+“It would be preposterous to hold the view that in each and every application for bail, it would suffice that an enquiring officer should express his fear that the applicant would interfere with one or more witnesses for the accused to be denied bail on that ground. To satisfy the court that there is a serious risk of interference with a witness, satisfactory reasons, and appropriate evidence in connection thereof where appropriate, should be given to establish the probability of interference with that witness by the applicant.” (emphasis is mine)
+13. Concerning the risk of tampering with evidence, in accordance with the testimony of the enquiring officer, the vessel, property subject matter of the present provisional charge, as well as the deed of sale thereof, the mobile phone, laptop and pen drive of the Applicant have all been secured by the ICAC and a search has already been conducted. The enquiring officer stated in his examination in chief that the deed of sale and contracts could be tampered with. I note that the deed of sale has already been secured and there is no indication as to the contracts the enquiring was referring to and whether the same were believed to be in possession of the Applicant. Further, when pressed in cross-examination to identify which evidence was at risk of being tampered with, the officer answered that there were documents but he did not identify the same. Accordingly, I fail to appreciate which evidence was being identified by the prosecution as being at risk of being tampered with by the Applicant.
+14. In support of this ground of objection, the enquiring officer stated that the vessel in question has been displaced and hence the Applicant has tampered with it. There is no evidence on record to establish or to give rise to a likelihood that the Applicant was involved in displacing the said vessel, which vessel was not being kept on the latter’s property.
+15. In light of the foregoing, I am of the view that the Respondent has failed to establish the likelihood and plausibility of the risk of tampering. I accordingly find that the afore-stated ground of objection stems from mere apprehensions and has not been substantiated by the Respondent.
+16. With regards to the risk of interference with witnesses, I note that two reasons were put forward by the prosecution in support thereof. Firstly, the letter sent by the individual on 27 February 2023 wherein he gave the same version of events as the Applicant, and secondly, the existence of several witnesses and suspects which had been and were yet to be interviewed and arrested. The Respondent, to successfully substantiate this ground of objection, must satisfy the court that there is a serious risk of interference with witnesses (Deelchand (supra)). I note that there is no evidence on record that the Applicant has threatened or influenced witnesses, or made admissions that he intended to do so. With regards to the letter in question, not only is there no indication if the same was sent before or after the Applicant gave his statement, there is also no mention therein that the Applicant influenced the individual to give such a version of events. The enquiring officer stated himself that several letters of the same nature were being received by the ICAC from several individuals, that the matter was publicised, and above all, the ICAC has opted not to record any statement from the said individual despite their suspicions that there has been interference. Further, as submitted by the learned counsel for the Applicant, if the version of the Applicant is the truth, there is nothing sinister that the version of the individual, who sold the vessel to him, will tally with his.
+17. Turning to the second reason put forward by the Respondent in substantiating its ground of objection, I am of the view that the mere fact that suspects have not yet been apprehended and witnesses not yet interviewed do not, on their own, give rise to a risk of interference, the more so, one which would justify the pre-trial detention of a suspect.
+18. In light of the reasons given by the Respondent and the evidence adduced thereby, I am not satisfied that there has been interference, or that there is a serious risk of interference if the Applicant is released on bail. The Respondent has therefore failed to substantiate this ground of objection.
+Finding
+19. Having found that none of the grounds of objection raised by the Respondent have been substantiated thereby, I find that the Applicant ought to be admitted to bail, subject to the following conditions:
+(a) The Applicant shall furnish a surety of Rs.50,000/- in cheque;
+(b) The Applicant shall enter into a recognizance in his own name of Rs.200,000/-;
+(c) The Applicant shall not, directly or indirectly, contact any witnesses in the present matter;
+(d) The Applicant is to have with him a mobile phone in good working condition at all times, and shall communicate the number thereof to the enquiry officers so that he may be contacted by the police if necessary.
+M. V. MAYER District Magistrate 17 March 2023
