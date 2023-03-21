@@ -1,0 +1,39 @@
+# Police v. Will Townsend
+
+- Court: Intermediate
+- Delivered: 2023-03-21
+- Number: 2023 INT 75
+- Source: <https://supremecourt.govmu.org/system/files/judgment/6200729/police-v-will-townsend.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/6200729>
+
+Police v. Will Townsend
+2023 INT 75
+IN THE INTERMEDIATE COURT OF MAURITIUS
+CN: - 541/17 In the matter: -
+Police v.
+Will Townsend JUDGMENT
+Accused stands charged under two counts of the information with the offence of unlawfully and knowingly giving a statement which is false in breach of sections 42 (1) (a), (4) of the Dangerous Drugs Act. Accused pleaded not guilty and was represented by counsel.
+It is the case for the prosecution that as part of a police enquiry into a case of importation of heroin, police effected a search at the place of the accused and secured certain articles, including an Emtel starter pack without the SIM card for telephone number 717 2241. CI Moonesawmy in cross examination agreed that that the basis for prosecuting accused under the present information is the answers given by accused in his statement dated 13th April 2011 under caution to the police, more particularly at folio 573583 where he denied that the police secured an Emtel starter pack without the SIM card for telephone number 717 2241.
+Learned Senior Counsel appearing for the accused submitted that firstly, no evidence was adduced with regards to count 2. As regards count 1, the submission of counsel was directed towards the circumstances in which the alleged false statement was made; the accused allegedly made the statement as a result of a raid effected at his premises. It is not, in the submission of learned Senior Counsel a case of knowingly making a false statement. As such the denial of the accused at Folio 5735583 is part is part of his defence and cannot form the
+basis of a prosecution. In the submission of learned Senior Counsel, the offence of making a false or misleading statement created under section 42 (1) of Dangerous Drugs Act is not aimed at a person who makes a denial of an alleged fact in the context of a defence statement given to the police. Learned Senior Counsel cited the case of Leste v. The State 1999 SCJ 266 and Louis Jimmy Marthe v. The State 2010 SCJ 142.
+The particulars of the information under which the accused is charged is as follows: -
+(1) Under count 1, that the accused, “gave a statement which was recorded by PS 7735 Moonesawmy to the effect that on the 13th day of April two thousand and eleven, at about 09 00 hours, when ADSU Officers effected a search at his place, at no point in time did they find and secure an Emtel Starter Pack No 717 2241 without SIM Card bearing No 8923002401692133245, statement which is in fact false”;
+(2) Under count 2, that the accused, “gave a statement which was recorded by PS 7735 Moonesawmy to the effect that he never went to Emeraude Bleu Villa, Flic en Flac and enquire as to whether the Villa accommodates foreigners and local people and the fees charged for renting a room as stated by the Security Officer of the said Villa, Mr Jean Serge Francisco Clair, statement which is in fact false”.
+I agree with learned Senior Counsel that no evidence was adduced as regards count 2, so that I do not find that the prosecution has proved count 2 beyond reasonable doubt. I therefore dismiss count 2 against the accused.
+As regards count 1, section 42 (1)(a) of the Dangerous Drugs Act provides that; “Any person who, in connection with any drug offence or for any other purpose relevant to this Act -
+knowingly or recklessly makes a declaration or statement which is false or misleading shall commit an offence”
+The decision in Leste (supra) is not an authority for section 42 of the Dangerous Drugs Act.
+The decision in Leste (supra) relates to an offence of effecting public mischief under section 298 of the Criminal Code. In my view section 42 (1) (a) of the Dangerous Drugs Act creates an offence which is specific to drug offences.
+The decision of the case of Marthe (supra) whilst dealing with section 42 (1) (a) of the Dangerous Drugs Act, deals with the “intrinsic unfairness of using a statement made by way of defence to one charge as a basis for charging him, on the same information, with another offence”. [emphasis added] This is not the case in the present information.
+I have considered the submissions of learned Senior Counsel and I do not agree that the accused was not informed that the Emtel starter pack which was secured from his bedroom was in connection with a drug offence. I note that in the statement of accused dated 13th April 2011, accused was informed that “he would be interviewed in connection with the present case of Drug Dealing Importation of Heroin Vide OB 1519/2011 ADSU which was explained to him”. This was not challenged and I am therefore of the view that the accused was aware that the contents of his statement was being recorded in connection with the drug offence.
+It however remains the case that the onus rests on the prosecution to prove that the alleged statement was false, that a complaint was made in that respect and that the accused was given the opportunity of rebutting the alleged allegation that his statement was false. In the present case, I do not find that the prosecution has proved that accused gave a statement
+“which was recorded by PS 7735 Moonesawmy to the effect that on the 13th day of April two thousand and eleven, at about 09 00 hours, when ADSU Officers effected a search at his place, at no point in time did they find and secure an Emtel Starter Pack No 717 2241 without SIM Card bearing No 8923002401692133245”. Indeed, I am of the view that the information as drafted should be distinguished from the evidence led in this case that is, one where the accused in reply to a question from the police agreed that two orange SIM cards were found on a wardrobe in his bedroom but merely denied that the starter pack Emtel was found on the wardrobe in his bedroom. [emphasis added]
+Furthermore, in the course of researching the present issue, I came across the case of Mohammad Ehsaan Jhootoo v. The State 2013 SCJ 373 which I am of the view is relevant here and I quote, “The statement on which Count 2 is based and on which the learned Magistrate relied to convict him was a part of a defence statement which appellant had given in response to a charge of possession of 50 packets of cannabis under section 30(1)(f)(i),
+41(1)(i)(2), 45(1), 47(5)(a) and 48 of the Dangerous Drugs Act 41 of 2000 as amended by Act 5 29 of 2003 (“the Act”). There is no defence statement for, and indeed, a complaint of giving false statements in relation to the drug dealing offence, in breach of sections 42(1)(a)(4) of the Act was never put to him.
+[14] It is our view, therefore, that the appellant did not have a fair hearing in the circumstances.
+The same thing would apply to the charge under Count 3. For the same reason, we take the view that the conviction cannot stand.” Inasmuch as no evidence was adduced by the prosecution that the accused was informed of an offence under section 42 (1) (a) of the Dangerous Drugs Act at the enquiry stage or that a defence statement was recorded from accused with regards to the charge under section 42
+(1) (a) of the Dangerous Drugs Act, I find that the accused cannot be said to have benefitted from a fair hearing.
+For all the above reasons, I do not find that the prosecution has proved count 1 beyond reasonable doubt and I am further of the view that the fact that the accused was never informed of an offence under section 42 (1) (a) denied him of a fair hearing. I therefore dismiss count 1 against the accused.
+S Chui Gunness
+[Judgment delivered by S Chui Gunness (Mrs) Intermediate Court Magistrate]
+[Judgment delivered on 21st March 2023]
