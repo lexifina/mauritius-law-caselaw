@@ -1,0 +1,84 @@
+# D.Judhun v C.Jodhun & Ors
+
+- Court: Intermediate
+- Delivered: 2023-05-31
+- Number: 2023 INT 138
+- Source: <https://supremecourt.govmu.org/system/files/judgment/6900721/djudhun-v-cjodhun-ors.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/6900721>
+
+D.Judhun v C.Jodhun & Ors
+2023 INT 138
+Cn: -1858/16
+THE INTERMEDIATE COURT OF MAURITIUS (Civil Division)
+In the matter of: -
+Dhananjay Judhun
+Plaintiff v
+1. Chandradip Jodhun
+2. Akhilesh Jodhun
+3. Sokwantee Jodhun
+Defendants
+JUDGMENT
+In his 3rd Amended Proecipe dated 19.03.19, the Plaintiff alleges that the Defendants are not on good terms with him. They have willfully, unlawfully, knowingly and in bad faith made false and malicious declarations against him in the past. The Plaintiff further avers that by their acts, doings and/or omissions, the Defendants committed a ‘faute’ towards him as a result of which he has suffered and is still suffering considerable hardship, prejudice and damages which he values at Rs 500,000/-. Hence the present claim and prayer for a judgment condemning and ordering the Defendants jointly and in solidum to pay to the Plaintiff the sum of Rs 500,000/. Interests and costs are also claimed.
+The Defendants have put in an Amended Plea denying the claim and averring, in a gist, that the declaration made at Goodlands Police Station was genuine and made in good faith and
+that at all material times, the Plaintiff acted wrongfully and unlawfully. They moved that the plaint be dismissed with costs.
+At the Trial, both parties were legally represented.
+Case for the Plaintiff
+Mrs S. Naiko, Principal Court Officer, was called. She identified and moved to produce the Court records bearing CN 3440/14 and CN 4074/15 from the District Court of Rivière du Rempart, respectively marked as Doc A & B.
+Mrs Naiko was not cross examined.
+Learned Counsel for the Plaintiff then called PC Gokool posted at Goodlands Police Station.
+He identified and moved to produce OB entries 820/12 dated 24.02.12; OB 1813/12 dated 26.04.12; OB 5592/12 dated 22.11.12; OB 5080/12 dated 24.10.12 and OB 5429/12 dated 13.11.12 , respectively marked as Doc C, C1, C2, C3 & C4
+PC Gokool was duly cross examined.
+Lastly, the Plaintiff deposed under solemn affirmation to the effect that he is not on good terms with his relatives, the Defendants, due to a piece of land. He could not say exactly what happened on 24.02.12, but stated that the Defendant No.1 troubled and harassed him by telling him that the said piece of land is not his. On 21.04.12, the Defendant No.1 stated to him « sa terrain la pas pou zot sa, kit sa terrain la aller, mo pas pou laisse zot trankil ».
+On 21.10.12, the Defendant No.3 gave a declaration against him to the effect that he had cut her banana tree and gold fruit tree, following which he was prosecuted before the District Court of Mapou.
+On 13.11.12, the Defendants and other relatives entered his yard and flung stones at him and damaged a plastic basin and a metal basin. The Plaintiff stated that he was injured and had a PF 58. He also gave a declaration at the Police station.
+On 22.11.12, the Defendant No.1 alleged that the Plaintiff had set fire to his sugarcane filed and gave a declaration to that effect, which declaration he stated is false. Following the said declaration, he was prosecuted before the District Court of Mapou. He had to retain services of a Counsel, had to attend Court on several occasions. Eventually the case was dismissed against him. Defendants 2 & 3 were witnesses. Due to the several false accusations against him, he has lodged the present case and claiming Rs 500,000/- as damages. He further stated that he could not complete the construction of his house and build his career due to the acts and doings of the Defendants.
+Plaintiff was duly cross examined and briefly re examined.
+Case was then closed for the Plaintiff.
+Case for the Defendants
+The Defendant No.1, who also represented Defendants No.2 & 3, deposed under solemn affirmation. He stated that the Defendant No.1 is his son whilst the Defendant No.3 is his wife. He confirmed that the Plaintiff is known to him and that they are not on good terms. He could not recollect the alleged statements he made against the Plaintiff. On 21.10.12, he stated that the Plaintiff uprooted his sugarcane and cut banana and gold fruit trees. In that respect he gave a declaration to the Police Station. The case went to Court and they had to attend on several occasions. On 13.11.12, the Plaintiff set fire to his sugarcane field. He denied the claim and denied having made false and malicious declarations against the Plaintiff.
+The Defendant No.1 was duly cross examined.
+Case was then closed for the Defendants.
+Learned Counsel for the Plaintiff left matters in the hands of the Court. Learned Counsel for the Defendants, on the other hand, submitted that there is no evidence of any case of false and malicious denunciations in writing against the Defendants and that the Plaintiff agreed that he acted by mere vengeance. He, therefore, moved that the case be dismissed with costs.
+Analysis
+I have duly considered the pleadings, evidence on record as well as the submissions of Learned Counsel for the Defendants. The following is noted –
+(1) The Plaintiff contends that the Defendants have willfully, unlawfully, knowingly and in bad faith made various false and malicious declarations against him in the past. By their acts, doings and/or omissions, the Defendants have committed a ‘faute’ towards him and as such are liable in damages for same. The Plaintiff’s claim is therefore grounded on ‘faute’.
+(2) Article 1382 of the Code Civil Mauricien provides as follows –
+« Tout fait quelconque, de l'homme, qui cause à autrui un dommage, oblige celui par la faute duquel il est arrivé, à le réparer ».
+Thus, to be entitled to damages, the Plaintiff has to establish ‘faute’’ / ‘fait dommageable’, prejudice and the causal link between the two.
+(3) According to the 3rd Amended Proecipe, the Plaintiff complains about the following acts and doings of the Defendants which allegedly constitute a ‘faute’ towards him –
+(i) On 24.02.12, the Defendant No.1, in the presence of Defendants No.2 and 3 stated the following to the Plaintiff “mo faire piege toi pou to quitte terrain la to allé” and threatened to harm the Plaintiff (OB 820/12);
+(ii) On 21.04.12, the Defendant No.1, came to Plaintiff’s place and stated “kit sa terrain la alle pas zote terrain sa sinon mo pas pou laisse zot trankil” (OB 1813/12);
+(iii) On 21.10.12, the Defendant No.3 acting wilfully, unlawfully and knowingly and in bad faith made a false and malicious declaration against the Plaintiff at
+Goodlands Police Station to the effect that the Plaintiff unlawfully cut her banana tree, gold fruit trees and uprooted her sugar cane. Following the said declaration, the Plaintiff was prosecuted by the Police before the District Court of Rivière du Rempart on a charge of damaging plant in breach of Section 354 of the Criminal Code (CN 7335/14);
+(iv) On 13.11.12, the Defendants and other relatives entered the Plaintiff’s yard and flung stones to his direction and his property. He was injured, one plastic basin and one washing basin were damaged (OB 5429/12);
+(v) On 22.11.12, the Defendant No.1 acting wilfully, unlawfully and knowingly and in bad faith made a false and malicious declaration against the Plaintiff at Goodlands Police to the effect that on 13.11.12, the Plaintiff allegedly set fire to his sugar cane field. Following the said declaration, the Plaintiff was prosecuted by the Police before the District Court of Rivière du Rempart on a charge of Arson in breach of S 346(3) of the Criminal Code (CN 3440/14).
+(4) It now remains to be determined whether the Plaintiff has been able to establish all of the above to the required standard.
+(5) The evidence adduced revealed that the Plaintiff could not come to proof in respect of the statement allegedly made by the Defendant No.1 in presence of Defendants No.2 and 3 on 24.02.12 [Paragraph 3(i) above refers]. Although OB 820/12 was produced (Doc C refers), the Plaintiff could not remember any of its contents and/or explain what it was all about (Pg 13 of transcript dated 06.03.23 refers). In cross examination, he conceded that it was only a pre measure given and that he had no witnesses to the said alleged incident. In the circumstances, I find that the Plaintiff has not been able to establish in what manner the alleged statement made by Defendant No.1 constitute a ‘faute’ nor could he establish any ensuing prejudice therefrom;
+(6) In so far as the statement made on 21.04.12 by the Defendant No.1 is concerned
+[Paragraph 3 (ii) above refers], the Plaintiff merely repeated what the Defendant No.1 allegedly stated to him on that date and produced OB 1813/12 (Doc C1). He did not explain in what manner the said statement caused any harm to him and in cross
+examination, he again conceded that he only gave a pre measure and there were no witnesses to the alleged incident.
+(7) As regard the incident which allegedly occurred on 13.11.12 [Paragraph 3 (iv) above refers], the Plaintiff stated in Court that the Defendant No.1, latter’s wife, their son, their son in law and daughter flung stones at him and he was injured. A metal washing basin and a plastic basin were damaged. It is to be noted that the Plaintiff was not clear about the involvement and/or participation of the three present Defendants during the said incident. In cross examination, when he was questioned on who allegedly flung stones at him following which he was injured, the Plaintiff was confused, incoherent and could not decide as to who allegedly flung stones at him. He started by saying
+“pluiseurs dimounes fine avoye roche la”, then stated that it was only one person who did so (Pg 22-23 of transcript dated 06.03.23 refer). He, at one time, conceded that in his statement to the police, he did not mention “plusieurs dimounes” (Pg 22 of transcript dated 06.03.23) but when it was put to him that it is not true to now say
+“plusieurs dimounes” flung stones at him, he answered “couma li pas capave vrai.
+C’est ou pe dire” (Pg 23 of transcript dated 06.03.23). As matters stand, the Plaintiff has not been able to establish the liability of all the three present Defendants in respect of the incident dated 13.11.12. In addition, the Plaintiff conceded that he had no medical report to sustain the fact that he was injured on the material date. Despite the fact that he stated that his brother was a witness to the incident, he conceded that his brother did not come as his witness (Pg 23 of transcript dated 06.03.23).
+(8) Concerning the two alleged false and malicious declarations dated 21.10.12 and 22.11.12 respectively [Paragraphs 3 (iii) & 3 (v) above refer], I find it appropriate to refer to the following propositions of the law as aptly stated in the following cases and Dalloz, Repertoire Pratique -
+D. Mohun v C. Jugnah & Anor 2002 SCJ 36, in which the Supreme Court stated the following:
+‘...the basis of tortuous liability under art.1382 and 1383 of the Civil Code is still
+“faute’’ in its normal dictionary meaning of wrongful act done either deliberately or through negligence or imprudence. Where a citizen suffers loss as a result of what is glaringly a criminal act it is clearly open to him to report the matter to the police for
+enquiry. It is also logical that he should impart to the police any information on the identity of the wrong doer, depending upon the situation; unless the declarant is of bad faith, and the declaration is false and malicious, he stands no reason to fear any legal action from any person he has named and who may have been subjected to questioning by the police. It is therefore essential, for his action to succeed, that the person who may have been subjected to unpleasant and perhaps strong questioning during a consequential police enquiry avers and proves “faute’’ on the part of the declarant.’
+Furthermore, in the case of M. I Assenjee v I. Ramdin 1932 MR 151 the Supreme Court highlighted that –
+“In order to succeed in a case of this nature it is not sufficient for the plaintiff to prove that he has suffered a prejudice he must establish to the satisfaction of the Court that the criminal proceedings taken against him were devoid of reasonable and probable cause and that the Defendant in instituting such proceedings acted with malice or with such recklessness and imprudence as is tantamount to malice. In Baudry Lacantinerie and Barde 3rd Edition, Vol. XV, para:2855, at page 542, we read: “D'après une jurisprudence constante, lorsque celui qui soutient un procès comme demandeur ou comme défendeur agit de mauvaise foi ou par suite d'une erreur grossière il peut être condamné à payer une indemnité à son adversaire.” Again in Note (1) under Cassation 25 Octobre, 1909. in D.P. 10.1.189, we find that:
+“Les poursuites et actions judiciaires donnent lieu à des dommages-intérêts lorsqu'elles ont été inspirées par un esprit de fraude et de vexation dont les tribunaux sont appréciateurs souverains”.
+The following extract from Dalloz, Repertoire Pratique, Vo Responsabilité Civile Note 171, with regard to false denunciation in writing is also worth referring to, namely –
+“L’exercice d’une action en justice devient une faute motivant une condamnation en dommages-intérêts lorsqu’elle constitue un acte de malice ou de mauvaise foi, ou, tout au moins, une erreur grossière équipollente au dol’’.
+It flows from all the above, that if a party establishes that the declarant has acted with malice, that the declaration has been made in bad faith and it is false, this would amount to ‘faute’.
+(9) In the present case, the Plaintiff had to prove that the declarations made by the Defendant No.3 on 21.10.12 and Defendant No.1 on 22.11.12 against him were made deliberately, out of bad faith and that they were to all intents and purposes, false. After a careful consideration of the evidence on record, I do not find that the Plaintiff has been able to prove same. The Court is alive to the bad blood existing between the parties. However, it is also on record that disputes arise due to a dispute over a piece of land between the parties. Although a copy of the Court record bearing CN 3440/14 in respect of the charge of Arson (without the judgment) (Doc A) against the Plaintiff has been filed and it has come to light that both cases in respect of which the declarations were given against the Plaintiff (i.e, damaging plant and arson) have been dismissed, yet, the Plaintiff has not been able to show in what way the two aforesaid declarations made against him are false or that it was made deliberately and/or of bad faith. At this stage, it is interesting to refer to what was held in the case of Baldeen S v Transinvest Engineering & Contracting Ltd 1995 SCJ 147, namely –
+“It must be borne in mind that any decision to prosecute is that of the police and after an enquiry. The fact that the criminal charge had been dismissed is not proof that the complaint to the police was false and malicious for there may be many reasons for a dismissal”.
+(10) Additionally, it is worth pointing out that the reasons for the decision in a criminal case and the verdict of the criminal case cannot be relied upon by the present Court (vide also Section 7 of the Criminal Procedure Act). Consequently, the court record of the criminal case is only proof of the fact that there has been prosecution and judgment delivered in that case. It is also relevant to say that a dismissal neither automatically renders the declaration made to the police false and malicious nor the Defendant liable in damages for having made it [vide: Azaree B.A v Ireland Blyth Limited 2003 SCJ 155 and Baldeen S (supra)]
+(11) I had the opportunity of observing and hearing the Plaintiff as he deposed in Court and noted that the was hesitant and not straightforward during the course of his testimony.
+He did not clearly and coherently show how of the three Defendants have faulted as a result of which, he has suffered prejudice. In cross examination, he finally admitted that he lodged the present case against the Defendants out of revenge (Pg 26 of transcript dated 06.03.2023) and that, in any event it is the Police who decides prosecution and that it was not the Defendants who lodged the criminal cases against him.
+(12) The Defendant No.1 who deposed on behalf of all three Defendants denied the claim as they did in their Plea. Bearing in mind that it is for the Plaintiff to prove his case on a balance of probabilities, I find that the Plaintiff has failed to do so in the present case.
+Conclusion
+In the light of all the above, the 3rd Amended Proecipe is dismissed with costs.
+Ms. D.R.Dhooky Magistrate Intermediate Court (Civil Division)
+31.05.2023.
