@@ -1,0 +1,20 @@
+# OSHI v Best Construct Co Ltd-Corrigendum
+
+- Court: Industrial
+- Delivered: 2023-06-12
+- Number: 2023 IND 44
+- Source: <https://supremecourt.govmu.org/system/files/judgment/7046325/j-oshivbestconstructcoltd-cn311-18-ind-12-06-23-corrigendum.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/7046325>
+
+CN311/18 – Industrial Court (Criminal Side)
+1/6
+OSHI v Best Construct Co Ltd-Corrigendum
+2023 IND 44
+CN311/18 THE INTERMEDIATE COURT OF MAURITIUS (Criminal Side)
+In the matter of:-
+Occupational Safety And Health Inspectorate
+v/s
+Best Construct Co Ltd CORRIGENDUM The Heading in the present matter erroneously reads “THE INTERMEDIATE COURT OF MAURITIUS”, and should be read as “THE INDUSTRIAL COURT OF MAURITIUS” given the present matter was heard before the Industrial Court (Criminal Side).
+[Delivered by: D. Gayan, Ag. President]
+[Intermediate Court (Financial Crimes Division)]
+[Date: 12 July 2023]
