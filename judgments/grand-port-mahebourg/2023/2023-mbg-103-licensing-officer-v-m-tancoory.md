@@ -1,0 +1,44 @@
+# LICENSING OFFICER v M TANCOORY
+
+- Court: Grand-Port (Mahebourg)
+- Delivered: 2023-06-26
+- Number: 2023 MBG 103
+- Source: <https://supremecourt.govmu.org/system/files/judgment/7226041/licensing-officer-v-m-tancoory-ruling.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/7226041>
+
+Page 1 LICENSING OFFICER v M TANCOORY
+2023 MBG 103
+IN THE DISTRICT COURT OF GRAND PORT
+Cause No.: 1603/18 Licensing Officer Applicant v/s
+Mouneshwar Tancoory Respondent
+Ruling
+This is an application under Section 123AG of the Road Traffic Act which has been entered upon the applicant becoming aware that the respondent has been convicted on a sixth occasion for a cumulative road traffic offence within a period of 24 months from the 25th August 2016 to the 22nd January 2018 thus entailing the disqualification of his driving licence.
+The respondent has resisted the present application and through his Counsel has moved for a stay of proceedings as proceeding in the present matter would expose him to another set of punishment for offences for which he has already been tried and convicted on 6 individual occasions in the past and same would be in violation of Section 10 of the Constitution. The respondent’s motion was resisted. He was represented by Me Juwaheer of Counsel while Me Ramful of Counsel appeared for the applicant.
+Submissions by Learned Counsel for the respondent
+Learned Counsel for the respondent submitted that the applicant relies on the fact that the respondent was allegedly convicted 6 times consecutively for road traffic offences and has already paid the 6 fines for those offences. According to Learned Counsel for the respondent, the present application places the latter in peril of a second conviction for substantially the same offences. He has further submitted that the present
+Page 2 application is of a quasi-criminal nature through which the respondent is being exposed to double punishment for one act. According to Learned Counsel for the respondent the conditions are met for a stay of proceedings on the basis of the principle of ‘autrefois acquit’.
+Submissions by Learned Counsel for the applicant
+Learned Counsel for the applicant submitted that in the present application there is no criminal charge, no information and the respondent is not made to plead to any additional charge. Through the present proceedings, the respondent is being given a further opportunity to make representations why his driving licence should not be disqualified and to challenge the applicant’s case. According to Learned Counsel for the applicant, the present application does not offend the rule against double jeopardy.
+He has further submitted that disqualification under the Road Traffic Act is an additional power of the Court under Section 52 of the Road Traffic Act which is exercised through an additional order over and above the particular sentence meted.
+The Law
+Section 123AG of the Road Traffic Act as it now stands provides for the disqualification of offenders who have been convicted for the fifth time for one or more offences specified in the second column of the Third Schedule of the Road Traffic Act committed within a period of 24 months. Before the amendments brought by the Road Traffic (Amendment) Act 2018, the said disqualification applied for a sixth conviction. Although the present application was made subsequent to the coming into operation of the Road Traffic (Amendment) Act 2018, the dates of commission of the offences as averred therein predate the coming into operation of the Road Traffic (Amendment) Act 2018. It is therefore Section 123AG of the Road Traffic Act as it stood prior to the enactment of the Road Traffic (Amendment) Act 2018 which is applicable in the present matter.
+Section 123AG of the Road Traffic Act as it stood at the material time provided for 2 scenarios in which the disqualification of offenders, who had been convicted for the sixth time for one or more offences specified in the second column of the Third Schedule of the Road Traffic Act committed within a period of 24 months, could operate. Firstly, by virtue of Section 123AG(2) of the Road Traffic Act, the
+Page 3 disqualification order can be made by the Court at the same sitting where the offender is convicted for the sixth time for one or more offences specified in the second column of the Third Schedule of the Road Traffic Act and committed within a period of 24 months. The disqualification order is made by the Court over and above the sentence meted out to the offender in respect of the sixth offence.
+Secondly, by virtue of Section 123AG(7) of the Road Traffic Act, a written application can be made to the Court by the Licensing Officer when he becomes aware of a sixth conviction of the offender for one or more offences specified in the second column of the Third Schedule of the Road Traffic Act committed within a period of 24 months.
+The written application is made to the Court where the person was last convicted and it is for summons to be issued upon the latter to show cause why the disqualification order should not be made.
+In respect of the motion made on behalf of the respondent for a stay of proceedings on the basis of a violation of Section 10 of the Constitution, I find it apposite to set out the provisions of Section 10(5) of the Constitution as follows:
+No person who shows that he has been tried by a competent court for a criminal offence and either convicted or acquitted shall again be tried for that offence or for any other criminal offence of which he could have been convicted at the trial of that offence, except upon the order of a superior court in the course of appeal or review proceedings relating to the conviction or acquittal.
+Analysis
+It has been submitted on behalf of the respondent that the principle of ‘autrefois acquit’ is applicable and warrants a stay of proceedings in the present matter as the respondent is in peril of a second conviction for substantially the same offences as the one for which he has already been convicted on 6 individual occasions.
+In the case of R. Ballee vs R. Roseby & Serret, JJ* [1927 MR 168], the Supreme Court ruled that « … we must be guided by English Authorities whenever a person pleads a previous conviction or a previous acquittal in bar of a new prosecution. » Reference was also made to Russell. (On Crimes and Misdemeanours,) 8th Ed.
+Vol. II, pp. 1816 seq. as follows:
+Page 4
+« Autrefois Convict
+“A plea of autrefois convict may be successfully pleaded: (1). - Where the former conviction and sentence was for the exact offence charged in the subsequent indictment and is valid and unreversed. (2). - Where the subsequent prosecution is in respect of the same acts or omissions as those on which the former conviction and sentence were founded. -
+The general rule of the common law forbids a man to be punished twice for the same offence. This is now read as meaning for the “same acts or omissions,” irrespective of the exact terms of the indictment, and as meaning that the evidence to obtain a legal conviction on the first charge was in substance the same as that necessary to sustain the second charge. By the Interpretation Act 1889 (52 and 53 Vict., c. 03, s. 33), where an act or omission constitutes an offence under two or more Acts, or both under an Act and at common law, the offender shall, unless the contrary intention appears, be liable to be prosecuted and punished under either or any of those Acts, or at common law, but shall not be liable to be punished twice for the same offence. - The principles on which the right to plead autrefois convict is based are in substance the same as in the case of the plea of autrefois acquit… »
+It is clear from the above that the principle of ‘autrefois acquit’ or 'autrefois convict’ is pleaded in bar to a new prosecution for the same offence or based on the same acts or omissions. However, neither are the present proceedings a prosecution nor is the respondent being asked to plead to any charge. The respondent is also not in peril of being convicted anew. In fact, the respondent upon whom summons have been issued pursuant to a written application under Section 123AG of the Road Traffic Act comes before the Court only to show cause why an ancillary disqualification order, over and above the sentences already meted out to him, should not be made.
+In light of the above, I find that the principle of ‘autrefois acquit’ or 'autrefois convict’ is not applicable in the present proceedings and the respondent’s rights under Section 10(5) of the Constitution do not stand to be violated.
+Conclusion
+Page 5 In light of all that precedes, I decline to grant a stay of proceedings in the present matter. The respondent’s motion is accordingly set aside.
+A Dhunnoo (Miss)
+District Magistrate This 26th June 2023
