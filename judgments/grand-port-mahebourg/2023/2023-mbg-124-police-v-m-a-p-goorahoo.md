@@ -1,0 +1,68 @@
+# POLICE v M A P GOORAHOO
+
+- Court: Grand-Port (Mahebourg)
+- Delivered: 2023-07-28
+- Number: 2023 MBG 124
+- Source: <https://supremecourt.govmu.org/system/files/judgment/7638445/police-v-m-p-goorahoo-judgment.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/7638445>
+
+Page 1 POLICE v M A P GOORAHOO
+2023 MBG 124
+IN THE DISTRICT COURT OF GRAND PORT
+Cause No.: 2577/20 Police
+v/s
+Mohammad Acktar Parvez Goorahoo
+Judgment
+The accused stands charged with the offences of (i) « Larceny by person in receipt of wages » in breach of Sections 301(1) and 309(2)(a) of the Criminal Code; and (ii)
+« Possession of property obtained unlawfully » in breach of Sections 40, 301(1) and 309(2)(a) of the Criminal Code. Under count I of the information dated 20th October 2020, the accused stands charged with having on or about the month of April 2019 wilfully and fraudulently whilst being person on wages at « Stonemaxx Ltd and Esnouf International » abstracted certain articles to wit: fifteen boxes of ceramic tiles not belonging to him to the prejudice of his employer to wit: Abdool Sadat Esnoof. Under count II of the same information, the accused stands charged with having in the same month criminally, wilfully and without sufficient excuse or justification been found in possession of the same articles.
+The accused pleaded not guilty to both counts of the information and was represented by Me Peerun of Counsel.
+Case for the Prosecution
+Nine witnesses deponed on behalf of the Prosecution namely the recording officers PS Preeteepalsing and PS Gukhoul, SI Jean Charles, PS Benee, Mr S Babajee, Mr V Nayak, Mr F Meerun, Ms B Z Dinaully and the complainant Mr A S Essoof.
+Page 2 Witness no. 1, PS Preeteepalsing was one recording officer and he gave evidence to the effect that on the 26th November 2019 at 12.45 hours and on the 29th November 2019 at 19.00 hours, he had recorded two statements from the accused at Mahebourg CID (Doc A and Doc A1 respectively). Witness no. 1 further stated that he had searched the premises of the accused but nothing incriminating was found and the latter had also brought the police to Beau Vallon Industrial Zone where he had given instructions to embark the 15 boxes of tiles.
+Witness no. 1 was duly cross-examined.
+Witness no. 2, PS Gukhoul, was another recording officer and he gave evidence to the effect that on the 13th February 2020 at 10.55 hours, he had recorded a statement from the accused at Mahebourg CID (Doc C). He further produced two photographs of the tiles already fixed on the floor which the accused had shown to him (Doc B and Doc B1). Witness no. 2 was briefly cross-examined.
+Witness no. 3, SI Jean Charles, gave evidence to the effect that on the 14th September 2019 he had examined the spot at Beau Vallon in the complainant’s presence where the latter had shown him the store where tiles were kept but found no break-in. Witness no. 3 was not cross-examined.
+Witness no. 4, PS Benee, gave evidence of the identification exercise which he had carried out between the accused and witnesses nos. 5, 6 and 10. He was not crossexamined.
+Witness no. 5, Mr S Babajee, gave evidence to the effect that at the material time he was working as a helper in Beau Vallon and under the accused’s instructions, he had embarked four boxes of tiles in the company’s van. After the boxes were loaded, the accused drove away in the van.
+Witness no. 5 was duly cross-examined and revealed that the complainant rarely went to Beau Vallon and it is the accused who was in charge of operations, took orders and made deliveries.
+Witness no. 6, Mr V Nayak, gave evidence to the effect that in the year 2019 he worked in a factory belonging to the complainant and the accused was in charge of the office and the factory. He further stated that at the material time, the accused had told the workers to load around ten to twelve boxes of tiles in his vehicle.
+Page 3
+Witness no. 6 was duly cross-examined and confirmed that the accused was in charge of all operations. He further revealed that a number of deliveries were made by the company without paperwork.
+Witness no. 8, Mr F Meerun, gave evidence to the effect that at the material time, he worked as part-time accountant for Esnouf Co. Ltd where the accused occupied the post of Manager. Witness no. 8 was duly cross-examined.
+Witness no. 9, Ms B Z Dinaully, gave evidence to the effect that some time back the tiles in her kitchen had been spoilt and had to be removed. She had therefore called upon the accused who is her brother-in-law as the latter used to work for a company dealing with tiles. Witness no. 9, further stated that she had chosen tiles from samples and pictures that the accused had shown to her and the tiles were delivered after she had paid the latter. According to witness no. 9, she had obtained a receipt in respect of the payment.
+Witness no. 9 was duly cross-examined.
+Witness no. 10, Mr S Esoof, is the complainant, and he gave evidence to the effect that he was the owner of a company called Esnouf International which imports quartz, granite and ceramic. While the company’s head office is in Ebène, its store is found in Beau Vallon Industrial Zone. The complainant stated that in the month of April 2019, it had been discovered that stocks were missing in the store at Beau Vallon and some workers had expressed the concern that larcenies had been committed with company vehicles. A discrepancy of about thirty boxes had been reported to him. According to the complainant, witness no. 6 had seen the accused loading tiles without any authorisation or delivery note.
+The complainant further stated that the accused was an employee of the company who used to deal with clients, organise contractual works and assist with deliveries. The latter had taken some workers at his in-laws’ place for some work. Thirty boxes of tiles had to be placed there. Those tiles had however been ordered in a large number for Hamilton College. The complainant was shown Doc B and Doc B1 and identified them as the tiles which had been ordered for the school. He stated that he had not sold those tiles to anyone but the tiles were loaded in a company vehicle, which the accused used to drive, for delivery to Rose Hill.
+Page 4
+The complainant was duly cross-examined
+Case for the Defence
+The accused deponed under oath and stated that at the material time he was in charge of operations at Esnouf International. In respect of the charges presently against him, the accused stated that he had sold about 15 boxes of tiles to witness no. 9 and had remitted the money from the sales to the company.
+The accused was duly cross-examined.
+In his out of court statement (Doc A), the accused had denied the charge which was put to him.
+The Law
+The offence of larceny is provided for under Section 301(1) of the Criminal Code as follows:
+Any person who fraudulently abstracts anything not belonging to himself shall commit larceny and be liable on conviction to imprisonment, and to a fine not exceeding 100,000 rupees.
+Section 309(2)(a) of the Criminal Code further provides as follows:
+The like punishment shall be applied-
+(a) where the offender is a servant, or a person on wages, even if the larceny has been committed upon an individual whom he did not serve, but who was either in the house of the master of such offender, or in that to which such offender had accompanied his master;
+Analysis
+The presumption of innocence established by Section 10(2)(a) of the Constitution places a burden upon the Prosecution to prove each element of the offence with which
+Page 5 the accused has been charged. In fact, the burden rests on the Prosecution to prove all the elements of the offence beyond reasonable doubt1.
+It has been established and it is not disputed that at the material time the accused was an employee of the company belonging to the complainant and was therefore deriving a salary from the said company. It has also been established and it is not disputed that at the material time the accused caused fifteen boxes of tiles belonging to the company to be loaded in the company’s vehicle and delivered at the place of witness no. 9.
+While the accused has been charged with having stolen those boxes of tiles or alternatively with having been unlawfully found in possession thereof, it is the contention of the defence that the accused had sold these tiles to witness no. 9.
+First and foremost, I note that the version of the complainant that was put to the accused at the time of the recording of his out of court statement (Doc A) is that the complainant had been informed by witnesses nos. 5 and 6 that the accused had loaded 30 boxes of tiles in the company’s vehicle for delivery at his relative’s place. It is also the complainant’s version that the accused’s job consists in supervising all works, checking the workers in the store, and negotiating with clients amongst others but he is not supposed to deliver tiles. The complainant’s complaint to the police is additionally to the effect that he had never authorised the accused to take tiles from the company and to give them to other people.
+I, however, find that inconsistent evidence has been adduced on behalf of the Prosecution. Indeed, witness no. 6 has not confirmed the complainant’s version to the effect that he had told the latter that the accused had loaded tiles without any authorisation or delivery note. In addition, while the complainant has stated that he used to oversee daily operations and everything was under his purview, witness no. 5 confirmed that he very rarely met with the complainant and it was the accused who took orders, made deliveries and was in charge of operations. Witness no. 6 has also confirmed the defence’s contention to the effect that the accused was in charge of all operations.
+1 Boodhoo A. v The State [2004 SCJ 235]
+Page 6 Moreover, I find that no evidence was adduced to the effect that no money was remitted to the company by the accused for the tiles that he had caused to be loaded in the company’s vehicle. True it is that the complainant had stated that he had ordered the tiles in question for a special purpose and that he had not sold the tiles to anyone.
+Witness no. 9 has however clearly stated that she had made a payment to the accused for those tiles which had been delivered to her. Nevertheless, the complainant’s testimony does not show that the accused had not remitted that payment to the company.
+In the circumstances, I find that the accused’s evidence to the effect that he had sold the tiles to witness no. 9 and had remitted the money from the sales to the company has remained unrebutted. On that score, I further note that the complainant has deponed inconsistently with his statement to the police to whom he had stated that the accused had made a sale.
+Now, it is the case for the Prosecution and it stems from the complainant’s testimony that the accused was not allowed to sell those tiles as they were a special order for a school. However, I find, that the accused’s fraudulent intent in causing those tiles to be delivered to witness no. 9 has not been established. Fraudulent intent is an element of the offence of larceny and I accordingly find it apposite to refer to note 358 of article 379 of Garçon's Code Pénal Annoté, 2nd edition quoted in the judgment in the case of Reetoo and Anor v R [1958 MR 297] as follows:
+“358. En principe général, l'intention est juridiquement réalisée lorsque l'agent commet, avec connaissance, le fait défendu par la loi dans les conditions où elle le défend. Particulièrement, en matière de vol, elle consistera à usurper la possession de la chose d'autrui, animo domini, sachant qu'elle appartient à autrui. Il faut d'abord que l'agent ait su: 1o. qu'il enlevait une chose; 2o. qu'il 1'enlevait contre le gré du propriétaire; 3o. que la chose enlevée ne lui appartenait pas. Mais cette simple connaissance ne suffit pas; il faut encore un dolus specialis, consistant ici dans la volonté de l'agent de s'approprier la chose, ou plus exactement, d'usurper la possession civile de cette chose, animo domini. C'est ce dolus specialis que l'art.
+379 a soin de marquer en exigeant que la soustraction soit frauduleuse.”
+Page 7 While to the police the complainant had stated that the accused’s job also consisted in negotiating with clients, in Court he stated that the accused used to deal with clients.
+However, no evidence was adduced to the effect that the accused had to be specifically authorised by the complainant or the company before taking an order from or concluding a sale with a client. On the other hand, both witnesses nos. 5 and 6 agreed that the accused was in charge of operations. In the circumstances, I find that it has not been established that the accused was not allowed to conclude a sale with witness no. 9 or had acted with a fraudulent intent by causing boxes of tiles belonging to the company to be delivered to her.
+I further consider witness no. 9’s evidence to the effect that the tiles had been delivered to her after the required payment had been made to the accused. I therefore find that no evidence of the accused having been unlawfully found in possession of those tiles has been adduced. The moreso as there is no evidence that the payment made by witness no. 9 to the accused for those tiles had not been remitted to the company.
+Conclusion
+In light of the above, I find that the Prosecution has not proved the charges against the accused beyond reasonable doubt. The charges against the accused under both counts of the information are consequently dismissed.
+A Dhunnoo (Miss)
+District Magistrate This 28th July 2023
