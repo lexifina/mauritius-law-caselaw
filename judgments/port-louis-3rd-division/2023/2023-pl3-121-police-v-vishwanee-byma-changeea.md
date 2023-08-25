@@ -1,0 +1,63 @@
+# Police v Vishwanee Byma Changeea
+
+- Court: Port Louis 3rd Division
+- Delivered: 2023-08-25
+- Number: 2023 PL3 121
+- Source: <https://supremecourt.govmu.org/system/files/judgment/7926906/police-v-vishwanee-byma-changeea.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/7926906>
+
+Police v Vishwanee Byma Changeea
+2023 PL3 121
+IN THE DISTRICT COURT OF PORT-LOUIS (DIVISION III)
+Cause Number: DR/S1942/2022 In the matter of:
+POLICE v/s VISHWANEE BYMA CHANGEEA JUDGMENT 1. The accused stands charged under two counts of the information, namely (i) for the offence of “Larceny by person on wages”, in breach of sections 301(1) and 309(2) of the Criminal Code; and (ii) for the offence of “Possession of an article obtained by means of a crime” in breach of sections 40, 301(1) and 309(2) of the Criminal Code.
+2. The case for the prosecution is that on the 21st of August 2015 at Anagro Ltd, Universal Construction Ltd and ID Soft, Coastal Road , Pointe aux Sables, the accused unlawfully and fraudulently abstracted money not belonging to herself namely two bottles of shampoo of brand S’Nonos belonging to her master Anagro Ltd, Universal Construction Ltd and ID Soft.
+3. It is also the case for the prosecution that the accused was criminally and without sufficient excuse or justification, found to have in her possession, the said articles which had been obtained by means of the aforementioned crime to the prejudice of the Anagro Ltd, Universal Construction Ltd and ID Soft.
+4. The accused pleaded not guilty to the charges and was legally assisted during the proceedings which were conducted in English.
+5. At the outset of the trial, the witness no.1, PC 3944 Ramsaha (‘W1’) adduced the two out of Court statements of the accused.1 6. W1 was duly cross examined during which W1 averred that he has not been to the premises where the alleged offence occurred and was unable to remember if he enquired into the storekeeper, one Mr Thierry to whom the accused referred to. According to W1, one Mr Farhad Monodee was there to explain the procedure but he is not aware of the value of the two shampoos. It was further averred by W1 that he was unable to recollect whether the person who produced the shampoos to the police is one of the complainant and whether he recorded the statement from one Mr Julien De Roches from whom she allegedly obtained authorization.
+7. W1 also affirmed that he did not put the charge of “Possession of articles “ to the accused while recording her two statements.
+8. In support of the prosecution’s case, the witness no.2, one Mr Hassam Farhad Monodee (‘W2’) deposed to the effect that at the material time, he was the director of Anagro Ltd and he made a declaration at La Tour Koenig police station as there were articles of Anagro Ltd which were lost. According to W2, those products are imported and they have exclusivity on all the brands.
+9. W2 further claimed that the products which were allegedly stolen include shower gel, shampoo and food products the value of which amount to Rs300,000 to Rs400,000. It is the contention of W2, that there were many products in the office which were lost and he was told by the witness no.3, that the accused had put the products in her bag while she was not authorized by the office to be in possession of same.
+10. W2 was unable to remember whether he met with the accused to enquire about same.
+11. W2 was duly cross examined about the shampoo until he averred that it was not shampoo but shower gels which the accused allegedly took without authorisation. W2 explained that
+1 Docs A and A1
+the accused had access to the office of the director and it could only have been the accused who took the shower gels.
+12. The witness no.3, one Miss Marie Helene Elodie Audrey Balaky, (‘W3’) claimed that at the material time she was working at Anagro Ltd at Pointe aux Sables and working as customer service. According to W3, around the 20th and 21st of August 2015, they were proposed to sell shampoo of S’Nonos and the proposal was made by the accused.
+According to W3, the product was shower gel of the brand S’Nonos belonging to Anagro Ltd. W3 further explained that the accused was working there for the same employer and was unable to remember whether the accused proposed to sell two shower gels.
+13. W3 stated that the shower gels were in the office itself and when the accused proposed to sell same, she informed the office but no action was taken and she only gave a simple statement against the accused.
+14. W3 was duly cross examined during which the following was borne out:
+14.1 The products in question are shower gels and not shampoos; and
+14.2 W3 was unable to say whether the accused took the products from another office and there was no evidence
+15. In support of the prosecution’s case, the witness no.4, one Miss Marie Wendy Christelle (‘W4’) testified to the effect that in 2015, while she was working at a French company and in parallel there was the company Anagro Ltd. W4 averred in her testimony that on the 21st of August 2015, the accused put 2 shampoos on the table of W3 and they did not pay attention as to what was there. According to W4, the accused did not question as the matter concerned the accused and W3 and she never questioned W3 on the shower gels which are imported by the company.
+16. W4 was duly cross examined during which she averred that she never said that the accused put two shampoos on the table as it is an office. W4 was unable to remember whether she mentioned a pink bag and was unable to remember the bottles only that the brand was S’Nonos.
+17. On the other hand, the accused did not give any evidence and learned Counsel for the accused submitted that the information against the accused be dismissed.
+18. I have duly assessed the evidence on record and the demeanour of the parties during the trial.
+19. I shall firstly consider the charge under count I. In accordance with the wording of section 301(1) of the Criminal, the prosecution bears the legal burden to firstly prove the element of larceny and hence, the onus is on the prosecution to prove beyond reasonable that (i)
+an act of abstraction on behalf of the accused; (ii) of an article, namely the money; (iii) not belonging to the accused but to the complainant.
+20. I find the following extract pertinent wherein it is noted that:
+« Une soustraction c'est donc, tout à la fois, une appréhension et un enlèvement. Aussi la Cour de cassation décide “qu'il ne peut y avoir lieu à l'application des lois pénales sur le vol, qu'autant que la chose enlevée à autrui a été soustraite, c'est-à-dire appréhendée contre le gré du propriétaire”; que “le vol consiste à soustraire frauduleusement la chose d'autrui; d'où il suit qu'il n'y a vol, dans le sens de la loi, que lorsque la chose, objet du délit, passe de la possession du légitime détenteur dans celle de l'auteur du délit à l'insu et contre le gré du premier; pour soustraire, il faut prendre, enlever, ravir. »2
+21. It has also been established that the elements of abstraction and the intent to appropriate must be concomitant3.
+22. Having carefully perused the the evidence on record I have noted that there are many loopholes that are essential in order for the prosecution to prove the offence under count I quoad the accused, notably:
+2 Garraud, Droit Pénal Francais 3ème édition, Vol 6 3 Rima v The Queen and Anor (1975) MR 128
+22.1 W1 has affirmed under oath that the charge under count II was not even put to the accused at the time when the accused’s out of Court statement was recorded when it is clearly provided under section 10(2)(b) of the Constitution that every person who is charged with a criminal offence “[…] shall be informed as soon as reasonably practicable, in a language that he understands and, in detail, of the nature of the offence”;
+22.2 W2’s contention is that the value of the products amount between Rs300,000 and Rs400,000 when the information makes no mention of the value of the products.W2 further claimed that many products were lost and he was told by W3 that the accused took the products.W2 also stated that the accused is the one who has access to the office of the director and hence is the only who could have taken the products. The evidence of W2 is not in itself sufficient to show whether there has been any abstraction of the shower gels by the accused;
+22.3 In contrast, W3 affirmed in Court under oath that the accused proposed to sell the products and no mention is made of any abstraction made the accused (emphasis added); and
+22.4 W4’s testimony only points out that the accused put two shower gels on the table and was unable to remember whether it was in a pink bag as she stated in her declaration.
+23. Having had the opportunity of observing the demeanour of the witnesses I can only conclude that the respective versions of W2, W3 and W4 are so inconsistent with each other that it is impossible to find any element of abstraction which is vital in determining the offence under count I. Moreover, their only explanations to same is that they are unable to remember. W2’s testimony did not enlighten the Court and merely confused the Court particularly with regard to the value of the articles allegedly stolen.
+24. Notwithstanding the fact that inconsistencies are often reasonable especially where the testimony is given in Court long after the event and not every inconsistency is serious and material, 4 the credibility of a witness is to be assessed with reference to the evidence,
+4 Saman G v The State (2004 SCJ 3)
+which must be free of doubt so that the court has no hesitation in reaching to a conclusion of guilt against an accused party based solely on his uncorroborated evidence.5. In the present matter, such material inconsistencies of W2, W3 and W4 seriously impugn their credibility and moreover, no explanation has been provided for those ambiguities.
+25. Taking into account such evidence and the inconsistencies in the evidence of the prosecution witnesses, I am of the view that the evidence adduced by the prosecution does not even show that there has been abstraction of a property on behalf of the accused as the evidence .
+26. I shall also refer to the notes 45 to 59 of Garçon's Code Pénal Annoté6 which provides that « […] La notion de la soustraction est tout entière dans ces principes, et le professeur Garçon pouvait maintenant la définier avec une précision et une rigueur juridiques. C’est la prise de possession à l’insu et contre le gré du propriétaire ou précédent possesseur ;
+c’est l’usurpation, invito domino, de la véritable possession dans ses deux éléments simultanés et concomitants du corpus et de l’animus. » In Garraud, Droit Pénal Français7 it is further explained that “[…] Une soustraction c’est donc, tout à la fois, une appréhension et un enlèvement… »
+27. On the basis of the above principles and the evidence laid before this Court, it is clear that there has been no “enlèvement” and “soustraction” which tantamount to the abstraction of an article not belonging to the accused. I therefore found that the prosecution has not proved the element of larceny quoad the accused and hence has not established beyond reasonable doubt that the accused has committed the offence under count I.
+28. With regard to count II, it is the settled principle in law that in order to raise a prima facie case of “unlawful possession”, the prosecution needs to prove that the articles had been
+5 Zhenduo Liu v The State (2021 SCJ 230)
+6 Referred to in Teeluck v The State (1986) MR 84 7 3rd edition, volume 6, paragraph 2373 at page 105 referred to in Teeluck v The State (1986) MR 84
+carried off by means of a crime or misdemeanour and that they were found in possession of the accused8
+29. I have applied the rationale in the case at hand and I find that there is not an iota of evidence to show that the shower gels were carried off by means of a crime or misdemeanour and that they were found in the possession of the accused. In the circumstances I am of the view that the prosecution has not established the elements of the count II against the accused.
+30. In light of the above, I find that the prosecution has failed to prove both counts against the accused beyond reasonable doubt. Moreover, I find it most unsafe to rely on the evidence of W2, W3 and W4 which are riddled with inconsistencies, to convict the accused and the possibility of them leveling a false charge against the accused cannot be excluded.
+31. I accordingly dismiss both counts against the accused.
+[Delivered by: Bibi Azna BHOLAH (Ms) District Magistrate]
+[Delivered on: 25 August 2023]
+8 Nowbuth v State (2005 SCJ 157) quoted in Toofany v Queen (1957 MR 186)
