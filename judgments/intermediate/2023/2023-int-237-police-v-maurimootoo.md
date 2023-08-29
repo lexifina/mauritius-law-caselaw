@@ -1,0 +1,29 @@
+# Police v Maurimootoo
+
+- Court: Intermediate
+- Delivered: 2023-08-29
+- Number: 2023 INT 237
+- Source: <https://supremecourt.govmu.org/system/files/judgment/7958470/police-v-maurimootoo.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/7958470>
+
+Police v Maurimootoo
+2023 INT 237
+Cause No. 156/2018 IN THE INTERMEDIATE COURT OF MAURITIUS (CRIMINAL DIVISION)
+In the matter of:-
+Police v 1. Logan Henri Maurimootoo 2. Vimen Erossen 3. Brian Edwin Mirza Judgment Accused no.1 stands charged for the offences of “larceny made by more than 2 individuals” in breach of sections 301(1) and 305 (1)(b) of the Criminal Code (count 1 and 6) , for possession of articles abstracted by means of a crime (alternative count 2, 7), for larceny (count 3) and for possession of articles abstracted by means of a misdemeanour (alternative count 4), Counts 1, 2, 5, 6 and 7 against Accused no.2 were struck out.
+Accused no.3 stands charged for the offence of aiding and abetting the authors of a crime in breach of sections 38(3), 301(1) and 305(1)(b) of the Criminal code (count 8)
+Accused no.1 was inops consilii and Accused no.3 was represented by counsel and the proceedings were held in creole.
+Witness no.5 stated that on the 9th April 2011 he reported a larceny case which occurred on the 8th April 2011 where jewelleries, utensils and a TV were stolen. He did not recover the articles. He was not cross examined.
+Witness no.7 stated that on the 29th May 2011 he reported a case of larceny at Vacoas Police Station which occurred on the 28th May 2011. His car bearing registration no.
+1812 ZE 94, a chain, 2 pairs of bracelets, 2 pairs of earrings and a mangalsutra were stolen. He only recovered the car. In cross examination by Accused no.1, he stated that he got his car and he did not know who stole his car. In cross examination by Defence Counsel for Accused no.3, the witness stated he did not have any receipt for the jewelleries. He stated that SOCO came to look for fingerprints on the 28th May 2011. Witness no.2 who was tendered for cross examination by the Prosecution stated that he did not effect any search at Accused’s no.1 place.
+Witness no.1 produced the 3 defence statements he recorded from Accused no.1 on the 2nd July 2011 at 1040 hours, at 1140 hours and on the 12th July 2011 at 1055 hours at Vacoas CID which was marked as Document A, A1 and A2. He also produced the defence statement he recorded from Accused no.3 on the 20th June 2011 at 1230 hours at Vacoas CID which was marked as Document B. He further stated that the value of articles stolen under count 1 was Rs 150 000, under count 3 was Rs 20 000 and under count 6 was Rs 300 000. No article have been recovered with the exception of the car which has already been returned to witness no.7. he confirmed that witness no.8 has already been prosecuted and convicted before the Intermediate Court in case CN 104/13.
+In cross examination by Accused no.1, the witness stated that no incriminating article has been recovered at his place. In cross examination by Defence Counsel for Accused no.3, he confirmed that witness no.8 was the first person arrested in the case and he confessed to the offences. He confirmed that there were phone exchanges between the Accused parties and application for Judge’s order was made. He confirmed that the finger prints of Accused no.3 were taken and there is no scientific evidence linking Accused no.3 to the offences and no incriminating articles have been recovered. He confirmed that Accused was working at Les Enfants Terribles on the 28th May 20111 between 2200 hours to 0300 hours and that Accused was working at the time of the commission of the offence. He confirmed that the case against Accused no.3 is based on allegations made by witness no.8. in re-examination, witness no.3 stated that the offence was committed on 28th June 2011 at 1930 hours.
+Witness no.8 admitted that he was convicted and sentenced for larceny and conspiracy with respect to CN 104/13 before the Intermediate Court. He confirmed that he pleaded guilty and he did not have any objection to the production of his 5 defence statements he gave to police. He stated that he did not recall whether he related everything in his defence statements. He stated that he did not commit the offences and he pleaded guilty to end the matter quickly. He confirmed that he was not involved in the commission of the offences. He stated that Accused no.1 and Accused no.3 were his school friends.
+Accused no.1 and Accused no.3 elected to exercise their rights of silence as they were entitled to.
+Conclusion This court has duly analysed all the evidence on record. This court has had the opportunity to assess the sworn testimonies and demeanours of witness no.8 and Accused no.1 and Accused no.3.
+Accused no.1 and Accused no.3 in their defence statements have denied the charges levelled against them. The Prosecution’s case rested mainly on the version of witness no.8. Witness no.8 who made allegations to the Police against both Accused no.1 and Accused no.3 did not explain in court how the larcenies were committed and the implications of Accused no.1 and Accused no.3 in the commission of the offences. He
+only stated that he did not commit the offences and he pleaded guilty to the offences before the Intermediate Court only to end the matter quickly.
+There is no evidence on record that Accused no.1 and Accused no.3 committed the offences. Witness no.8 did not adduce any evidence against them. The more so there is no circumstantial evidence linking both Accused to the commission of the offences.
+In light of the above, this court finds that the Prosecution has not proved its case beyond reasonable doubt against both Accused. Counts 1, 2, 3, 4 ,6, 7 and 8 of the Information are dismissed.
+Yorgesh BHOOKHUN Magistrate, Intermediate Court (Criminal Division)
+This 29th August 2023.
