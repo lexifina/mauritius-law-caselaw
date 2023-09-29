@@ -1,0 +1,31 @@
+# Police v Rughoobur
+
+- Court: Flacq
+- Delivered: 2023-09-29
+- Number: 2023 FLQ 184
+- Source: <https://supremecourt.govmu.org/system/files/judgment/8261200/police-v-rughoobur.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/8261200>
+
+Police v Rughoobur
+2023 FLQ 184
+IN THE DISTRICT COURT OF FLACQ
+CN: 678/19
+In the matter of:
+POLICE
+v
+RAMESHWARAM RUGHOOBUR
+JUDGMENT Accused is prosecuted for the offence of “forgery by private individual of public writing” in breach of section 108(a) of the Criminal Code. Accused pleaded not guilty to the charge and was represented by Counsel at the trial. The proceedings were held in creole.
+The accused at the time of the offence was a student of 32 years old, and was already a holder of a Diploma in Graphics Design from the University of Technology of Mauritius (UTM). In a statement he gave to the police, he conceded he created a “Degree Certificate” and passed-it off as one emanating from the UTM. He also gave a detailed description on how he proceeded to create the said certificate. His motivation was to dupe his fiancée, one Mrs R.S into believing he was a degree holder, as the latter would otherwise break their engagement. From the dock, he explained he wanted to gain the trust of the said R.S and he had no intention to cause prejudice to anyone.
+The matter came to light when one Mrs M.S, a former UTM employee had asked the Administrative Officer of the UTM, one Miss P.G to inquire on whether the accused was actually the holder of a degree of the UTM as the accused was in the process of getting married to the sister-in-law of the said Mrs M.S, who happened to be the said Mrs R.S. Mrs M.S emailed the
+“Degree Certificate” to Miss P.G, and eventually, the truth was unraveled.
+Counsel for the defence submitted that the accused was charged to have “willfully and unlawfully…forged a diploma in Fine Arts issued by the Mahatma Gandhi Institute (MGI) into a degree in graphics design with first class honours of the Bachelor of Arts issued by the University of Technology of Mauritius”. And, it was his contention that the accused has only fabricated a degree, and has not forged any certificate emanating from the MGI. In addition, he added no prejudice has been caused by the acts and doings of the accused, and has moved for the case against the accused to be dismissed as the prosecution has not been able to prove “forgery by private individual of public writing”.
+Analysis The section of the law under which the accused is being prosecuted is Section 108(a) of the Criminal Code which makes it an offence when “Any other person who commits a forgery in an authenticated and public writing, or in a commercial or bank writing by (a)by counterfeiting or altering any writing, date or signature, or by the use of a fictitious name; (b) …” The particulars of the information are as follows: “… in the year two thousand and twelve at Ecroignard in the said District one Rameshwaram Rughoobur, aged 32, student and residing at… willfully and unlawfully commit a forgery in an authenticated and public writing, to wit:… the said Rameshwaram Rughoobur forged a diploma in Fine Arts issued by the Mahatma Gandhi Institute
+(MGI) into a degree in graphics design with first class honours of the Bachelor of Arts issued by the University of Technology of Mauritius” The elements of the offence which the prosecution had to prove was (a) the alteration of truth in a public writing, and (b) the intention to cause prejudice. In effect, in a recent judgment of the Supreme Court, vide Bauhadoor v The State [2022 SCJ 149], it was held that :
+“We read from Dalloz, Répertoire de Droit Pénal et de Procédure Pénale, Tome III on Faux en Écriture, at note 1, that, in order to constitute forgery, the alteration of truth must have been committed “dans une intention frauduleuse” and be “de nature à porter préjudice à autrui”.
+I note that the element of “prejudice” was neither averred in the information nor in its particulars. It follows that when the information was read over to the accused, it was one which lacked an essential element of the offence. Even if it could be argued that the accused has, by his acts and doings, presumably caused prejudice to the said Mrs R.S, the latter was not called by the prosecution to give evidence to that effect. On the other hand, we have it on record that the Administrative Officer of the UTM who stated in no unclear terms that the sole intention of the creation of the “Degree Certificate” was to prevent the engagement between the said R.S and the accused from being called-off.
+Now, to determine whether a particular document has the character of an authenticated and public writing, it must be shown that the said document was drafted by a public officer, in the name of the public authority, after having delegated its powers to him. Not every writing by a public officer is entitled to the description of “public writing” but only those which were drafted
+by public officers in the exercise of those delegated powers, which gives the character of public writings, vide Ibrahim v. The Queen (1965) MR 93 and Chowbay v. The Queen (1966) MR 24.
+In the present matter, there is no evidence of any public document drafted by a public officer which the accused had forged. The accused in a statement he gave to the police explained that he scanned the two emblems and the respective signatures of the Director General and Registrar of the UTM, together with the name “University of Technology of Mauritius” from his Diploma Certificate. Then he viewed samples of UOM certificates on the internet, chose one of them, copied the wordings on a piece of paper, and then typed the copied wordings on Photoshop before printing them together on a paper. This is to say the accused has not altered any public document, and has certainly not forged his diploma in Fine Arts issued by the Mahatma Gandhi Institute. What he did was he created a faux -certificate from scratch.
+Conclusion There can, of course, be no doubt that such conduct from the accused is highly reprehensible but his acts and doings do not by themselves fall within the ambit of section 108(a) of the Criminal Code.
+For these reasons, I dismiss the charge against the accused.
+ARSHAAD TOORBUTH District Magistrate 28/09/2023
