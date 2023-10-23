@@ -1,0 +1,50 @@
+# Abdool Rahim vs Police
+
+- Court: Port Louis 3rd Division
+- Delivered: 2023-10-23
+- Number: 2023 PL3 144
+- Source: <https://supremecourt.govmu.org/system/files/judgment/8573942/abdool-rahim-vs-pce.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/8573942>
+
+Abdool Rahim vs Police
+2023 PL3 144
+IN THE DISTRICT COURT OF PORT LOUIS (DIVISION III)
+In the matter of:
+PCN8274/23
+MOHAMMAD HUSSEIN ABDOOL RAHIM The Applicant vs
+POLICE The Respondent
+BAIL RULING
+1. The Applicant stands provisionally charged with the offence of “Swindling”, in alleged breach of section 330(1) of the Criminal Code.
+2. The Applicant, through his defence counsel, moved to be admitted to bail and the said motion was resisted on two grounds: The risk of interfering with witnesses, and the risk of offending whilst on bail. The bail hearing was held on 19 October 2023.
+Case for the Respondent 3. The enquiring officer testified as to the circumstances which led to the arrest of the Applicant and the lodging of the present provisional charge. According to him, on 12 June 2023, the complainant reported a case of swindling to the effect that in the year 2022, through a social media platform, she befriended one “Navinassee” who presented herself as a businesswoman based in Dubai. In the month of January of this year, via
+the social media platform “Facebook”, the said “Navinassee” asked for the financial help of the complainant to pay for a ransom as she had been abducted in Dubai. Additionally, on several occasions, the said “Navinassee” asked for the financial help of the complainant to pay for the medical expenses of her mother. At the request of the said
+“Navinassee”, the money was remitted to the Applicant who was to then send the same to “Navinassee”. The complainant later on came to the realisation that the said
+“Navinassee” and the Applicant were one and the same person, and a fake profile had been created to swindle the complainant out of money in the total sum of Rs.660,000.
+4. When testifying as to the status of the investigation, the enquiring officer explained that the same is ongoing and at least one more month is needed for the investigation to be completed. He also stated that the Applicant has given his statement, in which he has denied the charge and contended that it is the complainant who owes him money.
+5. According to the enquiring officer, the police have reasonable grounds to believe that the Applicant, if released on bail, will interfere with witnesses inasmuch as independent witnesses have given material evidence against the Applicant and these witnesses are known to the Applicant and reside in the same locality as him. Hence if the Applicant is released on bail, he may be tempted to interfere with witnesses. As to the risk of offending, the same is based on the criminal antecedent of the Applicant who is borne on record, and on the fact that he is on bail in three provisional cases. It also emanated from his testimony that the Applicant has not interfered with or threatened to interfere with witnesses in this matter, and witness statements have already been recorded from the witnesses.
+6. In cross-examination, the enquiring officer agreed that there is no indication as to when the main case will be lodged, and that, as far as he is aware, the Applicant has no history of breaching bail conditions. Upon questions put to him during the crossexamination, the enquiring officer stated that he would not reveal, in court, the name of the witnesses with whom the Applicant may interfere. When it was put to him that the witnesses in the present case were involved in a drug trafficking case in which the Applicant is a whistle blower, the enquiring officer stated that he would not answer.
+Case for the Applicant
+7. The Applicant testified under oath, undertaking to comply with all bail conditions imposed by the court if he is released on bail. He denied the charge and stated that the allegations made against him are false, and that the complainant owes him money.
+Assessment 8. The relevant provisions of the Bail Act 1999 can be found under sections 3 to 7 thereof.
+Further, the guiding principles governing bail have been clearly laid down in the cases of Maloupe vs The District Magistrate of Grand Port [2000 SCJ 233], Hurnam vs The State [2005 UKPC 49] and Deelchand vs Director of Public Prosecutions & Ors
+[2005 SCJ 215]. I do not propose to repeat the guiding principles set out in these judgments, which principles shall be applied to the present case.
+9. Whilst the strength or weakness of the nature of the evidence may be a consideration in certain cases when assessing the risk associated to the release of a suspect on bail, I am of the view that in the present case, the nature of the evidence against the Applicant cannot be said to be either particularly strong or particularly weak and as such, the nature of the evidence in the present case is not a significant consideration when assessing the risks associated with granting or refusing bail (Maloupe (supra);
+Deelchand (supra)).
+10. With regards to the risk of interference with witnesses, the Respondent, to successfully substantiate this ground of objection, must satisfy the court that there is a serious risk of interference with witnesses on the basis of satisfactory reasons and/or appropriate evidence (Deelchand (supra)). The following extract from the case of Deelchand
+(supra) finds all of its relevance in the present case:
+“It would be preposterous to hold the view that in each and every application for bail, it would suffice that an enquiring officer should express his fear that the applicant would interfere with one or more witnesses for the accused to be denied bail on that ground. To satisfy the court that there is a serious risk of interference with a witness, satisfactory reasons, and appropriate evidence in connection thereof where appropriate, should be given to establish the probability of interference with that witness by the applicant.”
+(Emphasis is mine)
+11. Having considered the evidence on record, I note that there is no evidence that the Applicant has attempted to, has threatened to or has interfered with witnesses, or has made admissions that he intended to do so. Further, witness statements have already been recorded from witnesses in the present case. The fact that witnesses are known to the Applicant and reside in the same neighbourhood as him do not, on their own, give rise to a risk of interference. In light of the foregoing, I am of the view that this ground of objection stems from a mere apprehension and the Respondent has not been able to establish, on the basis of satisfactory reasons and appropriate evidence, that there exists a serious risk of interference if the Applicant is released on bail.
+12. Turning to the risk of offending whilst on bail, I note that the apprehension of the Respondent stems from the character of the Applicant. I have addressed my mind to each of the factors enumerated in the case of Deelchand (supra). In that regard, I have considered the serious nature of the alleged offence, its harm upon society if repeated as well as the character of the Applicant. I note that the Applicant is borne on record for a dishonesty offence dating back to the year 2007, and he is on bail for three offences, one of which relates to a provisional charge of swindling. Although the previous conviction of the Applicant dates back to more than fifteen years ago, when I consider the fact that he is on three bails, one of which for an offence similar to the present offence, coupled with his previous conviction, I am satisfied that the same give rise to a plausible risk that he may offend if released on bail. I therefore take the view that such a risk is plausible and surpasses mere apprehension. I accordingly find that the Respondent has established this ground of objection.
+13. Since I have found the risk of offending substantiated, it is apposite at this juncture to apply the test laid down in the case of Maloupe (supra). The question that must be addressed at this stage is whether the imposition of conditions to the release on bail of the Applicant may render the risk of offending, whilst on bail, negligible.
+14. In answering the aforementioned question, I have addressed my mind to the fact that the Applicant has committed to comply with any bail condition, he has family ties, and a fixed place of abode. I have also taken into consideration the fact that there is no indication as to when the main case will be lodged. I have further assessed the conditions which may
+effectively mitigate the risk of offending and accordingly deter the Applicant therefrom whilst he is on bail.
+15. I am of the view that imposing requirements of regular reporting to the police station, as well as always remaining reachable by phone and residing at a fixed place of abode will enable the police to monitor the Applicant and will deter the latter from offending whilst on bail. I am therefore of the view that bail conditions may effectively mitigate the risk of offending.
+16. I find that the Applicant ought to be admitted to bail subject to the following conditions:
+(a) The Applicant shall furnish a surety of Rs.45,000 in cash or cheque;
+(b) The Applicant shall enter into a recognizance in his own name in the sum of Rs.200,000;
+(c) The Applicant shall not, directly or indirectly, contact any witnesses in the present matter;
+(d) The Applicant shall report to the nearest police station to his place of residence three times a week on Monday, Wednesday and Saturday between 6am and 8pm;
+(e) The Applicant is to have with him a mobile phone in good working condition which shall be open for communication at all times, and the Applicant shall communicate the number thereof to the police;
+(f) The Applicant shall reside at a fixed and permanent address until completion of the case, and he shall provide the address thereof to the police. The Applicant shall seek the prior authorisation of the relevant court in the event of a change in address.
+M. V. MAYER District Magistrate 23 October 2023
