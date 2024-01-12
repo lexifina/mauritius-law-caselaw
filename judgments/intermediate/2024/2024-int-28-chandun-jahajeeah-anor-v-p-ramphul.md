@@ -1,0 +1,55 @@
+# Chandun jahajeeah & anor v P Ramphul
+
+- Court: Intermediate
+- Delivered: 2024-01-12
+- Number: 2024 INT 28
+- Source: <https://supremecourt.govmu.org/system/files/judgment/9528530/jahajeeah-argument-ruling.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/9528530>
+
+Chandun jahajeeah & anor v P Ramphul
+2024 INT 28
+Cause Number: 1193/2019
+IN THE INTERMEDIATE COURT OF MAURITIUS In the matter of:
+1. Chandun Jahajeeah 2. Mrs Madhvi Matabadal
+PLAINTIFFS
+V
+Mrs Premila Ramphul DEFENDANT In the presence of :
+Arveen Ramphul Ruling:
+The trial had already started in the matter at hand. During the course of the trial, the plaintiff moved to amend his plaint (for a second time). There was an objection to same by the defendants and the co-defendant and the arguments were heard.
+Analysis:
+This court has considered the arguments offered by all sides and find as follows:
+1. The proposed amendment (second)
+1.1 chronology A. First Amendment At this stage it should be highlighted that the plaint was entered before the supreme court in 2013 and following an amendment in the Courts Act, and a change of jurisdiction of the Intermediate Court, the case was sent to the Intermediate court in 2019. The trial had started on 14.01.2022 and during the testimony of the plaintiff, there was an objection based on article 1341 of the Code Civil Mauricien (thereafter CCM). Thereafter the Plaintiff had an opportunity to amend their proecipe
+in October 2022 which led to further delays since there were exchanges. Now the plaintiff is moving to amend their proecipe anew.
+B. Second amendment This current proposed amendment is not the First one but a second one dated April 2023. The first amendment was made in October 2022 that is a second amendment is brought after about 6 months.
+2. Trial already started It should be pointed out that this amendment is brought in the middle of a trial. This court has noted several delays on behalf of the plaintiff whereby several postponements were prayed for leading to a delay since they are not trial ready when the matter is fixed for trial and or trial continuation. A chronology setting out same out is highlighted below:
+3. Chronology (delays)
+On 22.07.2022 this case was fixed for continuation to be heard on 16.09.2022. On that day, Counsel for the Plaintiff moved for a postponement to amend his proecipe.
+There was no communication of this proposed amendment by the plaintiff to the other side which led to a postponement for stand on 07.10.22. The amended proecipe was filed then and fixed for stand 19.10.22 where a postponement was prayed for the amended plea now fixed for 21.11.22. When same was filed, Counsel for the plaintiffs moved for a postponement to decide whether he will put in a plea to the counterclaim. The case is fixed for stand on 28.11.2022 whereby counsel for the plaintiffs once again moved for a postponement for his stand. The matter was fixed anew for 05.12.2022 where still counsel for the plaintiff could not file his plea to the counterclaim. The court fixed it directly for trial continuation in light of the undue delay – for the 30.03.2023. In the meantime, a date was set for the filing of the plea to counterclaim and the communication of same to the other side.
+On 30.03.2023 Counsel for plaintiff stated that the counsels are trying to narrow down issues and moved for a postponement for stand/ disposal on 07.04.2023. On that date Counsel for the plaintiff moved to amend the proecipe anew for the second time. Same was filed and there was an objection on same.
+4. The law on amendment:
+This court would cite the following which sums up the principles on whether an amendment should be granted or not. In the case of Phoenix Knitting Ltd v the development bank of Mauritius Ltd & Ors [2018 SCJ 428]
+“As is made explicit from the following oft-quoted extract cited in Maxo Products v Swan Insurance Co. Ltd [1996 MR 41], the overriding objective of the Court is to consider whether the amendment is necessary for the purpose of determining the real question in controversy between the parties and not to punish them for mistakes they make in the conduct of their cases. The amendment should normally be granted, if it can be done without injustice to the other party…
+“Although an amendment may be granted at any stage of the proceedings, the timing of the amendment is a material factor which the Court is bound to consider in order to determine whether the amendment may be allowed at a particular juncture without injustice or prejudice to the other party which cannot be compensated by costs or otherwise.
+In Harel and anor v Société J.C. Harel and Cie [1993 MR 251], the Court took into account the following factors which the Court considered to be material, in particular with regard to the stage at which a motion for an amendment, which raises new and substantial issues, is made:
+“(1) The court is more strict in granting applications for amendment at the trial than before the trial. An amendment which is substantial and raises new issues which are inconsistent with those found in a statement of claim will not be granted – Tive Hive Ors v Kam Tim [1953 MR 80]
+(2) The Court will not readily allow at the trial an amendment, without any explanation as to why it could not have been moved for earlier, the necessity for which was abundantly apparent months ago, and then not asked for – Joomun v Kissoondharry 1977 MR 256 and Hipograve v Case (1885) 28 Ch D 356.
+(3) The Court will not allow an amendment which will prejudice the rights of the opposite party as existing at the time of the amendment since the other party will suffer an injustice or injury which could not be compensated for by costs or otherwise – Tildesley v Harper (1878) 10 Ch D 393, Kettman v Hansel Properties Ltd [1987]
+AC 189.
+5. The second proposed amended proecipe – substantial change and a change of cause of action is brought The Plaintiffs were allowed to change their proecipe once already, in the middle of the trial, whereby the co-defendant was added at that stage. The stand of the co defendant was communicated on a date which was fixed for trial continuation on 30.03.2023 whereby they mentioned that they will abide by the decision of the court.
+As per the new proposed amendments, several paragraphs are added whereby various averments are being added against the co-defendant. These amendments are substantial and will change the cause of action against both the defendants and the co-defendant since the plaintiffs are now averring that the co defendant charged the plaintiffs Rs 300,000.
+Additionally there are averments that the plaintiffs owed the co defendant money where there would have been an offset, the defendant was merely acting as prete nom and the purchase was to be made by the co-defendant, the co-defendant inflated the sale price on the deed of sale, the loan etc. The paragraphs are mentioning a new agreement which did not form part of the (first) amended plaint at all.
+Also the deed of sale is already before this court. The new averments made could go
+“outre et contre” the writing and hence defeating the objection in law as raised by counsel for the defendant on this issue. Reference is made to paragraphs 16-18 of the new second proposed amended proecipe. Additionally, this would be prejudicial for the defendant and co defendant since they might experience a time bar issue due to the fact that the agreement was reached more than 10 years ago.
+6. Late stage of amendment on information available since the beginning The initial plaint was lodged in 2013 for an issue that arose in 2011 and it is only in April 2023 that the plaintiffs are moving to bring about this change, with completely new averments without any valid explanation for such a change. The only reason put forward by the plaintiffs is that - as and when the plaintiffs testified in court, they felt the need to amend their proecipe.
+However it should be highlighted that the agreement between the parties was reached years back. The proposed amendment is in relation to the agreement reached. Hence all this information should have been available to the plaintiffs years back since they were privy to such agreements (as per the proposed amendments itself). It is not during the course of the trial that such information came to light. At any rate, the plaintiffs as well as legal advisors should know the facts upon which they have lodged their case, which they lodged in 2013. Not only this, but it has to be highlighted that they rectified the plaint once already.
+7. Prejudice to the parties:
+Therefore, at this stage plaintiff is trying to amend their plaint on information which were available to them years back. This coupled with the undue delay which will cause prejudice to the parties who are waiting some 10 years already before proceeding with their trial, will be most unfair on the defendants and co-defendant. It is to note that the co defendant was added in the middle of the trial already. They already gave their stand that they will abide by the decision of the court. The second proposed amendments are sought after all this, which leads to new averments being made against the co defendant which in turn lead to further exchanges and further undue delay.
+Allowing the amendment on such a new cause of action would not help the court to determine the real issues in controversy but on the contrary, it would complicate matters more since there are now new issues. This would entail further pleadings (for a second time) in the middle of an old trial.
+Conclusion:
+The proposed second amended proecipe, is bringing about substantial changes which will lead to a change of cause of action. This would be a second proposed amended proecipe which is done in the middle of an old trial. The defendants and co defendant will be severely prejudiced since they might be faced with time barred issues in their defence. The initial plaint was lodged more than 10 years back and these information on the agreement reached between the parties were such that they were to the knowledge of the plaintiff back then.
+The plaintiffs should not have waited over 10 years down the line to bring such amendments when “the necessity for which was abundantly apparent months ago, and then not asked for – Joomun v Kissoondharry 1977 MR 256 and Hipograve v Case (1885) 28 Ch D 356.” which was cited in Harel and anor v Société J.C.
+Harel (supra). Specially to note that the plaintiffs have moved to amend their proecipe already once during the course of the trial , which was only months back, whereby they could well have encompassed all these amendments back then.
+The parties and legal advisors should know the facts upon which they have lodged their case and cannot keep on amending their proecipe in a piece meal manner since this is prejudicial to the other parties in this matter.
+Hence, the motion to amend the proecipe anew is disallowed with costs.
+Delivered by: Mrs Kadamapanavasini Sockalingum- Juwaheer, Magistrate intermediate Court Delivered on: 12.01.2024
