@@ -1,0 +1,32 @@
+# Police v. Darlan Yves Maxwell Cartick
+
+- Court: Intermediate
+- Delivered: 2024-01-29
+- Number: 2024 INT 25
+- Source: <https://supremecourt.govmu.org/system/files/judgment/9496676/police-v-darlan-yves-maxwell-cartick.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/9496676>
+
+Police v. Darlan Yves Maxwell Cartick
+2024 INT 25
+IN THE INTERMEDIATE COURT OF MAURITIUS
+CN: - 262/20 In the matter of: -
+Police v.
+Darlan Yves Maxwell Cartick
+JUDGMENT
+Accused stands charged under the information with the offence of wilfully and unlawfully committing the crime of sodomy upon a minor in breach of section 250 (1) (2) of the Criminal Code (Counts 1 and 3) and wilfully and unlawfully causing a child to be sexually abused by him in breach of sections 14 (1) (a) (2) and 18 (5) (b) of the Child Protection Act. Accused pleaded not guilty to all three counts and was represented by counsel.
+The case for the prosecution rested essentially on the testimony of the declarant who deposed to the effect that on 01st December 2017, she reported a case to the police following an incident which occurred in or about April 2016. She explained that on the material day at around 2100/ 2200 hrs, she watched a movie in her father’s room in company of her two brothers and the accused, whom she identified in court. After the movie, one of her brothers went downstairs to her grandmother’s house in company of the accused, but as she was already asleep they came back up. They all then slept in the same room. Her brothers slept on a mattress on the floor and accused insisted to sleep on the bed next to her. After her brothers fell asleep, the accused touched her on the hips, he tied her hands and then committed the act of sodomy upon her. The accused committed the same act around six times between April 2016 and December 2017 and also touched her breasts.
+Accused deposed in court and confirmed the contents of his statement given under caution to the police as true and correct. He stated that he had an argument with the brother of the declarant, whom he knows as “Kenny” concerning the rental of a motorcycle.
+Learned State Counsel submitted that any inconsistency in the version of the declarant must be considered bearing in mind the fact that she was 8 or 9 years old at the time of the offence and that the version of the declarant was consistent on the material issues.
+Learned counsel for the accused submitted that the testimony of Dr Chamane does not support the version of the declarant and the latter cannot be believed. He therefore moved that the case be dismissed.
+On count 2, inasmuch as no evidence has been adduced in support of same, I find that the prosecution has not proved its case beyond reasonable doubt.
+As regards counts 1 and 3, I have considered the testimonies of the witnesses as well as their respective demeanour and I am satisfied that the prosecution has proved its case beyond reasonable doubt. I find that the declarant deposed clearly, in a straightforward manner on the material facts in the present case and withstood the test of cross examination. Whilst it is true that there were certain inconsistencies in her version, more particularly, as to whether the accused used a rope or a towel to tie her hands or whether she told police about this or not, I do not find same to materially undermine her credibility. Similarly, while I note that as per the version of the declarant, the incident occurred while her two brothers were sleeping, I do not find that the fact that they did not hear anything to materially undermine her version. I have also given due consideration to the fact that the declarant only reported the matter some 20 months after the first incident but I am satisfied with her explanation in court as regards why she only reported it then. In particular, I have taken into account her age, her family situation as she described in court as well as the fact that the act of sodomy occurred several times over the two years and recurred in 2017.
+I have also considered the version of Dr Chamane, and whilst he is of the view that there was not full penetration, he stated that his “findings are consistent to a case where there has been 4 – 5 partial penetration and rubbing over a period of two years”. I do not agree with the submission of learned counsel that this does not support the version of the declarant and on the contrary find that the version of Dr Chamane supports the case for the prosecution. Indeed, Dr Chamane examined the declarant on 01 December 2017, putting the time frame of the
+“penetration and rubbing” in 2016 and 2017 as per the version of the declarant. Furthermore, I note that the declarant stated that the accused inserted his penis in her anus and I am satisfied from her version that this would also include a partial penetration.
+I have also addressed my mind to the need to treat the evidence of the declarant with caution in view of the nature of the offence but for the above reasons, I find that the declarant was a reliable witness and that I can safely rely on the uncorroborated evidence of the declarant.
+Now, I have considered the version of the accused and I do not believe his version. I note that firstly, no mention was made of the issue of the motorcycle in his statement to the police.
+Secondly, accused stated that he was not close to “Kenny” but his mother contradicted his version and stated that accused considered “Kenny” as his cousin and the latter stayed at her house on several occasions. Thirdly, accused stated that he slept at the declarant’s grand mother on several occasions but Mrs Vinolia Philogene contradicted this version and stated that accused never stayed at her house. Instead, he would sleep upstairs at the place of the declarant.
+I have also considered the version of Mrs Marie Annick Philogene, the mother of the accused, and have not been impressed with the version. In particular, I found her evidence to have been very inconsistent in cross examination and I find that she was a “temoin de complaisance” who changed her tune at each question to suit the version of the accused.
+Taking all the above into consideration, I find that the prosecution has proved its case beyond reasonable doubt and I find accused guilty as charged on counts 1 and 3. I dismiss count 2 against accused.
+S Chui Gunness
+[Judgment delivered by S Chui Gunness (Mrs) Intermediate Court Magistrate]
+[Judgment delivered on 29th January 2024]
