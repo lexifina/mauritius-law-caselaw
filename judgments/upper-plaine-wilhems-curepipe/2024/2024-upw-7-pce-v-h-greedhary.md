@@ -1,0 +1,51 @@
+# Pce v H. Greedhary
+
+- Court: Upper Plaine Wilhems (Curepipe)
+- Delivered: 2024-02-07
+- Number: 2024 UPW 7
+- Source: <https://supremecourt.govmu.org/system/files/judgment/9764498/pce-v-h-greedhary.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/9764498>
+
+Pce v H. Greedhary
+2024 UPW 7
+CN 5331/19
+IN THE DISTRICT COURT OF UPPER PLAINES WILHEMS (MAURITIUS)
+In the matter of: -
+Police
+v/s
+Hansrhut GREEDHARY
+JUDGMENT
+1. Accused stands charged for having been found in unlawful possession of dangerous drug to wit: Nordazepam without being authorised to do so, in breach of sections 21(1), 29(1)(a)
+of the Dangerous Drug Act (“the Act”). Accused pleaded not guilty and was represented by Counsel throughout the proceedings.
+Case for the prosecution
+2. PC Gukhool (“W2”) was the officer who intercepted the accused on 14 May 2017. In Court, he explained that by virtue of a search warrant he attended Bechard Lane, St Paul in
+company of PC Velin, to search the accused’s premises. On the way, they met with accused who was walking along Bechard Lane. He approached the accused and explained to the accused his intention to effect a search and the latter agreed. He searched the accused in presence of PC Vellin and secured from his right front trousers’ pocket, 5 capsules which were in its original blistered pack on which it was written Tranxene 10 mg. He confronted the accused with the capsules and asked the latter whether he had any prescription for them but the accused answered in the negative whilst stating that the capsules were meant for his consumption. The search was extended to the accused’s premises and no incriminating article was found.
+3. WPS Carpouron (“W1”) was the one who recorded a written statement from the accused after the latter was informed of his constitutional rights and duly cautioned. Although she acknowledged having referred, in a passive tone, in a one of her statements that accused was confronted with the FSL as well as the memo issued by the Government Pharmacist, she maintained that she did not met personally with the accused on 05 July 2018 and cannot say whether the accused was confronted with those documents.
+4. A memo dated 24 May 2017 (Doc B) issued by the Ministry of Health and Quality of Life was produced confirming that the accused could not be lawfully in possession of the drug secured on him unless he obtained same against a medical prescription. Under crossexamination the Government Pharmacist confirmed that the medical prescription to which she was referred prescribed the same substance for which the accused had been arrested. She also confirmed that the said document bears the stamp and the name of a pharmacy meaning that the substance may have been dispensed on the same date of the prescription i.e. 22 April 2017.
+5. The Forensic Scientist who examined the capsules secured by W2 confirmed in her testimony that her analysis revealed the presence of Nordazepam in the capsules which is an active metabolite of Clorazepate Dipotassium. She produced a report dated 18 May 2018 (Doc C) containing her conclusions upon examination. Under cross-examination she confirmed that the time at which the exhibits were left at the laboratory for examination was 15.30 hours as mentioned in Doc C and that the date of the issuance of her report was correctly mentioned in Doc C as being 18 May 2018.
+Case for the defence
+6. In Court, accused gave evidence and admitted having stated to police that he had no prescription for the capsules secured from him. He explained that he got panicked on the material day as he had misplaced the said prescription and could not produce it to police.
+He stated that in fact he had been issued a medical prescription by Dr. Sohun for the said capsules and that he attended Pharmacy Alpha at Vacoas to obtained them. He obtained a copy of the prescription but misplaced same. He further explained that despite the prescription mentioning that he had to take one capsule per day, he only took the capsules whenever he felt unwell. On the material day, he did keep some capsules on him just in case he was unwell.
+7. The defence also called one M. Y. Furzun, working as Pharmacist at Pharmacy Alpha. He explained that he is a professional in his field since 1987 and explained the procedure for the issuance of Tranxene capsules. He stressed on the fact that the said capsules could only be issued to a client upon the production of a medical prescription issued by a registered medical practitioner. A copy of the prescription is given to the patient whilst the original is kept at the pharmacy. He confirmed that as per the records kept at Pharmacy Alpha, there is an original prescription issued under the name of the accused dated 22 April 2017 and produced same in Court (Doc D). The said prescription was under the signature of Dr. M. Sohun, General Practitioner and shows that the accused had been prescribed, among other substance, Tranxene capsules.
+Analysis
+8. Before analysing the elements of the offence and the facts of the present case. It is incumbent for me to address the live issues which were made live by the defence as regards the procedure adopted by police. The issues relate mainly to the content of the FSL report (Doc C ) as well as the memo issued by the Ministry (Doc B). In relation to Doc C, I note that the testimony of W2 as regards the date of its collection and the time on which he left the capsules for examination at the FSL is in contradiction with the testimony of the Forensic Scientist. A comparison of both testimonies shows that there is a difference of 4 hours between the time W2 mentioned he left the exhibits and the time mentioned in Doc C at which same were received by the laboratory. Such lapse of time remained
+unexplained and definitely impact on the validity of the chain of custody of the exhibits secured. I am also of the view that such discrepancy affects negatively the credibility of W2. The date mentioned for the collection of the report by W2 pre-dates the date of issuance of the report itself and cannot possibly stand in view of the unrebutted testimony of the Forensic Scientist confirming that the date of issuance was as mentioned in Doc C.
+9. The second anomality highlighted by the defence is based on the testimony of W1. W1 firmly denied having confronted the accused with Doc B and C. She also stated that she was not aware whether another officer confronted the accused with the said documents and explained that she merely referred to the confrontation exercise in her statement in a passive tone. The principle of fair trial includes the accused’s right to be confronted with the evidence which will be used against him during the course of the trial. The moreso that the said Doc B and C are material pieces of evidence on which the prosecution relied. In the present matter, the failure by police to conduct such an exercise has even more farreaching consequences. Given that the accused defence statement was recorded on the material day of the offence, the confrontation of accused to Doc B and Doc C would have given him an opportunity to put forward his defence at an earlier stage than at trial stage.
+10. The accused in the matter at hand is being prosecuted in breach of section 21 of the Act and it is pertinent at this stage to refer to the provisions of the aforesaid section which reads as follows –
+“21. Possession of drugs
+(1) No person shall possess any dangerous drug unless he is authorised to do so under this Act.
+(2) …
+(3) Subject to subsection (4), a person to whom a dangerous drug is lawfully supplied for his own use shall be deemed to be a person authorised to possess the drug so supplied.
+(4) Where a dangerous drug is supplied or prescribed by an authorised person for a patient and is also being supplied to the same patient by another authorised person, the patient shall not be deemed to be a person authorised to be in possession of any of those dangerous drugs unless the patient disclosed to the first-mentioned authorised person that he was already being supplied with the dangerous drug by that other authorised person.
+[Emphasis is mine]
+I note that under section of 2 of the Act, the terms ‘prescription’ and ‘authorised person’ are defined as follows -
+“prescription” means a prescription given by an authorised person for the supply of a dangerous drug for purposes of treatment given by him in the exercise of his profession;
+“authorised person” means a medical practitioner, pharmacist, dental
+surgeon or veterinary surgeon, in the exercise of his profession;
+11. It is clear from the evidence adduced by the defence that it stands unrebutted that the accused had a prescription dated 22 April 2017 wherein the very same capsules for which he was arrested were prescribed to him. As per the original prescription produced in Court, it can be noted that same was issued by a medical practitioner. Therefore, the requirement provided under section 21 of the Act has been met. The issue which remains to be addressed is whether at time of arrest, the accused informed the police of said. On that score, it was not denied by the accused that he never mentioned same to the police upon arrest. However, I chose to accept the sworn version of the accused whilst explaining the reasons why he did not mention the medical prescription to police. He was duly crossexamined and he maintained his version which was supported by the original prescription produced in Court.
+12. Taking into consideration the dosage mentioned on the medical prescription issued to the accused, it appears that if same was complied with, the accused ought not to have had any more capsules in his possession. He was meant to consume one capsule per day over a period of 20 days. Having accepted the accused’s version, I note that the accused had a plausible explanation for having been found in possession of the surplus of the capsules on the material date.
+13. In the light of the above, I find that the prosecution failed to prove the charge against the accused beyond reasonable doubt.
+14. I accordingly dismiss the case against the accused.
+Delivered this 07 February 2024.
+M. Lambert-Henry (Mrs)
+Ag. Magistrate Intermediate Court
