@@ -1,0 +1,52 @@
+# Pce v Emmanuel JEAN LOUIS
+
+- Court: Flacq
+- Delivered: 2024-02-29
+- Number: 2024 FLQ 14
+- Source: <https://supremecourt.govmu.org/system/files/judgment/9804594/29-feb-pce-v-emmanuel-jean-louis-involuntary-wounds-and-blows.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/9804594>
+
+Pce v Emmanuel JEAN LOUIS
+2024 FLQ 14
+IN THE DISTRICT COURT OF FLACQ Cause Number: 3025/19 In the matter of:
+POLICE v/s Emmanuel JEAN LOUIS JUDGMENT 1. The accused is charged with the offence of ‘involuntary wounds and blows by imprudence’ in breach of section 239 of the Criminal Code coupled with section 133(1) of the Road Traffic Act.
+2. He pleaded not guilty and was represented by counsel Me. R. Bhoyroo. The prosecution was assisted by Me. V. Bunwaree.
+The case for the prosecution 3. The prosecution started its case by producing the NTA Certificates of the two vehicles involved in the accident, an autocycle and a motor cycle [Docs A and A1] and the PF58 of witness no. 3 showing the injuries sustained by him [Doc B].
+4. The rough sketch of the locus was produced by witness no. 1 in court [Doc C] together with the legend and notes explaining the different points on the sketch. W1 further added that point I is the position of the mattress which was lying on the corner of the road after the accident. In cross-examination, it was confirmed that the autocycle of witness no. 3
+(G) was found just after the mattress (I). Moreover, W1 stated that he could not confirm the version of the accused to the effect that witness no. 3 was carrying a mattress on his autocycle. The witness added that it was unusual to have a mattress lying on the side of the road. The points where witness no. 3 fell down (H), the mattress was found (I) and the
+position of witness no. 3’s autocycle (G), were all located on the same side/border of the road.
+5. The accused in his defence statement [Doc D], gave his version of how the accident occurred.
+6. CPL Reddy, witness no. 2, then produced the examination reports in relation to the vehicles involved in the accident [Docs E, E1]. In cross-examination, it was confirmed that the accused’s motor cycle sustained more damages than the victim’s (W3) autocycle.
+Moreover, he could not account for how the damages were sustained by the vehicles since he did not see the real impact.
+7. Lastly, witness no. 3, Mr. Louis Noel Harvais Quirin, explained that on 14/11/2017 around 11 30 h he was riding his autocycle along Hollandais Rd, Palmar proceeding from Trou D’Eau Douce towards Palmar when at some point, around a curve leading towards the hill, he heard the noise of a motorcycle and saw a motorcycle coming towards his vehicle.
+He added that the accused (motorcyclist) was driving at a high speed, left its lane and knocked against his autocycle. He fell down near his autocycle and when he regained consciousness after a while, he saw his knee bleeding profusely. He added that several people had gathered threat and they got an old mattress and laid him on the same. In cross-examination, it was put to the witness that despite the accused allegedly driving at a high speed, upon collision, he was projected only 90 cm from the point of impact (M). He was also questioned as to the alleged oozing of blood from his knee and the fact that no blood stain was located near his position (H) whilst the police found blood stains (C) near the locus where the accused had fallen down (B). It was also put to the witness that he had been carrying the mattress on his autocycle since the mattress (I) was found lying 3 meters from him (H) after the accident in contradiction to his version that people had dragged the mattress and put it next to him.
+The case for the defence 8. The accused remained silent and no evidence was adduced.
+Submissions – Defence 9. The defence counsel submitted that the testimony of witness no. 3 is not plausible in as much as he stated that he was bleeding after the accident but there is no evidence to that effect when Doc C is perused, namely at points M, K, I and G on the rough sketch. There is also no mention of any blood stain on the mattress. He further submitted that the witness no. 3 was carrying a mattress on the autocycle and this was the cause of the accident.
+The version of witness no. 3 cannot be believed since according to him, the accused was
+driving around 80-100 km/h on the curve downhill and the point of impact is at M, which is 1 meter from the border of the road. Moreover, someone riding at such high speed and hitting the knee of witness no. 3, will very unlikely cause a projection of 90 cm only. Thus, the likelihood that the accident occurred as per witness no. 3’s version is impossible and not plausible.
+The law & analysis 10. Section 239 of the Criminal Code reads as follows:
+“Involuntary homicide and wounds and blows
+(1) Any person who, by unskilfulness, imprudence, want of caution, negligence or non-observance of regulations, involuntarily commits homicide, or is the unwilling case of homicide shall be punished by imprisonment and by a fine not exceeding 150,000 rupees.
+(2) Where wounds or blows only have ensued, the punishment shall be a fine not exceeding 100,000 rupees and imprisonment for a term not exceeding one year.
+11. On the other hand, section 133 of the Road Traffic Act reads as follows:
+“Involuntary homicide and wounds and blows
+(1) Where a person is convicted of an offence under section 239 of the Criminal Code in connection with the driving of a motor vehicle, the offence of which he is convicted shall, for the purposes of sections 52 and 134, be deemed to be an offence under this Act.
+(2) Where on the trial of a person for an offence under subsection (1) the court is -
+(a) not satisfied that his driving was the cause of the death or of the wounds and blows, as the case may be; but
+(b) is satisfied that he has committed an offence under section 123A, 123C, 123E and 123F, it may convict him of that offence, whether or not section 130 has been complied with in relation to that offence. …” 12. On a charge of imprudence, it is trite law that the Court has to carry out an objective test in order to assess whether the accused has been imprudent or not in the circumstances
+of the case. It is pertinent to refer to the case of Chadee v The State 2011 SCJ 149 wherein the Court had this to say:
+“On a charge of imprudence, the focus should not be on the choice of versions between that of the prosecution and the defence but whether objectively speaking the driver in question may be stated to have driven his motor vehicle with the standard required in the given conditions of light, weather, time and traffic as revealed generally by the particular facts and circumstances of the case of which the trial court is the sovereign judge. The test is an objective one as decided in McCrone v Riding [1938] 1 All ER 157. What the prosecution has to prove is “that the defendant has departed from the standard of a reasonable, prudent and competent driver in all the circumstances of the case.” (See also Walker v Tilehurst [1976] 1 RTR 513; R v Lawrence 1981 RTR 217;
+Marot v R [1990 SCJ 17]; Ramloll v R [1990 SCJ 237]; Farooque v State
+[2005 SCJ 108] ....” 13. Moreover, in the case of Rungien v The State 2019 SCJ 221, the Court had this to say:
+“…It is primarily a question of fact whether in the particular circumstances of the case the facts do or do not show that the accused departed from the standard to be expected.” 14. Therefore, the prosecution has the burden of proving beyond reasonable doubt that given the facts and circumstances of the case, from the perspective of the reasonable man, the accused party was imprudent whilst driving and thereby unwillingly caused the wounds and blows upon the auto cyclist, witness no. 3 in the case at hand.
+15. There is, as per the evidence on record, no dispute as to a collision having occurred in the case at hand. What is, however, in dispute is the manner in which the alleged collision occurred.
+16. The court has had the opportunity to hear and see the main witness for the prosecution depose, namely witness no. 3. The witness stated how the accident occurred but what is of relevance is the fact that his version does not tally with the real evidence filed in court.
+The PF 58 of this witness dated 14/11/2017 [Doc A] does not mention any injury to the knee of the witness and as per his version in court, his knee was bleeding profusely.
+Moreover, as per Doc C, the rough sketch, the point of impact shown by W3 (point M) and the impact resulting in W3 being projected 90 cm away (point H) is untenable if the accused was driving around 80-100 km/h. Additionally, the location of the mattress (point I) on the locus of the accident is suspicious and W3’s explanation as to people around helping out
+and bringing same to him is doubtful when the distance between his position after the accident (point H) from that of the mattress (I) is calculated, namely 3 meters. It is further noteworthy that the witness stated that his knee was bleeding profusely but no blood stain was identified on the rough sketch, be it on the road or the mattress, whilst blood stains were identified near the accused’s position (point C).
+17. On the other hand, the court is faced with the unsworn defence statement of the accused dated 14/12/2017 wherein the accused stated that the witness no. 3 was carrying a mattress on his autocycle and this was the cause of the accident. It is worthy of mention that at no point in time the charge was formally put to the accused in the defence statement
+[Doc D], albeit a ‘Notice of Intended Prosecution’ has been mentioned to have been served on the accused.
+18. In view of the numerous material inconsistencies that have been noted in the version of the main witness for the prosecution, namely witness no. 3, coupled with the other evidence ushered in court, including the real evidence and the testimonies of the other prosecution witnesses, the court concludes that it would be unsafe to convict the accused on the charge of involuntary wounds and blows by imprudence. The evidence does not establish beyond reasonable doubt the charge against the accused.
+19. Thus, the court considers that this is a fit case where the accused ought to be given the benefit of the doubt.
+20. I thus dismiss the charge against the accused.
+Ms. Veda Dawoonauth Ag District Magistrate This 29th February 2024
