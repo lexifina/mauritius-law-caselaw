@@ -1,0 +1,24 @@
+# Police v N.A.Rajoo
+
+- Court: Black River (Bambous)
+- Delivered: 2024-04-23
+- Number: 2024 BMB 5
+- Source: <https://supremecourt.govmu.org/system/files/judgment/10414098/police-v-narajoo.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/10414098>
+
+Police v N.A.Rajoo
+2024 BMB 5
+In the District Court of Black River CN 4628/23 Police v Nitish Abhishek Rajoo
+Judgment 1. Accused is charged for the offence of assault in breach of section 230(1) of the Criminal Code. Accused pleaded not guilty and was not legally represented at trial. The proceedings were conducted in Creole.
+Prosecution 2. Prosecution called two witnesses for the purpose of the trial. Witness 1 was first called to depone and he produced a defence statement of accused dated 16th July 2022. In his defence, the accused vehemently denied delivering a punch to the declarant's face with his right hand.
+3. Subsequently, the declarant was called upon to present his version of events. He detailed that on the day of the alleged offence, he called upon the accused to inform him about wastewater seeping onto his property, adversely affecting his pigs' health. In response, the accused began hurling obscenities at him, brandishing a saber in one hand and an axe in the other, thereby threatening him with these weapons. It was only due to the intervention of his uncle, Witness 3, that harm was prevented.
+4. The prosecution chose not to call Witness 3, despite being a supporting witness. However, Witness 3 was made available for cross-examination. No other witnesses were called to give evidence and the case was closed for the prosecution.
+5. Under cross-examination, the accused maintained his innocence. Furthermore, he asserted that he had lodged a complaint against Witness 2 at the police station for the harm allegedly inflicted upon him on that particular day.
+Defence 6. During the cross-examination, the accused questioned both the declarant and his supporting witness. He contested the accusations, asserting that the charges against him were fabricated and that it was actually the declarant who caused injured his finger.
+Furthermore, it was revealed during the cross-examination of Witness 3 that his intervention during the supposed altercation, as claimed by the declarant, did not occur as stated.
+7. The accused was informed of his rights to present evidence and opted to testify under oath. He reiterated the contents of his statement, maintaining that he did not assault Witness 2. He acknowledged an altercation occurred with Witness 2 but asserted that it was the latter who acted aggressively and inflicted bodily harm. Additionally, he confirmed that he was indeed carrying a saber and an axe on that day, as he was engaged in clearing his land.
+Analysis 8. Having carefully considered the evidence presented, including the testimony of all witnesses and the accused, it is undisputed that a discussion occurred between the accused and Witness 2. Likewise, it is acknowledged that the accused was in possession of a saber and an axe on the day of the alleged offence. The crucial matter for the court to decide is whether the accused did indeed inflict blows upon Witness 2 by striking him in the face with his right hand.
+9. I am of the view that the testimony of the declarant cannot be relied upon for the following reasons. He neglected to provide evidence regarding the purported assault inflicted upon him by the accused. During his examination-in-chief, he merely asserted accused was armed and threatened him. He also explained that his uncle, Witness 3, intervened to prevent harm. However, at no juncture did he mention being punched in the face by the accused. I find it apt to the refer to Marday v the State 2000 SCJ 225, where it was held by the Supreme Court that it is legitimate to expect that the version that is put to the Accused when recording his defence is the very complaint that was made by the complainant and any material disparity or difference between the two versions adversely affects his credibility to the extent that it would make it unsafe to convict the accused.
+10. Moreover, it appears that the narrative provided by the complainant does not align with that of his supporting witness. Despite the mention of witness 3 intervening in the situation, witness 3 contradicted this claim during cross-examination, denying any involvement in the alleged altercation.
+11. Accused on the other hand remained calm throughout his testimony and deposed well in court. He remained consistent and withstood the test of cross examination by answering each question put to him in a coherent and clear manner. I note that he has also given a declaration against the complainant. For all the above reasons, I find that if unsafe to convict the accused and I accordingly dismiss the charge against him.
+Mrs J. Ngan Chai King Senior District Magistrate 23/04/24
