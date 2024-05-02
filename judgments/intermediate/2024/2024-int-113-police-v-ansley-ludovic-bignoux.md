@@ -1,0 +1,29 @@
+# Police v. Ansley Ludovic Bignoux
+
+- Court: Intermediate
+- Delivered: 2024-05-02
+- Number: 2024 INT 113
+- Source: <https://supremecourt.govmu.org/system/files/judgment/10888288/police-v-ansley-ludovic-bignoux.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/10888288>
+
+Police v. Ansley Ludovic Bignoux
+2024 INT 113
+IN THE INTERMEDIATE COURT OF MAURITIUS
+CN: - 1057/18 In the matter of: -
+Police v.
+Ansley Ludovic Bignoux JUDGMENT
+Accused stands charged under three counts of the information with the offence of; wilfully and unlawfully committing the crime of rape upon another person in breach of section 249 (1) of the Criminal Code (Count 1); unlawfully and fraudulently abstracting certain articles not belonging to himself in breach of sections 301 (1) of the Criminal Code (Count 2) and wilfully, unlawfully and without sufficient excuse or justification found to have in his possession certain articles which had been abstracted by means of a misdemeanour in breach of sections 40, 301 (1) of the Criminal Code. Accused pleaded not guilty to count 1 and pleaded guilty to count 2. Accused was represented by counsel.
+The case for the prosecution rested essentially on the testimony of the declarant who deposed in court to the effect that accused is her ex-boyfriend. On 03rd May 2017, at around 12 30 hrs, the accused came to see her at her place of work, which is situated close to the MRA Building in Port Louis. She went out to meet him and accused asked her for money to buy drugs. She refused and the accused slapped her, checked her mobile phone and asked her to follow him after threatening her with a knife which has hidden under his shirt, in his trousers. They walked to Les Salines Garden, close to the National Coast Guard, where he pushed her against a tree trunk which was on the ground, removed her clothes and raped her for about ten to fifteen
+minutes. The declarant then received a call from a colleague asking her to come back to her place of work and accused then accompanied her.
+Accused made a statement from the dock. He does not deny that he had sexual intercourse with the declarant but explained that it was consensual. He denied the charge of rape levelled against him.
+Learned State Counsel submitted that the prosecution has proved its case beyond reasonable doubt and stated that the marked redness noted in the MLR pointed to the use of violence.
+Learned counsel for the accused relied on the many inconsistencies in the evidence of the declarant coupled with the fact that the knife was never found, there was no injury noted on the victim or the accused as per the MLR and there was no sign of a struggle at the locus where the incident allegedly took place, to submit that the prosecution has failed to prove its case beyond reasonable doubt.
+Accused having pleaded guilty to count 2, we find him guilty as charged. Count 3 being an alternative count is dismissed.
+As regards count 1, we have considered the evidence adduced as well as the testimonies of the respective witnesses, more particularly the testimony of the main witness for the prosecution, the declarant and we have not been satisfied beyond reasonable doubt with her version. Indeed, we note several inconsistencies, discrepancies and contradictions in the evidence of the declarant. Firstly, the declarant could not remember if she was the one who called the accused to ask him to meet her at her place of work. Secondly, in cross examination, the declarant conceded that she had failed to mention certain details to the police when she gave her statement, more particularly; (a) the fact that the accused asked for money when he met her and (b) the fact that the accused slapped her at her place of work. Thirdly, a number of contradictions were noted in her testimony, more particularly; (i) between her statement to the police and her version in court as regards whether she went back into her office and called the police of 999; (ii) despite stating in examination in chief that the accused had asked money to buy drugs, the declarant conceded that the accused had never mentioned drugs; (iii) the declarant stated in examination in chief that the accused had hidden the knife under his shirt, inside his trousers, but in cross examination, she then explained that she was scared because
+the knife was at her ribs and accused could injure her if she shouted for help; (iv) in examination in chief the declarant stated she was pushed on a tree trunk but when her statement was put to her, she then changed her version and confirmed that it was in fact a big rock and not a tree trunk. We find all the above to seriously undermine the credibility of the declarant and find that it would be unsafe to rely solely on her testimony, especially in view of the nature of the charge against accused and of the need to treat the uncorroborated evidence of the declarant with caution.
+We have also taken note of the fact that it is the version of the declarant that the accused planted the knife on the tree trunk at the locus. This was not found or secured by the police when they attended to the locus. It is also the version of the declarant that she was slapped once at her place of work and then further assaulted when they reached the locus. However, no visible sign of violence or injuries were noted on the declarant by WPC Lalloo on the day of the incident. We are of the view that had the declarant been assaulted and further been subjected to violence in the commission of the rape, as per her version, there would have been some visible sign of same on the uncovered part of her body.
+For all the above reasons, we dismiss count 1 against the accused and find accused guilty as charged on count 2.
+S Chui Gunness
+Y Bhookhun
+[Judgment delivered by S Chui Gunness (Mrs) Ag Vice President Intermediate Court, Criminal Side]
+[Judgment delivered on 02nd May 2024]
