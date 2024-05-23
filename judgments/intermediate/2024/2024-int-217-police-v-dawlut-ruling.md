@@ -1,0 +1,28 @@
+# Police v Dawlut - Ruling
+
+- Court: Intermediate
+- Delivered: 2024-05-23
+- Number: 2024 INT 217
+- Source: <https://supremecourt.govmu.org/system/files/judgment/12115980/police-v-dawlut.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/12115980>
+
+Police v Dawlut - Ruling
+2024 INT 217
+Cause Number: 268/2019
+In the Intermediate Court of Mauritius In the matter of:
+Police v Zahira Bibi DAWLUT
+Ruling
+Accused is being prosecuted for the offence of Conspiracy in breach of Section 109(1) of the Criminal Code (Supplementary Act) coupled with Section 123W of the Road Traffic Act. She has pleaded Not Guilty to the charge and the trial is ongoing.
+On the 3rd of November 2023, the Prosecution called the alleged co-conspirator, Witness No.6, to depose under oath. During the examination in chief, a question was put by Prosecuting Counsel to the witness regarding the price of a scrap vehicle the latter negotiated with a scrap dealer to which Accused allegedly agreed to pay. Upon answering Rs30,000-, the Prosecuting Counsel moved to put an inconsistent part of the witness statement to him regarding the sum involved. Defence Counsel objected to the motion of the Prosecution in as much as such departure by the witness is crucial to the case and allowing the Prosecution to put such an inconsistency to the witness would cause prejudice to the Accused. The issue was fixed for Arguments which was heard by this Court.
+This court has taken into due consideration the respective submissions of Counsel for both Prosecution and Defence together with the authorities they each made reference to.
+Now, Section173 (2) (a) of the Courts Act provides that:
+“It shall be competent to examine any witness who may be called in any judicial proceeding as to whether he has on any specified occasion made a statement on any matter pertaining to the issue which is different from the evidence given by him in that proceeding, and it shall be competent in the course of such proceeding to adduce evidence to prove that the witness, whether he has shown himself hostile or not, has made a different statement on the occasion specified.” It is clear from the above extract that the Prosecution is entitled to confront a witness with a statement that he/she made prior to his/her court deposition which is inconsistent with the evidence the witness adduced under oath.
+In fact, an inconsistent statement is where a witness deposes to something in course of his evidence which is not consistent with what he had said in a previous outof-court statement. What is involved here is the comparison between a previous out of court statement and a court deposition - Joomeer N v The State 2013 SCJ 413 This court takes further guidance from the case of Salick v The Queen 1975 MR 99, where the following extract of utmost relevance to this argument was held by the Court:
+“There exist in our law of evidence two provisions by virtue of which it is competent to examine or cross-examine a witness as to previous statements which are inconsistent with his testimony
+[subsections (1) and (2) of section 173 of Courts Ordinance-Cap 168].The first, subsection (1) is borrowed from English Law (Section 5 of the Criminal Procedure Act, 1865). It regulates the practice with respects to cross-examination as to documents generally. Its object is to allow the party cross-examining to destroy the credit of the witness and thus render his evidence at the trial negligible by showing that he has on a former occasion made a statement in writing or reduced to in writing which is different from that evidence. The second, subsection (2), is meant to be an improvement on section 3 of the English Act. Under the latter
+enactment, a party producing a witness is not allowed to impeach his credit generally and, in particular, by proving that he has at other times made a statement inconsistent with his testimony, unless the witness has shown himself hostile and unless the Judge has given leave to cross-examine the witness and bring proof or the previous statement. In our law, a witness may be examined as to a previous statement and proof may be adduced that he has made such a statement, whether he is hostile or not. The object of the local provision is somewhat wider than its English counterpart. On the one hand, in common with all the enactments considered, it enables a party to discredit a witness who is deponing adversely to his cause, and, on the other, by reminding the witness of the divergence between his two statements, it allows the party calling him to refresh his memory or possibly overcome a reticence born of divers sentiments, to declare in open court what he has spoken of less publicly….”-
+Emphasis is Court’s.
+It is clear from the testimony of Witness No.6 during his examination in chief that he was not hostile. The motion to put an inconsistent statement to the witness was clearly for the prosecution to attempt to refresh the memory of the said witness regarding the price of the scrap vehicle as he stated in his out of court statement. Now, based on the above extract, such an attempt by a party to correct such a divergence is permissible under our law. Furthermore, this court finds that the inconsistency which the Prosecution intends to put to the witness does not form part of the element of the present offence but rather amounts to a piece of evidence regarding the particulars of the charge, to which the Court would assess the weight to be attached to the evidence in view of the inconsistency.
+In the light of the above, this Court finds no merits in the objection of Defence Counsel and therefore allows Prosecution to proceed with its motion.
+Delivered by Nithiraj Bisnatsingh
+Magistrate Intermediate Court On the 23rd of May 2024
