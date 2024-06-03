@@ -1,0 +1,33 @@
+# Pce vs Soowurut and Ors
+
+- Court: Port Louis 3rd Division
+- Delivered: 2024-06-03
+- Number: 2024 PL3 35
+- Source: <https://supremecourt.govmu.org/system/files/judgment/10956846/pce-vs-soowurut-and-ors.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/10956846>
+
+Pce vs Soowurut and Ors
+2024 PL3 35
+IN THE DISTRICT COURT OF PORT LOUIS (THIRD DIVISION)
+In the matter of:
+CN4987/2019
+POLICE
+VS
+1. OUMAR ABDOOL SOOWURUT Accused No.1 2. MOHAMAD YUSUF HEERAH Accused No.2 3. MAHAHWAZ SULTANAH BIBI ABDOOL CADER Accused No.3
+JUDGMENT
+1. The three Accused stand charged with the offence of swindling, in breach of section 330(1) of the Criminal Code, for having allegedly, in the month of March 2014, at Port Louis, unlawfully, criminally and knowingly presented themselves as agents of Axys Leasing Ltd and convinced witness No.6 to purchase a car make Toyota Vitz on auction sale for the sum of Rs.160,000/-. Believing them, witness No.6 remitted to them the sum of Rs.15,000.
+2. Accused No.1 and Accused No.3 pleaded guilty to the aforestated charge and were legally represented during the proceedings, whilst Accused No.2 pleaded not guilty and was not legally represented.
+Case for the prosecution 3. The complainant, witness No.6 explained that on 14 March 2014, he received a phone call from a certain Mr. Riad, an insurance agent dealing with vehicles which are auctioned by banks. During the phone call, the complainant was told than an agent would meet with him. On the same day, Accused No.1 who was accompanied by Accused No.3 met with the complainant. During the meeting, Accused No.3 made him believe that they were involved in the sale of vehicles. The Complainant believed them and he remitted to Accused No.1 the sum of Rs. 5,000 as down payment for the purchase of a Toyota Vitz. The complainant started preparing a receipt by writing on a piece of paper and Accused No.3 carried on writing on the said paper. The complainant had put an advertisement in a local newspaper for the sale of his vehicle, and he believes this is how his details were obtained by the said Mr. Riad.
+4. On 17 March 2014, the complainant received another phone call from Mr. Riad and the latter asked for more money. The complainant met Accused No.1 at the post office in Port Louis. Accused No.1 had bought two deeds of sale and he told the complainant to proceed to Terre Rouge to meet someone else. The complainant signed the deeds of sale and he was not given a copy thereof. The complainant remitted the sum of Rs.10,000 to Accused No.1 and he was not given a receipt. The complainant went to Terre Rouge to complete the formalities of the purchase. Thereat, the Accused spoke to Accused No.1 who told him to call Mr. Riad. The complainant could neither get in touch with Mr. Riad nor with Accused No.1 after their initial phone call. On 19 March 2014, Accused No.1 contacted the complainant by phone and told him to meet him at Moka Eye Hospital. Thereat, Accused No.1 was accompanied by Accused No.3, and they showed to the complainant a Toyota Vitz. On 05 April 2014, the complainant made a complaint at the police station since he had paid a total of Rs.15,000 and he had neither taken possession of the vehicle, nor had he been reimbursed the said sum of money.
+5. During his testimony, the complainant explained that he had never met with Accused No.2.
+6. The handwriting expert produced a report with regards to his analysis of the receipt relating to the transaction of 14 March 2014. According to him, the first four words written were written by Accused No.3, and the remaining words were written by witness No.6. The signature thereon is that of Accused No.1.
+Case for the defence 7. Accused No.1 and Accused No.3 both testified under oath and begged for excuse.
+There were cross-examined by Accused No.2 and they both stated that they did not know him.
+8. Accused No.2 testified under oath to the effect that he was in prison at the material time and was not involved in the offence. He maintained his version during his crossexamination.
+Assessment 9. Having considered the guilty pleas of Accused Nos.1 and 3 as well as the evidence on record, in particular that of witness No.6, it is with no difficulty that I find that the constitutive elements of the offence have been proved beyond reasonable doubts by the prosecution against Accused No.1 and Accused No.3.
+10. Turning to the case against Accused No.2, I note that there is no evidence on record implicating him in the fraudulent scheme. In fact, the evidence before me is such that the complainant, Accused No.1 and Accused No.3 never met with Accused No.2.
+11. What emanated from the case put by the police in the out of court statements of Accused No.1 and Accused No.2 is that Accused No.1 had been contacted by a friend, Mr. Ally Doomun who was in remand for a case of murder. Mr. Doomun mentioned a friend named Mr. Riad Peerbux who was helping him financially to secure the services of a legal counsel. Accused No.1 was then contacted by phone by a man who identified himself as Mr. Riad Peerbux and who instructed Accused No.1 to take the initial sum of Rs.5,000 from the complainant. Several conversations ensued between Mr. Riad Peerbux and Accused No.1, and between Mr. Riad Peerbux and witness No.6.
+12. In accordance with the case put by the police in the said statements, Mr. Riad Peerbux was in fact Accused No.2 and was the mastermind of the fraudulent scheme. There is no such evidence on record. I note that despite several conversations by phone taking place between the complainant and the said Mr. Riad Peerbux, as well as between Accused No.1 and the said Mr. Riad Peerbux, the prosecution has not adduced any evidence in that regard. For instance, I note that neither was evidence adduced as to the forensic analysis of mobile phones in the present case, if any, nor was evidence adduced as to the registered owner of the mobile phone which was allegedly used by the said Mr. Riad Peerbux. I also note that all the police officers who testified in this case were only partly involved in the investigation, and it remains unclear to this court which police officer was in charge of completing the investigation and what the complete police investigation comprised of.
+13. In the absence of any evidence implicating Accused No.2 in the fraudulent scheme, I am of the view that the prosecution has failed to establish the constitutive elements of the offence against Accused No.2.
+Findings 14. For all the foregoing reasons, I find Accused No.1 and Accused No.3 guilty as charged and I dismiss the charge against Accused No.2.
+M. V. MAYER District Magistrate 03 June 2024
