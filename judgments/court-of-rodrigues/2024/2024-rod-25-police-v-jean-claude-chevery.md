@@ -1,0 +1,38 @@
+# Police v Jean Claude Chevery
+
+- Court: Court of Rodrigues
+- Delivered: 2024-06-21
+- Number: 2024 ROD 25
+- Source: <https://supremecourt.govmu.org/system/files/judgment/11780702/judgment-police-v-jean-claude-chevery.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/11780702>
+
+Police v Jean Claude Chevery
+2024 ROD 25
+IN THE COURT OF RODRIGUES
+CN: 800/2021
+Police
+v/s
+Jean Claude Chevery
+Judgment
+In an information lodged against the accused, the latter stands charged with the offence of ‘‘molesting a public officer’’ in breach of sections 2, 3(1) (a) and 3(2) of the Public Officer’s Protection Act. As per the particulars of the information, it is averred that the accused stated the following to PC Milazar in a loud and aggressive manner namely, ‘‘eh mo enn inspecteur bazar moi, ene liki so manman contravention pas pou ena la, ene gogote pas pou ena.’’ The accused pleaded not guilty to the said charge and was legally represented by learned counsel Mr Greedharry at trial stage.
+At the outset of the proceedings, the prosecution produced the following documents namely; a memo from the Human Resource department concerning the official status of PC Milazar, a letter from the Chief Commissioner’s office regarding the official status of the accused and a duty roster. It is borne on record that the accused declined to furnish a written statement in the course of the investigation and claimed that he would relate his version in Court.
+The declarant, PC Milazar stated that on the 10th of December 2018 whilst he was performing patrol in police uniform along La Ferme police station near the market, at exactly 08.57 hours, he noticed a private car ‘‘16 REG 10’’ partly parked on the pavement.
+The officer explained that thereafter he saw a male person coming from the market and told him the following, ‘‘hey missier la police, mo inspecteur bazar mo pé aller la’’. The accused got in his car and after his particulars were noted, he was informed of the alleged
+offence of ‘‘parking motor vehicle on pavement’’ and thereafter he conveyed the following to the address of the officer namely, ‘‘eh mo inspecteur bazar moi, en liki contravention pas pou ena, ene gogote pas pou ena’’ in a loud tone. Several members of the public were present at the material time of the alleged offence.
+Under cross examination, the accused agreed that he tendered his statement to the police on the 10th of December 2018 at 10.30 hours. He further agreed in Court that he remembered the exact time the alleged offence was committed, that is 08.57 hours, the registration number of the motor vehicle and the same alleged words conveyed to his address. He however, denied that he read his statement before deponing in the present matter.
+After the prosecution closed its case, the accused elected to depone under oath. He explained that on the 10th of December 2018 he stopped his car near the market to buy vegetables and thereafter he was informed by one Mr Allas that a police officer was present near his vehicle. He claimed that he continued his shopping at the market and after 5 minutes he got back to his car. The accused contended that he saw the police officer walking to the police station and in view to ascertain as whether he was booked, he attended the police station and talked to the police officer. The police officer requested for his driving licence therein and the accused was issued with a contravention, ‘‘parking on pavement’’.
+The accused denied that he is an inspector based at the market but rather claimed that he is an inspector posted at the public insfracture and in support thereof, a letter to that effect was produced to the Court. He further denied that he conveyed any insulting words to the officer.
+Under cross examination, the accused confirmed that he opted not to furnish a written statement but rather claimed that he would give his version in Court. He maintained his version to the effect that he did not insult the officer.
+The defence witness, Mr Allas stated that he knew the accused as a ‘‘connaissance’’ and on the day of the alleged incident he was buying vegetables. He informed the accused that a police officer was issuing him a contravention but nevertheless the accused went back to his car after purchasing his vegetables. He denied that there was any conversation between the police officer and the accused on spot.
+Learned counsel for the prosecution submitted that the accused has exercised his right of silence in the course of the investigation and as such this has prevented the police to inquire into the present offence. It was further contended that the accused and the defence witness were not credible witnesses.
+On the other hand, learned counsel for the accused submitted that the presumption of innocence ought to operate in the accused favour since the evidence on record reflects only the version of the complainant and the denial of the accused. Furthermore, it was highlighted that the defence witness did not see any alleged argument.
+In the present matter I have considered the version of PC Milazar including the documents produced to the Court, the sworn testimony of the accused and that of the defence witness, Mr Allas.
+In the case of Carpen v The State [2010 SCJ 105], the Court on Appeal observed that:
+“The witnesses cannot, in the circumstances, be expected to remember with precision every single word uttered after such a long time and indeed had they done so, it would have appeared rehearsed and concocted. The slight variance referred to between the words averred in the information and place in evidence could not therefore affect the credibility and reliability of witnesses whose testimonies the Learned Magistrate was perfectly entitled to accept as essentially reflecting the truth.’’
+Though a minor inconsistency, the Court does consider that the two sets of words referred in the information and on record do fall within the purview of ‘‘slight variance’’ as explained in Carpen [supra]. However, I have duly assessed the demeanour of PC Milazar and the way he deponed in Court. Though the alleged incident happened in the year 2018, surprisingly, the officer could remember the exact time same took place, that is 08 57 hours and the registration number of the car. Furthermore, in Court whilst deponing, he gave the impression that he was reciting a well rehearsed lesson. In that respect, the Court has considered the guidelines explained in the case of State v Gugan Michel [2008 SCJ 150].
+The accused deponed under oath and explained the sequence of events that took place on the material day of the offence. He persistently denied that he conveyed the alleged words to the address of the complainant and in the course of the proceedings he stood the test of cross examination. Furthermore, the defence witness has explained that he did not see any argument between the accused and the complainant.
+In the case of Goburdhun v The Queen [1956 MR 503] it was stated that, ‘‘When, therefore, the sum total of the evidence in the case is taken into account, there was, in effect, the word of the victim as against the denial of the appellant. It is in such a case, particularly, that the principle of the presumption of innocence comes into operation.
+The application of that principle in every criminal case is the foundation of the right of the accused person to insist that the prosecution should discharge the onus that rests upon it to prove that he is guilty.’’
+I am of the view that this principle finds its application in the present matter.
+For the above given reasons and based on the evidence on record, the Court finds that the benefit of doubt should be granted to the accused.
+Devinash Oozageer District Magistrate 21st June 2024
