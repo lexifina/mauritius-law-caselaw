@@ -1,0 +1,55 @@
+# Police vs Guptar
+
+- Court: Port Louis 3rd Division
+- Delivered: 2024-06-21
+- Number: 2024 PL3 54
+- Source: <https://supremecourt.govmu.org/system/files/judgment/11223324/pce-vs-guptar.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/11223324>
+
+Police vs Guptar
+2024 PL3 54
+IN THE DISTRICT COURT OF PORT LOUIS (DIVISION III)
+In the matter of:
+CN1363/22
+POLICE
+VS
+IRESH VARMA GUPTAR The Accused
+JUDGMENT
+1. The Accused stands charged with the offence of “Attempt to possess a weapon without the authority of the Commissioner of Police” in alleged breach of sections 24(1) and 46(1)(a) of the Firearms Act 2007, coupled with sections 2 and 45 of the Interpretation and General Clauses Act.
+2. The Accused pleaded not guilty to the charge and was legally represented during the proceedings.
+Case for the prosecution 3. In accordance with the Information, the case for the prosecution is such that on 15 December 2017, the Accused, without the authority of the Commissioner of Police, criminally attempted to possess a stun gun with the capacity to discharge a current of electric sparks and to emit electric pulses in the range of 250,000 volts to 450,000 volts and approximately 3.5 mA to 4.5 mA so as to incapacitate the nervous system of a human being for several minutes and cause severe pain, which said attempt was
+manifested by a commencement of execution which failed in its effect through circumstances independent of the will of the Accused.
+4. According to records kept at the Central Firearm Index, the Accused was never issued with a permit for the importation of an electric flashlight capable of emitting “electric impulse”.
+5. Witness No.1 testified to the effect that the Accused was not authorised to import the exhibit. He also explained that he enquired on the website “Ali Express” about the specification of the exhibit and the same was not as per the specification of what the Accused had ordered on the website “Ali Express”.
+6. In his cross-examination, witness No.1 reiterated that the investigation revealed that the exhibit was not as per the specification of the product which the Accused had ordered online. The witness also agreed that whilst the Accused ordered a normal torch, what was delivered was an electric torch which he had never ordered, and that when the case was looked at as a whole, it appears that it was never the intention of the Accused to order or to receive the exhibit. He was referred to the documents produced by the Accused during the investigation which provides that the product ordered was an aluminum waterproof zoomable LED flashlight for the price of $2.29/- and which sets out the following product details:
+“Item Type
+Flashlights Lighting Distance 100-200m Support Dimmer 2-4 files Lumen
+Waterproof
+Yes Flashlight Type Shock Resistant Model of LED beads Q5 Zoom
+No Switch Mode High/Low Colour
+Yellow Battery Type 18650 Certification
+ce
+Body Material Aluminum"
+7. Witness No.1 was also referred, in his cross-examination, to a tracking number RF544376479CN which he confirmed related to the order of the Accused. In his reexamination, the witness could not confirm whether the tracking number was the same tracking number as specified on the package of the exhibit. The court notes that this tracking number does not emanate from any documentary evidence adduced by the prosecution, and as highlighted upon below at paragraph 9, the order pertaining to the aforestated tracking number had already been delivered on 25 March 2017.
+8. Witness No.2, the police officer who produced the exhibit in court, confirmed that upon visual inspection, the exhibit and the photograph of the product as per the online order did not look exactly the same.
+9. The case in which the exhibit was contained is a black rectangular box whereon it is written “1101 type light flashlight (plus)” and the envelope in which it was wrapped has thereon a reference number which is partly visible. The reference number is found under a barcode and reads “RR132164839( )L”, “( )” represents the letter which cannot be read since there is a tape which passes over that part of the reference number. There is no evidence on record which establishes what the reference number signifies and if, for instance, the same is the tracking number of the product.
+10. In his out of court statements, the Accused explained that on or about 22 January 2017, whilst surfing on the website “Ali Express”, he came across a flashlight which was on sale. Upon taking cognizance of the product specifications, he was interested to purchase the same. By June 2017, the Accused had still not received the product and he tried to contact the seller but to his astonishment, he came to know that if he did not confirm having received the order within three months, his order would be automatically confirmed by the system, as no action would have been received from the buyer within the buyer’s protection time. In December 2017, he received a notice of parcel from the post office directing him to call at Quartier Militaire police station. He called to the said post office on 27 December 2017 and a postal officer showed him a Notice of Arrival of Overseas Parcel addressed to him and he gave his consent for the customs department
+to open the parcel in his absence for assessment. He was not aware what the parcel contained at that time.
+11. In his third out of court statement, the Accused confirmed that he had remitted to the police a screenshot of his order made on Ali Express on 22 January 2017 for a flashlight torch light model E17-XML-T6 3800 LM make Tactical Cree LED Torch Zoomable with order number 81674151830803, a screenshot of an order with tracking number RF544376479CN, and a screenshot of the order number 81674151830803 where it was mentioned that his order had been automatically confirmed. It was put to him in that statement that the order with tracking number RF544376479CN originating from China had been received by the Mauritius Post on 24 March 2017 and subsequently delivered to the Accused on 25 March 2017. He explained that he may have included this tracking number in the documents provided by mistake and through inadvertence. He could not remember the order pertaining to that tracking number. According to him, he had never ordered the exhibit and the same was sent to him through inadvertence.
+12. It is to be noted that no further postponements were granted by the court to the prosecution in the absence of witness No.3, the customs officer, and witness No. 4, the postal officer. Accordingly, the case for the prosecution was closed without the evidence of the aforestated witnesses.
+Case for the defence 13. No evidence was adduced by the defence.
+Assessment 14. First and foremost, the court notes that the legislation cited in the information is incorrect since the same refers to the “Firearms Act 2007” instead of the “Firearms Act 2006”. It is settled law that an information wherein the citation of the law is incorrect may be amended by the court provided that it does not affect the body of the information and does not mislead or cause prejudice to an accused party in his defence (Seepaul vs The State [2015 SCJ 377]). In my views, the Accused was at all material times aware of the charge against him, of the case he had to meet, and he had every opportunity of presenting his defence, hence he can neither be said to have been misled nor is there or can there be any likelihood of prejudice in the present circumstances. Further, the
+incorrect citation of the law in the present information does not affect the body thereof.
+For the above-stated reasons, I amend the heading of the information proprio motu by deleting the figures “2007” after the words “Firearms Act” and substituting it with “2006”. I do not deem it necessary to invite the Accused to plead anew to the amended information.
+15. To prove its case, the prosecution must establish that on 15 December 2017, the Accused:
+(a) attempted to possess;
+(b) a weapon designed to discharge a noxious thing;
+(c) without the authority of the Commissioner of Police.
+16. It is undisputed that the Accused did not have the authority to possess the exhibit. The main points of contention in this case are whether the Accused attempted to possess the exhibit, and whether the same was designed to discharge a noxious thing.
+17. I have considered the evidence on record, in particular that of the main enquiring officer witness No.1, to the effect that the exhibit secured and produced in court did not meet the specifications of the product which the Accused had ordered online. According to his testimony, when the case is looked at as a whole, it appears that it was never the intention of the Accused to order or to take possession of the exhibit. I have also considered the document produced by witness No.1 pertaining to the online order of the Accused and the court notes that there is no indication on the basis of these documents that the product ordered was also a stun gun and/or capable of discharging a current of electric sparks.
+18. It appears to this court that the police have treated the exhibit as being a product delivered to the Accused following the order made by the latter on 22 January 2017 on the website “Ali Express” rather than as a product which was the subject matter of another order. It also appears to this court that the case presented by the prosecution is that the exhibit did not match the product ordered by the Accused on 22 January 2017.
+19. Whilst the document pertaining to the tracking number remitted by the Accused related to a product which had already been delivered since 25 March 2017, there is no evidence on record that the documents pertaining to the order number 81674151830803 for a flashlight torch light model E17-XML-T6 3800 LM make Tactical Cree LED Torch Zoomable related to a product which had already been delivered before 15 December 2017. I note that if the exhibit was indeed delivered following the order dated 22 January 2017, then the same was delivered nearly a year later, which delay is surprising and significant. This being said, in light of the evidence of the prosecution, the court cannot discard the possibility that the exhibit which was delivered is related to the order made by the Accused on 22 January 2017, that the exhibit was wrongly delivered, and that the same was not the product which the Accused had ordered online on that day. I am therefore not satisfied, on the basis of the evidence on record, that the Accused attempted to possess the exhibit.
+20. Additionally, in the absence of the forensic report, the court is also not satisfied that the exhibit secured and produced in court was a weapon designed to discharge noxious things.
+21. For the foregoing reasons, I am of the view that the prosecution has failed to prove its case beyond reasonable doubts against the Accused.
+Findings 22. I accordingly dismiss the charge against the Accused.
+M. V. MAYER District Magistrate 21 June 2024
