@@ -1,0 +1,62 @@
+# P v Khaidoo
+
+- Court: Intermediate
+- Delivered: 2024-07-09
+- Number: 2024 INT 161
+- Source: <https://supremecourt.govmu.org/system/files/judgment/11489584/p-v-khaidoo.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/11489584>
+
+P v Khaidoo
+2024 INT 161
+In the Intermediate Court of Mauritius
+Cause No 8/23
+POLICE v.
+Mohamad Naushad KHAIDOO
+CHARGE - Drug Dealing: Possession of Dangerous Drugs for the purpose of Distribution in breach of sections 30 (1) (f) (i) and 47 (5)(a) of the Dangerous Drugs Act.
+JUDGMENT Accused stands charged under one count of the Information. He has pleaded not guilty and was represented by counsel. Proceedings were held in English.
+Under the information, it is averred that, Accused did unlawfully and knowingly, possess dangerous drugs for the purpose of distribution (Clonazepam, Tramadol, Zamudol, Tramazac, Pregabalin, Gabica…).
+The case for the Prosecution The case for the prosecution rests mainly on police evidence and 6 witnesses were called to testify.
+At the outset, FSL report dated 11.09.2018 was produced (DOC AA) and it confirmed that the exhibits secured, when examined and analysed, revealed the presence of Clonazepam, Tramadol and Pregabalin.
+A letter from the Ministry of Health and Wellness was also produced (DOC AB) which confirmed that Accused was not authorised to deal in the above-mentioned drugs.
+Witness 6, PC Ramrooch, was called by Prosecution and he produced an album of 9 photographs which he took under the instructions of Witness 5. (DOC D)
+Witness 5 produced a statement dated 19.01.2022, explaining the photographs. He confirmed under cross examination that his participation in the present case, was only in relation to the photographic exercise.
+Witness 1, PS 2035 Mihdi , recorded a statement from Accused (DOC AD). In his statement to the police, Accused states that on the material date, he was sitting at the driver’s seat of his car, which he had parked along Dispensary Road, Rose Belle, when 2 ADSU officers approached him and informed him they would search him and his car. Accused agreed and he voluntarily accompanied both officers to ADSU Rose Belle.
+Under cross examination, the witness stated that he wrote only what Accused told him. He added that Accused did not make any complaint whatsoever.
+Prosecution then called Witness 2, PS Philidor, who was one of the main Enquiring Officers.
+Latter stated under oath that on 28.01.2022, he confronted Accused to the FSL report (DOC AA) and the letter from the Ministry of Health and wellness (DOC AB), but Accused refused to give a statement and only stated ‘mo dakor avec sa 2 rapports la…’.The witness also stated that the source of the drugs has remained unknown and that he could not locate the 2 persons with whom Accused intended to share the drugs. He further added that the drugs were secured in a car that Accused was driving and the total street value is estimated at Rs 24 400.
+Under cross examination, Witness 2 confirmed that the drugs were psychotropic substances usually sold in a pharmacy. He confirmed the price he gave was based on the street value and same might not be the actual pharmacy price, as the drugs had not been bought upon prescription.
+Witness 3, PC 7864 Jhuree stated that on 5.06.2018, he went to Dispensary Road, Rose Belle, together with other ADSU officers following information that Accused was dealing in drugs.
+Thereat, around 10 20 am, they saw Accused in his car 2310 ZR 02. Accused was informed that police intended to search him and with his consent, he was brought to ADSU Rose Belle.
+The car was searched and in a fuse box behind the steering wheel, near the accelerator, the following dangerous drugs were secured from near the car’s accelerator pedal : 4 Rivotrial tablets, 6 Zamudol, 19 Tramazac, 34 Gabica (100mg), 27 Gabica (150mg)9 Nervijen and 14 Pregatas. Accused was asked if he had a medical prescription for those drugs and he stated he did not. When confronted to the evidence, Accused stated ‘tou sa ban comprimes la mo fine gagne sa dan black market…ene parti emo ti pou consommer ek ene parti emo ti pou partage avek mo ban camarades…’.
+A search was carried out upon Accused and a Rs 1000 note was secured from his pocket.
+Accused was cautioned and he remained mute. The search was extended to Accused’s house but nothing incriminating was found. All the exhibits were sealed and sent to FSL for examination and report.
+Under cross examination, Witness 3 stated Accused was taken to ADSU office, Rose Belle for the search because it was a Sunday and there were many people on the spot where Accused was arrested. He maintained that neither Accused, nor his car was searched on spot. The car was then driven to Adsu Rose Belle by himself, and Accused was seated on the passenger seat.
+Witness 4, PC Deojee was then called by the Prosecution and he stated at the material time, he was part of the operation and Accused was found seated in his car at Dispensary Road, Rose Belle. Accused was informed that police intended to search him and his car. Accused was then taken to Adsu office, Rose Belle in his car. The witness confirmed that PC Jhuree searched the car in his presence and in a fuse box, there was a plastic bag containing several pills. Upon being cautioned by Witness No 3, Accused stated he did not have any prescription. The witness further confirmed that upon being confronted to the evidence against him, Accused replied ‘sa ban comprimes la mo fine gagne sa dan black market…ene parti emo ti pou consommer, ene parti emo ti pou partage avek mo ban camarades…’ According to this witness, Accused was bodily searched when he was inside the office and a Rs 1000 note was secured from his pocket.
+Accused was cautioned and he gave no reply.
+Witness 4 was cross examined as to why the search was not carried out on spot, but rather at the Adsu office in Rose Belle. To which, the witness stated that it was a Sunday and many people were present on site. There would be no privacy for a search to be carried out under those circumstances. The witness maintained that during the search, Accused was present thereat, when the drugs were secured. He was standing just outside the car, whilst witness 3 was seated on the driver’s seat, searching.
+The case for the Defence:
+Accused deponed under oath.
+In court, he stated that whilst giving his statement to the police, at a certain point in time, he stated the drugs belonged to him. But he said that not everything that he had said in his statement was true. The drugs secured from the car, he said, did not belong to him, and he did not know how the drugs were found in his car. He stated he was not present when the drugs were secured from the car and that the Rs 1000 rupee note was his own money. Accused stated that the search was carried out on spot, and that 2 of his friends were also present with him at the material time. The car was searched and Accused and his 2 friends were also bodily
+searched. He confirmed that he was seated at the passenger seat whilst PC Jhuree drove his car to Adsu office, Rose Belle. Accused denied the charges in court.
+Law and Analysis I have carefully listened to all the prosecution witnesses depone in court, and I also had the opportunity of hearing Accused. I have duly assessed all the evidence on record and have taken into considerations the versions of all the witnesses.
+The FSL report dated 11.09.2018 (Doc AA) is clear, and it has remained unrebutted and unchallenged.
+Under section 30 (1) (f) (i) of the Dangerous Drugs Act, the Prosecution bears the burden of proving the following 2 elements :
+1. Possession of the Dangerous Drug , and 2. For the purpose of Distribution.
+As regards possession of the dangerous drug, in Emambux v R 1988 SCJ 440, the Supreme Court identified the elements of possession as consisting of both knowledge and control, and highlighted that possession might be inferred when there is an overt act of possession.
+The Privy Council defined ‘possession’ (in cases of dangerous drugs) DPP v Brooks (1974)
+AC . 862, quoted in Omarsaib v State 1996 SCJ 30, as follows ‘In the ordinary use of the word ‘possession’, one has in one’s possession, whatever is to one’s own knowledge, physically in one’s custody or under one’s physical control…’.
+In State v Pannalal 1992 SCJ 381, the Supreme Court held that ‘knowledge is of course an abstract concept which unless a person tells of what he has behind, in mind, can only be revealed by examining his conduct in the light of the circumstances surrounding the case…’.
+In his statement given to the police, Accused had admitted that ‘tou sa ban comprimes la mo fine gagne sa dan black market…ene parti emo ti pou consommer, ene parti emo ti pou partage avek mo ban camarades…’ Witnesses 3 and 4, both confirmed that when Accused was confronted with the drugs, he gave that same reply. It is only in court that Accused changed his version and stated that, not everything he said in his statement was true.
+Witnesses 3 and 4 corroborated the versions of each other. I find that they both deponed in a clear, coherent and truthful manner. They both stood the test of cross examination and maintained the same version throughout. I believe witnesses 3 and 4 when they say that the search had to be carried out at Adsu, Rose Belle, because as per the evidence on record, it was a Sunday morning in a public place, on a busy road, at a junction, next to a dispensary.
+Accused , on the other hand, chose to change his versions.
+At no point in time, did he ever say in his statement that he did not know where the drugs came from. On the contrary, he repeated exactly what he had allegedly told the police when he was initially confronted to the drugs. At no point in time did Accused ever make any complaint whatsoever. Accused further stated that he was searched on the spot, and his 2 friends who were also present, were also searched. However, no friend of Accused came forward as a witness to support his version.
+Accused further stated that the car belonged to his wife, but he, being a driver, was using it for his work. Moreover, when the car was being driven to Adsu Rose Belle, Accused was present therein and was seated on the passenger seat. As such, I do not believe Accused when he says he does not know how the drugs came in his car, the more so that, he had been physically present all the time.
+I have no difficulty, in the circumstances therefore, to find that Accused in fact had, the required knowledge and control over the drugs.
+Moving on to the second element, the ‘purpose of distribution’, the Supreme Court held in Karrimbuccus v State 2004 SCJ 200, that ‘there was no need in order to establish the offence charged, to adduce evidence of actual distribution…’.
+In Bernard v State 2012 SCJ 31, the Supreme Court went further and held ‘it is not necessary under a charge under section 30 (1) (f) of the DDA 2000 (possession for the purpose of any of the activities specified under the section), for the prosecution to prove that any of the intended and specified activities did actually take place. It is enough for the prosecution to adduce such facts as to show that the possession was for the purpose of the activities : i.e sale, import, export, production, manufacture, extraction, preparation, transformation, distribution, brokering, delivery, transportation, cultivation etc, as the case may be…’.
+Hence, there is no need for an Accused party to actually ‘distribute’ the drug; the intention of doing so is sufficient.
+In the case at hand, it is of use to quote the admission of Accused in his statement to the police : ‘ sa ban comprimes la mo fine gagne sa dan black market…ene parti emo ti pou consommer, ene parti emo ti pou partage avek mo ban camarades…’.A reading of these words makes it clear that Accused would distribute the drugs amongst his friends. I have to stress out that, both witnesses 3 and 4 quoted this same admission from Accused, at the time the drugs were secured from his car. Of note also, is the quantity of drugs (over 90), in ‘comprimes’ form, secured. It becomes even clearer now, that Accused would have distributed the drugs.
+As such, I find that the prosecution has proved the charge against Accused beyond reasonable doubt.
+I therefore find Accused guilty as charged under the Information.
+VARSHA BIEFUN Magistrate, Intermediate Court (Criminal Division)
+09.07.2024
