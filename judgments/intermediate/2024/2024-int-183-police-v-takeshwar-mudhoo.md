@@ -1,0 +1,27 @@
+# Police v. Takeshwar Mudhoo
+
+- Court: Intermediate
+- Delivered: 2024-07-12
+- Number: 2024 INT 183
+- Source: <https://supremecourt.govmu.org/system/files/judgment/11812994/police-v-takeshwar-mudhoo.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/11812994>
+
+Police v. Takeshwar Mudhoo
+2024 INT 183
+IN THE INTERMEDIATE COURT OF MAURITIUS
+CN: - 475/23 In the matter of: -
+Police v.
+Tekeshwar Mudhoo JUDGMENT
+Accused stands charged with the offence of unlawfully and by imprudence, whilst driving a motor vehicle on a road, involuntarily commit the homicide of Louis Joseph Emilie in breach of section 239 (1) of the Criminal Code coupled with sections 52 – Second Schedule and 133 of the Road Traffic Act. Accused pleaded not guilty and was represented by counsel.
+It is the case for the prosecution as per the version of the accused in his statement given under caution to the police on 05th October 2019, that on 04th October 2019, the accused was driving private van bearing registration number 8837SP98 along New Trunk Road, and had taken the left exit lane heading towards the Reduit Round About when close to the Mauritius Broadcasting Corporation building, he heard a loud noise. He continued driving but noticed that he had difficulty controlling his vehicle and stopped his vehicle. He then saw that his front windscreen had cracked on the left-hand side. He went back to spot where he had heard the noise and saw a man lying in a canal by the side of the road. In support of its case, the prosecution also produced a plan (Doc D), photographs (Doc E, E1-E11) and the motor vehicle examiner’s report (Doc H)
+The accused did not adduce any evidence.
+Learned counsel for the State submitted that the point where the accused heard the noise was at Point A which is not on the road but near the white interrupted line which delimitates the road. The accused was therefore negligent in that he drove near the extreme left leaving a distance of 1 m 80 cms on the right. Furthermore, he submitted that as per the version of the accused, he had not noticed a pedestrian walking and that the above coupled with the real evidence, show that the accident occurred due to imprudence of the accused. As regards the fact that the victim had a concentration of alcohol and cocaine which could have impaired his judgment, it was submitted for the State that there is no evidence the victim was walking on the road and he referred to the case of Sham v. The Queen 1982 MR 224.
+Learned counsel for the accused submitted that it is clear from the damages sustained to the vehicle that the victim suddenly came into the path of the vehicle in a part of the road where one cannot expect a pedestrian. He relied on the fact that Point A was found 2 metres from the edge of the road and the debris scattered at Point B were to the right-hand side of the interrupted white line. He further invited the court to consider the fact that the victim had consumed a toxic cocktail of substance which could have caused impaired judgment and coordination.
+It is not disputed that (1) there was an accident, i.e. a collision between the vehicle driven by the accused and the victim, a pedestrian, which occurred after 20 00 hrs on 04th October 2019 and that (2) the victim passed away following injuries sustained as a result of the accident as evidenced by Doc B.
+I have given due consideration to the fact that firstly, that the accident occurred at night time and there is no evidence on record as to whether the spot of the accident was well lit at the material time. Secondly, that Point A where the accused heard a loud noise can be found on the interrupted white line. The point of impact is not known but Point A suggests that the vehicle of the accused was motoring in the lane towards Reduit, albeit close to the edge, and not in the side lane where there was no vehicular access. This is further confirmed by the fact that the debris at Point B was found on the right-hand side of the interrupted white line and the damages to the vehicle of the accused were sustained to its nearside. I find that the real evidence suggests that the accused was motoring close to the interrupted white line but in the
+lane for vehicular traffic and I do not find that it can be said in itself that he was imprudent by so doing.
+Now, whilst it is true that the mere fact that the victim was found to have consumed levels of alcohol and cocaine which could result in impaired judgment and coordination as per the evidence of Mrs Pemsing, Forensic Scientist, would not amount to a situation where “ l'imprudence de la victime a été si grossière qu'elle fait disparaître, en réalité, toute faute de la part de l'auteur matériel de l'homicide” [Vide Sham v. The Queen 1982 MR 224], I am of the view that considering same in the context highlighted above, the evidence lends support to the version of the accused that he was driving in his lane, albeit close to the interrupted white line, when the victim suddenly came near the interrupted white line and the collision occurred.
+In the circumstances, I do not find that it can be said that the driver fell below the standard of a prudent and reasonable driver and I give the accused the benefit of the doubt. I accordingly dismiss the case against the accused.
+S Chui Gunness
+[Judgment delivered by S Chui Gunness (Mrs) Ag Vice President Intermediate Court, Criminal Side]
+[Judgment delivered on 12th July 2024]
