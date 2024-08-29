@@ -1,0 +1,87 @@
+# Police v A Ramchurn
+
+- Court: Port-Louis 2nd Division
+- Delivered: 2024-08-29
+- Number: 2024 PL2 38
+- Source: <https://supremecourt.govmu.org/system/files/judgment/12158260/judgment-police-v-ramchurn-2.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/12158260>
+
+Police v A Ramchurn
+2024 PL2 38
+CN 5386/23 THE DISTRICT COURT OF PORT-LOUIS (NORTH DIVISION) (MAURITIUS)
+In the matter of :-
+Police v/s Archana Ramchurn JUDGMENT
+Introduction
+1. The Accused stands charged with the offence of failing to comply with the provision of an interim protection order in breach of sections 2, 3A (7) and 13(1)
+of the Protection from Domestic Violence Act as amended by Act 10/2016. She has pleaded not guilty to the charge and was inops consilii at the trial.
+Case for the Prosecution
+2. At the outset, a copy of the interim protection order bearing C/N 56/23, duly signed by Witness 3, was produced and marked as Doc A.
+3. Witness 1, WPC Perrine, produced the out of court statement of the Accused, recorded on the 17th May 2023, at 14 00 hours, at Abercrombie Police Station, after the usual warning was given, which was marked as Doc B. She was not crossexamined by the Accused.
+4. Witness 2, Mr Krishnadutt Ramchurn, stated that on the 15th May 2023, at 22 00 hours, he had a discussion with his daughter, who he positively identified as the Accused in court. She threw about two bowls of water mixed with washing liquid on the stairs and uttered the following to his address: “mo pou ale guet bouncer
+Darmen pou batte toi et descende toi.” He confirmed that he did apply for an interim protection order. He was not cross-examined by the Accused.
+5. Case was closed for the Prosecution.
+Case for Defence
+6. The Accused elected to make a statement from the dock after she was explained her constitutional rights and options. A defence witness was called in support of her case and the latter was duly cross-examined.
+7. Case was closed for the Defence.
+The Law
+8. Section 3 of the Protection from Domestic Violence Act:
+Protection order
+(1) Any person who has been the victim of an act of domestic violence and who reasonably believes that his spouse is likely to commit any further act of domestic violence against him, may apply to the Court, in Form A of the Schedule to this Act, for a protection order restraining the respondent spouse from engaging in any conduct which may constitute an act of domestic violence and ordering him to be of good behaviour towards the applicant.
+(2) On an application being made for a protection order, the Court shall cause notice thereof to be served on the respondent spouse who shall further be summoned to appear before Court on such day as may be fixed by the Court (not later than 14 days of the date of the application) to show cause why the order applied for should not be made.
+Amended by [Act No. 11 of 2004]
+(3) Subject to such Rules as may be made by the Chief Justice, an application for a protection order shall be heard in such manner as the Court thinks fit.
+Amended by [Act No. 23 of 2007]
+(4) In determining an application for a protection order, the Court shall have regard to the following –
+(a) the need to ensure that the aggrieved spouse is protected from domestic violence;
+(b) the welfare of any child affected or likely to be affected, by the respondent spouse's conduct;
+(c) the accommodation needs of the aggrieved spouse, his children as well as those of the respondent and his children;
+(d) any hardship that may be caused to the respondent spouse or to any of his children as a result of the making of the order;
+(e) any other matter which the Court may consider relevant.
+(5) Where a protection order is issued, the Court may further
+(a) prohibit the respondent spouse from being on premises on which the aggrieved spouse resides or works;
+(b) prohibit the respondent spouse from being on premises specified in the order, being premises frequented by the aggrieved spouse;
+(c) prohibit the respondent spouse from approaching within a specified distance of the aggrieved spouse;
+(d) prohibit the respondent spouse from contacting, harassing, threatening or intimidating the aggrieved spouse;
+(e) prohibit the respondent spouse from damaging property of the aggrieved spouse;
+(f) prohibit the respondent spouse from causing or attempting to cause another person to engage in conduct referred to in paragraphs (d)and (e);
+(g) specify the conditions on which the respondent spouse may-(i) be on premises on which the aggrieved spouse resides, works or which he frequents; or (ii) approach or contact the aggrieved spouse or a child of the aggrieved spouse;
+(h) proprio motu, make a provisional occupation or tenancy order for such time as it thinks fit, where it is satisfied that such an order, although not applied for, is essential for the effective protection of the aggrieved person.
+(6) (a) A protection order shall be in Form C of the Schedule and shall remain in force for such period, not exceeding 24 months, as the Court may specify.
+(b) Where a protection order contains a prohibition or condition of the kind specified in subsection (5), the Court may specify different periods, being periods none of which exceeds 24 months, as the period for which each prohibition or condition is to remain in force.
+(7) (a) Where a protection order is in force, either party may apply to the Court for a variation or revocation of same.
+(b)The spouse moving for such variation or revocation shall cause a copy of an application made under this section to be served on the other spouse.
+(c) In determining whether to vary or revoke a protection order the Court shall have regard to the matters specified in subsection (4).
+(8) Where the Court is satisfied that there is a serious risk of harm being caused to the applicant before the application may be heard and that the circumstances revealed in the application are such as to warrant the intervention of the Court even before the respondent spouse is heard, the Court may –
+(a) issue an interim protection order in Form B of the Schedule to this Act, restraining the respondent spouse from engaging in any conduct which may constitute an act of domestic violence and ordering him to be of good behaviour towards his spouse;
+(b) order the Commissioner of Police to provide Police protection to the applicant until such time as the interim order is served on the respondent spouse or for such time as the particular circumstances of the case may justify.
+(9) Where an interim protection order is issued, the District Clerk shall immediately take steps to have a copy thereof served on the respondent spouse who shall further be summoned to appear before Court on such day as may be fixed by the Court to show cause why the said order should not confirmed, varied or discharged.
+(10) An interim protection order shall, unless the Court directs otherwise remain in force until such time as the Court pronounces itself on the application for the protection order.
+Amended by [Act No. 11 of 2004]; [Act No. 23 of 2007]
+9. Section 13 of the Protection from Domestic Violence Act:
+(1) Any person who wilfully fails to comply with any interim order, protection order, occupation order, tenancy order or ancillary order made under this Act shall commit an offence and shall, on conviction, be liable –
+(a) on a first conviction, to a fine not exceeding 50,000 rupees and to -
+imprisonment for a term not exceeding one year;
+(b) on a second conviction, to a fine not exceeding 100,000 rupees and to imprisonment for a term not exceeding 2years;
+(c) on a third or subsequent conviction, to imprisonment for a term not exceeding 5years.
+(2) Any person who does an act of domestic violence shall commit an offence and shall, on conviction, be liable —
+(a) on a first conviction, to a fine not exceeding 50,000 rupees;
+(b) on a second conviction, to a fine not exceeding 100,000 rupees and to imprisonment for a term not exceeding 2 years;
+(c) on a third or subsequent conviction, to imprisonment for a term not exceeding 5 years.
+(3) Part X of the Criminal Procedure Act and the Probation of Offenders Act shall not apply to a person liable to be sentenced under subsection (1).
+(4) Notwithstanding section 114 of the Courts Act and section 72 of the District and Intermediate (Criminal Jurisdiction) Act, a Magistrate shall have jurisdiction to try an offence under this Act and may impose any penalty provided in this Act.
+Amended by [Act No. 11 of 2004]; [Act No. 23 of 2007]; [Act No. 10 of 2016]
+10. Section 2 of the Protection from Domestic Violence Act
+“domestic violence” includes any of the following acts committed by a person against his spouse, a child of his spouse or another person living under the same roof –
+(a) willfully inflicting, or attempting to inflict, a wound or blow, or threatening to inflict a wound or blow;
+(b) willfully or knowingly placing or attempting to place, or threatening to place, the spouse or the other person in fear of physical injury to himself or to one of his children;
+(c) intimidating, harassing, stalking, ill-treating, insulting, brutality or cruelty;
+(d) compelling the spouse or the other person by force or threat to engage in any conduct or act, sexual or otherwise, from which the spouse or the other person has the right to abstain;
+(e) confining or detaining the spouse or the other person, against his will;
+(f) harming, or threatening to harm, a child of the spouse;
+(g) causing or attempting to cause, or threatening to cause, damage to the spouse’s or the other person’s property;
+(h) depriving, without any reasonable excuse, the spouse of resources which the spouse is entitled to, or of payment for rent in respect of shared residence;
+Finding 11. I had the opportunity of seeing Witness 2 depose in court and I was not impressed by his demeanour. The charge as put to the Accused in Doc A was that she allegedly insulted Witness 2 on the material date. However, Witness 2’s testimony is not in line with what was put to the Accused as amounting to the charge against her. The words that the Accused allegedly uttered to his address are not the same as contained in Doc A.
+12. A defence witness was called in support of the Accused’s case and it cannot be overlooked that there is bad blood between the Accused and Witness 2.
+13. As such, this Court gives the benefit of the doubt to the Accused and the case against her is accordingly dismissed.
+Miss Shavina Jugnauth
+Senior District Magistrate This 29th August 2024
