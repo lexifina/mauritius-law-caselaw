@@ -1,0 +1,51 @@
+# Police v Willdy Jérome MACKOOSING
+
+- Court: Lower Plaine Wilhems (Rose-Hill)
+- Delivered: 2024-08-29
+- Number: 2024 LPW 89
+- Source: <https://supremecourt.govmu.org/system/files/judgment/12143566/pce-v-mackoosing.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/12143566>
+
+Police v Willdy Jérome MACKOOSING
+2024 LPW 89
+BEFORE THE DISTRICT COURT OF LOWER PLAINES WILHEMS
+In the matter of:
+CN 8836/23
+Police v Willdy Jérome MACKOOSING JUDGMENT 1. In an information containing two counts, the accused is presently being prosecuted for the offences of drug dealing – possession of heroin for the purpose of distribution and possession of cannabis for the purpose of distribution respectively, in breach of sections 30(1)(f)(i), (ii) and 47(5) of the Dangerous Drugs Act.
+2. The accused was inops consilii and pleaded not guilty to the charges.
+The case for the prosecution 3. The prosecution produced the defence statement of the accused [Doc A].
+4. Witness no.2 stated under oath that he was one of the main enquiry officers in the present matter. After the FSL report was obtained in the present matter, the officer stated that he met the accused on the 7th November 2022 at Cité Trèfles, Rose-Hill whereby he duly cautioned the accused, informed him of his constitutional rights, confronted the accused with the contents of the FSL report and requested the latter to give a defence statement. However, the
+accused refused to give a further defence statement and stated the following: “mo d’accord avec ca rapport la, et tout seki mo ena pour dire, mo pou dire a la cour”.
+5. He stated that the heroin secured in relation to count 1 was estimated at Rs7,200 and the cannabis secured in relation to count 2 was estimated at Rs11,100.
+6. Witness no.3 related under oath that on the 24th March 2021, at around 11h05, he in company of witness no.4, proceeded to Trefles at the place of the accused who was identified in court as the person in the dock. They had a search warrant which was duly signed and once there, they informed the accused of their presence and the purpose of their visit. He showed the search warrant to the accused and as the accused agreed to the search, they proceeded to search the house.
+7. He stated that he firstly conducted a body search on the accused in a private area and with the latter’s consent but nothing incriminating was found. Then the search was continued in presence of the accused.
+8. In the living room, under a stair case, witness no.3 stated that he found a piece of paper containing eighteen (18) pieces of aluminium foil each enclosing a certain quantity of substance which was suspected to be heroin. Furthermore, a roll of paper of colour white wrapping a certain quantity of leaf matter suspected to be cannabis was also found.
+9. Immediately, witness no.3 duly cautioned the accused, informed him of the evidence against him and informed him of his constitutional rights and questioned him in relation to the presence of the suspected dangerous drugs. In relation to the suspected heroin, witness no.3 stated that the accused made the following reply: “bane demi-quart heroine ca, mo ti pou vand ene pou Rs400” and in relation to the suspected cannabis, the accused stated “gandia ca, pou vander ca”.
+10. The search continued and witness no.3 found, still in the living room on a wooden table, the sum of Rs1800 in different bank notes. Witness no.3 cautioned the accused anew and questioned him in relation to the money and the latter stated: “pas saisi ca l’argent la missier”.
+11. The accused was then arrested and brought to the Rose-Hill ADSU office together with the exhibits. Once there, the exhibits were weighed using an electronic scale and in the presence of the accused, witness no.3 sealed the exhibits in clean and new envelopes. The envelopes containing the suspected heroin and cannabis were respectively coded LP I/2021 and LP II/2021. The sum of Rs1800 was placed in a police evidence bag which was sealed and coded
+LP III/2021. Witness no.3 also stated that the accused was requested to sign on all the sealed exhibits which he did voluntarily. Afterwards, the two sealed envelopes LP I/2021 and LP II/2021 were dropped at the FSL for analysis whilst the third envelope LP III/2021 was conveyed to ADSU exhibit room for safekeeping. Finally, the exhibits were collected from the FSL together with the FSL report on the 13th October 2022. The exhibits were dropped at the ADSU Exhibit room for safekeeping whilst the FSL report was remitted to the enquiry officer for the enquiry.
+12. The sealed exhibits were produced in court upon no objection from the accused and the contents were shown to the accused party who admitted same in court. The exhibits LP I/2021 and LP II/2021 were collectively resealed in court and marked Exhibits I whilst the exhibits LP III/2021 was resealed in court and marked Exhibits II.
+13. Witness no.3 was cross-examined with regards to the alleged reply made by the accused upon arrest and he maintained that the accused stated those words to him.
+14. The prosecution called witness no.4 who supported the version of witness no.3 insofar as the search was concerned with. Witness no.4 also corroborated the version of witness no.3 in relation to the alleged replies made by the accused upon being cautioned and confronted with the evidence against him. Witness no.4 was not cross-examined.
+The defence case 15. At the close of the prosecution’s case, the accused elected to remain silent.
+Analysis of the evidence 16. I have duly assessed the testimony of the witnesses who deposed as well as their demeanour in court.
+17. It is a trite principle that the court is entitled to rely on the sole testimony of a witness found to be credible [vide Paruit v R 1968 MR 37 and Botte v R 1968 MR 80].
+18. The court has anxiously considered the whole of the evidence on record and the court finds that the version of the prosecution witnesses has barely been refuted by the accused party throughout this trial. Whilst witness no.3 was barely cross-examined, the other prosecution witnesses were not cross-examined at all.
+19. Having perused the defence statement of the accused, the accused had not denied being in possession of substances which have been found to be dangerous drugs as per the FSL report
+[Doc B]. He has simply denied the charge of dealing.
+20. In this present matter, although the accused deemed it fit to cross-examine witness no.3 in relation to the alleged replies made by him upon arrest, the court notes that witness no.4 was not cross-examined at all. It is trite principle that failure to cross-examine a witness is synonymous with admitting the contents of the testimony of that witness.
+21. Taking into account the reasoning adopted by the Supreme Court in the cases of Chengebroyen v State 2010 SCJ 87 and Jandoo v State 2016 SCJ 186, the court finds that the words uttered by the accused upon arrest are admitted as the truth of the facts stated therein.
+22. In the present matter, the accused has not denied being in possession of dangerous drugs.
+Having considered the defence statement of the accused, court notes that the accused admitted that he was in possession of these doses but that it was for his own consumption.
+There is thus sufficient evidence to establish that the accused had both the control and knowledge of the dangerous drugs. [vide R v Kunnath 1989 SCJ 288, Rossan v State 2015 SCJ 454, State v Dalziel 2007 SCJ 330]
+23. Insofar as the element of dealing is concerned, I find it apt to reproduce an extract of the case of Bernard v State 2012 SCJ 31 as follows: “It is not necessary under a charge under section 30(f) of the Dangerous Drugs Act 2002 (possession for the purpose of any of the activities specified under the section) for the prosecution to prove that any of the intended and specified activities did actually take place. It is enough for the prosecution to adduce such facts as to show that the possession was for the purpose of the activities: i.e. sale, import, export, production, manufacture, extraction, preparation, transformation, distribution, brokering, delivery, transportation, cultivation etc. as the case may be. In that regard, all that was incumbent upon the prosecution to do was to adduce evidence of facts from which the court could draw the inference that the drug was meant for the specified activity or activities.” (vide also Valadoo v State 2017 SCJ 173)
+24. The circumstances of the present matter which the court finds relevant to the element of dealing are laid down as follows:
+a. The heroin was found in a piece of paper containing eighteen pieces of folded aluminium foils each wrapping a certain quantity of heroin;
+b. The cannabis (18.5g) was found in a roll of paper;
+c. The replies upon arrest wherein the accused admitted that he would have distributed those doses for money;
+d. That money which the police suspected were derived from drug activities was secured in the same area where the dangerous drugs were found;
+e. That the heroin was estimated at Rs7,200 and the cannabis was estimated at Rs11,100.
+25. Taking all these surrounding circumstances into account, this court is of the view that the only reasonable conclusion that this court can reach is that the dangerous drugs found in possession of the accused was meant for distribution.
+26. In the face of the evidence elicited by the prosecution, the court notes that the accused elected to remain silent. Relying on the case of Andoo v Queen 1989 SCJ 257 as follows: “It is of course true that the burden of proving the guilt of an accused squarely lies on the Prosecution and that the accused is entitled to remain silent. His right to silence, however, is exercised at his risk and peril when, at the close of the case for the Prosecution, a prima facie case has been clearly established since the burden then shifts on him to satisfy the Court that it should not act on the evidence adduced by the Prosecution…”, the court finds that the accused has failed to satisfy the court that the court ought not to act upon the evidence adduced by the prosecution.
+27. I therefore find the case for the prosecution proved beyond reasonable doubt under both counts and I find the accused guilty as charged.
+M I F NATHIRE District Magistrate This 29th August 2024
