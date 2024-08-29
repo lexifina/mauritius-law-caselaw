@@ -1,0 +1,45 @@
+# Pce v Jolicoeur & Ors
+
+- Court: Intermediate
+- Delivered: 2024-08-29
+- Number: 2024 INT 221
+- Source: <https://supremecourt.govmu.org/system/files/judgment/12143062/pce-v-jolicoeur-ors.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/12143062>
+
+Pce v Jolicoeur & Ors
+2024 INT 221
+CN 527/23
+IN THE INTERMEDIATE COURT OF MAURITIUS (Criminal Division)
+In the matter of: -
+Police
+v/s
+1. Jean Damien Fabiano JOLICOEUR 2. Jean Christophe James FIGARO 3. Louis Pierry Teddy VILLEMAIN 4. Louis Enrico CHERI 5. Lisa Marie Thérèse Lorena VILLEMAIN
+RULING
+1. The present ruling is being delivered after an objection was raised by accused no.1 for the production of an out-of-Court written statement recorded by PC Lallchand (W5) on 30 May 2022.
+Facts and Circumstances
+2. Accused no.1 is charged, under the present information together with three other confederates, for offences of larceny committed in April 2022 at Riviere du Rempart and Grand Bay with aggravating circumstances under counts 1, 4 and 8. On 19 December 2023, he pleaded guilty to all three counts and the alternative counts 2, 5 and 9 were dismissed against him.
+3. As of note, accused no.3 pleaded guilty to counts 1, 3 and 8. Accused no.4 pleaded guilty to counts 1, 4 and 8. The alternative counts 2, 5 and 9 were dismissed against them.
+Whereas accused no.2 pleaded not guilty to counts 1, 2, 6, 7, 8 and 9 and accused no.5 pleaded not guilty to count 3. The trial started against all the accused parties on 28 February 2024 before myself.
+4. Over the various sittings, 6 witnesses were heard and a number of out-of-Court statements recorded during the course of the enquiry from the respective accused parties were read and produced in Court. In relation to accused no.1, PC Soobrayen (W3) read and produced 2 statements recorded from the latter on 19 May 2022 at 20.15 hours at the office of Grand Bay CID in relation to Count 1 (Doc A and A1) and PC Chuchoory (W4)
+read and produced 2 other statements recorded from him on 28 May 2022 at 17.15 hours at the office of Grand Bay CID (Doc A2 and A3).
+5. On 02 April 2024, W5 was called in his capacity of recording officer for one statement recorded from accused no.1 and 2 statements recorded from accused no.2. After the reading of the statement dated 30 May 2022 recorded from accused no.1 at 15.00 hours at the office of Grand Bay CID, accused no.1 objected to its production on the ground that the signature appearing on the document was not his. The prosecution insisted on the production of the said statement and the matter was argued.
+Analysis
+6. For the purposes of the voire dire, the prosecution called W5 and the latter explained the procedure he followed for the recording of the statement dated 30 May 2022 from accused no.1. W5 was then cross-examined by accused no.1 and the latter confirmed that he witnessed accused no.1 signing on the said statement. Accused no.1 also confronted W5 with the fact that he was in company of other police officers during the recording of the said statement and that they pressurised him to sign. W5 denied such allegations.
+Accused no.1 insisted that pressure was exercised on him to involve accused no.2 in the present case. W5 again denied the allegations. W5 maintained that the statement was given by accused no.1 voluntarily and that he did not suggest anything to accused no.1 to be inserted in the said statement.
+7. For the purposes of the voire dire, accused no.1 gave evidence. He maintained that he was forced to sign the said statement. He laid emphasis that in 2022, he was only aged 18 years old and that he was pressurised by police to incriminate accused no.2 in the present matter. Under cross-examination, accused no.1 had to admit that despite the fact that he denied that it was his signature on the said statement, whilst questioning W5, his point was that he was forced to sign the said statement but never challenged his signature in Court. He also had to concede that despite mentioning the presence of several officers at the time of the recording, he could not say who and how such pressure was exercised on him. No details were adduced in evidence to support his allegations. He also admitted that he was only challenging the said statement because therein he incriminated accused no.2.
+8. The issue to be determined in the present matter is whether the statement recorded on 30 May 2022 by W5 was made voluntarily by accused no.1. In the case of DPP v Ping Lan (1976 AC 574) the House of Lords made it clear that “the issue whether a statement was ‘voluntary’ was basically one of fact and that in determining the admissibility of such statements the trial judge should approach his task by applying the test enunciated by Lord Summer in Ibrahim v King [1914] A.C.599.609, in a common sense way to all facts in the case in their context, and he should ask himself whether the prosecution had proved that the contested statement was voluntary in the sense that it was not obtained by fear of prejudice or hope of advantage, exercised or held out by a person in authority or by oppression.” [Emphasis added]
+9. I have duly considered the evidence adduced before me for the purposes of the voire dire and I note that the testimony of W5 remained unrebutted on two aspects (i) that the signature appearing on the statement dated 30 May 2022 was the one of the accused and
+(ii) that the accused signed the said statement voluntarily. Under cross-examination, he was confronted with the allegations made by accused no.1. He gave firmed and coherent answers. Despite being questioned he maintained his version throughout.
+10. On the other hand, the accused was not consistent on the ground behind his objection.
+He first stated that it was not his signature and upon being faced with W5’s answers he then opted to question the voluntariness of the said statement. He had to admit whilst being questioned that the only reason why he was objecting to the production of the said statement, was that he had incriminated accused no.2 in that very statement.
+11. I note that whilst construing the meaning of the word oppression, the Court in the case of R v Fulling (1987 2 All ER 65) [quoted with approval in Queen v Boyjoo & Anor (1991 SCJ 379)], resorted to the dictionary meaning of the word as it appears in the Oxford Dictionary i.e.; “exercise of authority or power in a burdensome, harsh or wrongful manner;
+unjust or cruel treatment of subjects, inferiors, etc; imposition of unreasonable or unjust burdens.”
+12. I note that, neither during his cross-examination of W5 nor at time of his evidence in Court, accused no.1 did not give any particulars as regards the means used to exercise pressure on him. Faced with the coherent version placed before me by W5, I consider that the mere mention of the presence of other officers at time of the recording of the statement and the mere allegations of the use of pressure is not enough to meet the definition of the term oppression which was applied in the case of Fulling (supra). Indeed, the allegations levelled by accused no.1 were very vague as there is nothing on record to suggest; how the exercise of authority, upon accused no.1, was done in a harsh or wrongful manner.
+There is also nothing on record to suggest any cruel treatment inflicted upon accused no.1 nor any hope of advantage which was promised to accused no.1.
+13. I note that accused no.1 mentioned that he was only 18 years old at the material time, thus vulnerable. It is therefore incumbent to examine the procedure followed by W5 before the recording of the said statement to determine whether the rights of accused no.1 were respected. It was spelt out in the case of Boyjoo (supra), that for the purposes of
+establishing the voluntariness of a statement, the Court will have to be satisfied that the constitutional rights of the accused party provided for under section 5(3) and 10(2) of the Constitution had been respected. The following extract is pertinent: “Indeed failure to administer the caution may well be construed as a breach of the voluntariness test and will therefore offend against the principle of self incrimination. This would result in the virtual exclusion of a confession on the ground that a constitutional provision would have been breached in the sense that the rule against self-incrimination and the accompanying right to be cautioned are part and parcel of the fair trial requirement which is guaranteed to an accused under the Constitution.” On that score the testimony of W5 is clear. He stated having informed the accused of the facts of the case, his rights to silence and his rights to Counsel. I note that despite having cross-examined W5, this part of the latter’s testimony was never questioned by accused no.1
+14. For the reasons mentioned above, I am satisfied that the prosecution proved that the statement recorded by W5 from accused no.1 was a voluntary one. I therefore overrule the objection raised by accused no.1 and allow the production of the said statement.
+Delivered by
+M. Lambert-Henry (Mrs)
+Magistrate Intermediate Court
+29 August 2024
