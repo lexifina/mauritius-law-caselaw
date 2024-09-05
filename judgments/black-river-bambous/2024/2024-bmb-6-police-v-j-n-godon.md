@@ -1,0 +1,35 @@
+# Police v J.N.Godon
+
+- Court: Black River (Bambous)
+- Delivered: 2024-09-05
+- Number: 2024 BMB 6
+- Source: <https://supremecourt.govmu.org/system/files/judgment/12185658/police-v-jngodon.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/12185658>
+
+Police v J.N.Godon
+2024 BMB 6
+In the District Court of Black River CN 574/2022 Police
+v
+Jordy Nicolas Godon Judgment 1. Accused 1 is charged with larceny in breach of section 301 of the Criminal Code under Count I and Possession of property obtained unlawfully in breach of section 40 and 301(1)
+of the Criminal Code Act under Count II. The relevant articles as per particulars of the information concern five ducks. He pleaded not guilty to the charges and was not assisted by counsel
+Prosecution
+2. The prosecution's case is that Witness 3 had five ducks stolen from his residence between 6 a.m. and 6 p.m on 27th October 2020. At the start of the trial, two defence statements given by the accused were produced to the court without objection from the accused.
+According to these statements, the accused's defence is that he neither knew the owner of the ducks nor where the owner lived. He further stated that on the day of the alleged offence, at approximately 10 a.m., he went to work to do electrical work until 2 p.m. He then returned home, went to the beach, and came back around 5 p.m. In his second statement, it was put to him that an identification exercise had been conducted, and he was identified as the person seen with the stolen ducks in his possession. However, no incriminating evidence was found at his residence.
+3. Witness 2 then testified that he examined the locus where the alleged larceny occurred on the same day, at approximately 22:40 hrs. During his inspection, he noticed poultry at
+the scene and was informed by Witness 3 that ducks valued at Rs 24,000 had been stolen.
+Despite conducting searches, no significant information or evidence was obtained.
+4. According to the evidence of Witness 3, the main witness for the prosecution, he gave a statement to the police regarding the theft of his ducks. On the day of the incident, he went to feed his ducks, and out of the 10 he owned, only 5 remained. He estimated the value of each duck at approximately Rs 800. Witness 3 further explained that another individual informed him about who had stolen the ducks, identifying the accused as the thief.
+However, Witness 3’s testimony in court diverged from his initial police statement, in which he mentioned seeing two people walking toward London Supermarket with several ducks that resembled his. At the time, he didn’t think much of it, but later linked the individuals to the theft when he discovered his ducks missing. Despite this inconsistency, Witness 3 positively identified the accused in court as the person responsible for the theft.
+5. The accused was cross-examined, during which he vehemently denied the charge and insisted that he was at work on the day of the alleged offence. He maintained his position throughout the questioning.
+Defence 6. Witness 3 was duly cross-examined by the accused. When questioned about the number of people he allegedly saw with the accused, he initially stated that there were two other individuals. However, he clarified that he only recognized the accused and not the other two individuals. He further explained that it was another person who identified the accused as the thief and claimed to know him. Although Witness 3 stated that he saw the accused with the ducks, he admitted that it was the other person who recognized the accused.
+Later, during the same cross-examination, Witness 3 retracted his earlier statement and claimed that there were only two people present.
+7. The accused then testified under oath, stating that on the day of the alleged larceny, he went to work as claimed in his earlier statements. He further noted that the investigating officer did not take any steps to verify his alibi.
+Analysis
+8. In assessing the credibility of the evidence presented by the prosecution, it is imperative to carefully analyze the testimony of the main witness, Witness 3, in light of established case law regarding inconsistencies and contradictions. As held in Joomeer v The State 2013 SCJ 413, a credible witness is one who demonstrates knowledge of the facts, is disinterested, shows integrity, and speaks with veracity. In this case, Witness 3’s testimony fails to meet these criteria due to the inconsistencies and contradictions that emerged during both his direct testimony and cross-examination.
+9. Witness 3’s testimony was marked by several inconsistencies. He initially stated that he saw three individuals walking toward London Supermarket with ducks resembling his own, and that he later stated that there was only one individual with the accused. He first identified the accused based on another person’s information in court. However, he departed from this declaration and was reminded by the prosecution that he earlier claimed to have personally identified the accused with the ducks. Such inconsistencies cannot be considered minor or inconsequential, as they go directly to the core of the prosecution's case.
+10. The case law in Saman G v The State 2004 SCJ 3 emphasizes that not all inconsistencies affect credibility. However, those inconsistencies must be weighed by their seriousness and materiality. In this case, the contradictions in Witness 3’s testimony are serious and material. His inability to consistently describe how he identified the accused and the number of people present casts significant doubt on the reliability of his account. These are not mere lapses of memory but crucial contradictions that affect his overall credibility.
+11. Additionally, the court must consider the defence raised by the accused. From the outset, the accused has maintained a consistent version of events, stating that he was at work during the time of the alleged offence. As noted in Carpen M v The State 2010 SCJ 105, slight variances should not automatically discredit a witness; however, the accused in this case has not wavered in his sworn account as opposed to the main witness for the prosecution. His sworn testimony corroborates his earlier police statements, where he provided an alibi for his whereabouts on the day of the alleged offence. Moreover, the failure of the investigating officer to verify the accused’s alibi further weakens the prosecution's case, as it introduces an additional element of doubt.
+12. The accused has, throughout the proceedings, maintained a believable defence. His account of his whereabouts was provided from the outset and remained consistent throughout his testimony and cross-examination. In contrast, the testimony of Witness 3 was inconsistent and failed to meet the standards of credibility expected in criminal trials.
+The prosecution has not met the burden of proof beyond a reasonable doubt in this case.
+Given these circumstances, the benefit of the doubt must be given to the accused and I therefore dismiss the case against the accused for both counts.
+J. Ngan Chai King Senior District Magistrate 5/09/2024
