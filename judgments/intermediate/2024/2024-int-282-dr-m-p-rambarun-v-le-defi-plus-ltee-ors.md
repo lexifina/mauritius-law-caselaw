@@ -1,0 +1,71 @@
+# Dr M.P.Rambarun v Le Defi Plus Ltee & Ors
+
+- Court: Intermediate
+- Delivered: 2024-10-24
+- Number: 2024 INT 282
+- Source: <https://supremecourt.govmu.org/system/files/judgment/12764764/dr-mprambarun-v-le-defi-plus-ltee-ors_1.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/12764764>
+
+Dr M.P.Rambarun v Le Defi Plus Ltee & Ors
+2024 INT 282
+Cn: - 608/23
+THE INTERMEDIATE COURT OF MAURITIUS (Civil Division)
+In the matter of: -
+Dr Maha Prakash Rambarun Plaintiff
+v
+1. Le Défi Plus Ltée 2. Femi Publishing Co. Ltd 3. Radio Plus Ltd
+Defendants
+RULING
+The Plaintiff avers at Paragraph 5 of his Proecipe, dated 11.09.23, that –
+(i) the Defendant No.1 published in its edition of Friday 01 September 2023 in the very front page, under caption “Escroquerie présumée – Le Dr Prakash Maha Rambarun arrêté”;
+(ii) Defendant No.2 published, in Defimedia.info online on Sunday 03 September 2023,
+“Négligence médicale alléguée: la vie brisée de Bibi Kawsar Boolaky”, Plaintiff’s one time client. And, this time, the article reporting, among other things:
+“Escroquée de Rs 99,600 par le Dr Prakash Maha Ramburrun -Le Dr Prakash Maha Ramburrun est arrêté pour escroquerie par la police de Rose-Hill, le jeudi 31 août
+2023, dans le cadre d’une enquête après une plainte déposée par Kawsar Boolaky le 5 août 2023. Le médecin a retrouvé la liberté sous caution”, and
+(iii) Defendant No.3 repeatedly reported on air throughout the whole day that the Plaintiff was arrested in relation to the front page caption.
+Plaintiff avers that the impugned article is highly defamatory of him, false, malicious and that the abject publications and repeated broadcasts, constitute faute or faute grave as these constitute unwarranted malicious attacks on his character, honour and reputation and were made in utter bad faith with a few to causing prejudice to the Plaintiff. He is therefore claiming the sum of Rs 5m jointly and in solido from the Defendants which he, however, reduces to Rs 2m to meet the jurisdiction of the Court. He accordingly prayed for a judgment condemning and ordering the Defendants to pay to him the sum of Rs 2m jointly and in solido. Costs and interests are also claimed
+The Defendants have put in a Plea containing a Plea in limine litis and a plea on the merits.
+The Plea in limine litis is to the following effect –
+“1.
+The Plaintiff has failed to particularise the specific parts of the articles and of the broadcast referred to at Paragraph 5 of the Plaint which were allegedly defamatory to the Plaintiff, and has failed to reproduce these parts verbatim in the Plaint. In addition, the Plaintiff has failed to aver which precise words from the impugned articles and broadcast bear the alleged meaning ascribed to them at Paragraph 8 of the Plaint.
+2. As a result of the above, it is impossible for the Defendants to put up a defence targeted to address allegedly defamatory words correlated with imputations. The Defendants cannot plead specific facts, cannot argue whether or not any words are capable of defamatory meaning, cannot argue whether or not specific words have the meaning ascribed to them by the Plaintiff and cannot actively defend themselves. For these reasons, the Defendants pray that the Plaintiff’s Plaint be set aside. With Costs”.
+The Plaintiff, litigant in person, appeared with leave of the Court and in line with the judgment of Hurnam v S.S.V. Paratian 1998 UKPC 2, he was given an opportunity to address the Court in relation to the points raised by the Defendants. Defendants were, on the other hand, represented by Counsel.
+Arguments on behalf of the Defendants
+Learned Counsel for the Defendants started his arguments by referring to the cases of Benyett K. v The Government of Mauritius & Anor 1985 SCJ 31 and Partners in Performance Global Solutions v Endeavour Mining Corporation 2022 SCJ 164 to submit that the Plaintiff is bound by his pleadings. He then referred to the case of Constantin R v Jhuboo S.P.V 2016 SCJ 500, relating to the general principles in a claim for defamation, where it was stated that the actual words complained of and not merely their substance must be set out verbatim in the particulars of claim. He also referred to the case of Pydannah O v Prayag T 2023 SCJ 51, where it was stated that the Defendant was entitled to know exactly which parts of the article referred to was defamatory to the Plaintiff so that the Defendant may know what to plead. He submitted that given the failure of the Plaintiff to include verbatim the impugned statement which corresponds to the innuendo pleaded, the Plaint should be set aside with costs.
+Address of Litigant in Person
+Litigant in Person referred to the cases of Mungroo C & Ors v The State of Mauritius & Ors 2008 SCJ 298 and Gem Management Ltd v Firefox Ltd & 21 Ors 2022 UKPC 17 to say that for the purpose of a Plea in limine the facts averred in the Plaint are deemed to be admitted.
+He referred to A.7 of ATP dated 23.11.23, where mention is made that it is the entire publication and aired transcript that are false and malicious and referred to Paragraph 5 of the Plaint where the words have been reproduced verbatim.
+He also stated that a word can have different meanings and the exact meaning of a word depends on the context where the word is used. For instance, in the present case, where it is
+written ‘Le Dr Prakash Maha Rambarun arrêté’, mentioning only the word ‘arrêté’ would have no meaning at all but the whole sentence provides the exact meaning and interpretation in the context. That is also why he stated in A.7 of ATP dated 23.11.24 that ‘nor can such publications be examined piece meal...’ and ‘the entire publication and the aired version in their entirety’ would insinuate what the Plaintiff has averred in the Plaint at Paragraph 8 of the Plaint that ‘the Plaintiff is a swindler and has indeed swindled’. Hence the words cannot be considered individually. The case should proceed on the merits.
+Analysis
+1. I have duly considered the arguments of both parties and the respective authorities filed by them. The issue to be determined is whether the Plaintiff has failed to (i)
+particularise the specific parts of the articles and of the broadcast which are allegedly defamatory to him (ii) reproduce these parts verbatim and (iii) to aver which precise words from the impugned articles and broadcast bear the alleged meaning ascribed to them at Paragraph 8 of the Plaint.
+2. In order to determine the above, I find it apt to refer to the case of Constantin (supra)
+which sets out the general principles regarding defamation claims.
+In that case, in his Plaint, the Appellant relied on a newspaper article, a letter of complaint and statements given to the police by the Respondent against the Appellant which were all, allegedly of a defamatory nature against the Appellant as a basis to ground an action in damages for defamation against the Respondent. However, no verbatim averments of the written words, articles or statements complained of were made in the Plaint. In addition, to the Respondent’s demand of particulars as to which part of the press article and letter was defamatory, the Appellant referred the respondent to the whole article and letter.
+The Court of Civil Appeal stated as follows “In a claim for defamation, the actual words complained of, and not merely their substance, must be set out verbatim in the particulars of claim – vide Halsbury’s Laws of England, Fifth Edition, Vol. 32, para 679. See also Odgers, 24th Edition, paragraph 7.18 at page 157”.
+The Court of Civil Appeal also found it relevant to refer to the following passage from Boodhoo v Walter 1979 MR 201:
+“…There are a number of decided cases in England concerning whether a plaintiff can, in relation to an article which is alleged to be libellous, rely on the article as a whole or be compelled to specify the passages which constitute the libel. The basic principle is that a party is entitled to so many particulars of his opponent's pleadings as will enable him to reply thereto without being embarrassed. But much will depend on the facts and pleadings in each case: if one looks at the decisions in England concerning requests for particulars relating to an allegedly libellous or slanderous article or speech, one is confirmed in this view. If a party avers that a long and rambling article is defamatory of him, and it appears for example that parts of the article are not libellous at all, while others are libellous of unnamed persons or of persons other than the plaintiff, then it will be held that it is embarrassing to “throw an article of that kind at the defendants and indeed at the Court” (per Lord Denning M.R. in D.D.S.A. Pharmaceuticals Ltd. v. Times Newspaper Ltd. (1973) Q.B. 21)...”
+The Court of Civil Appeal in the case of Constantin (supra) found that it was not proper for the Appellant, to “throw” onto the Respondent a long article, the whole of the statements and the entire letter without picking out the parts said to be defamatory.
+The learned Judge was accordingly right to reject the whole plaint on the ground that it was defective and did not disclose a cause of action for failure to aver the defamatory words, writings or statement complained of.
+3. Can it be said, in the present matter that the Plaintiff has ‘thrown’ the whole article at the Defendants without picking out the parts said to be defamatory? It is the view of this Court that this should be answered in the negative. I say so for the following reasons –
+(i) A close scrutiny of the Proecipe will reveal that at Paragraph 5 thereof, the Plaintiff has been able to single out the parts of the article deemed to be defamatory to him.
+(ii) For instance, Paragraph 5 (i) clearly reproduces verbatim what the Defendant No.1 published in its edition of Friday 01 September 2023 in the very front page under the caption “Escroquerie présumée – Le Dr Prakash Maha Rambarun arrêté”.
+(iii) At Paragraph 5 (ii), the Plaintiff, again, referred to a specific part of the article, which Defendant No.2 published, in Defimedia.info online on Sunday 03
+September 2023 (as set out above) and was able to reproduce verbatim what was deemed to be defamatory to him.
+(iv) At Paragraph 5 (iii), the Plaintiff averred that the Defendant No.3 repeatedly reported on air throughout the whole day that the Plaintiff was arrested in relation to the front page caption.
+4. Against the above said averments, the Plaintiff further avers at Paragraph 9 of the Proecipe that the impugned article including its heading and title means, understood to mean, conveyed to the readers that the Plaintiff is “a swindler and has indeed swindled” the client mentioned when in fact and in truth the client herself is to be blamed. Hence, a meaning has been ascribed to the words used in the article.
+5. The present matter can therefore, be distinguished from the case of Pydannah (supra)
+referred to by Learned Counsel for the Defendants, in that, in the latter case, the Plaint did not contain any averment of the defamatory words against the Plaintiff. There was nothing in the title of the impugned article or in the words reproduced in the Plaint that linked the Plaintiff with the impugned words when considered on their own and out of their context. In that context, the Supreme Court stated that - “The defendant was therefore entitled to know exactly which parts of the article referred to were allegedly defamatory to the plaintiff, and additionally, what meaning or meanings the plaintiff had ascribed to precise words used in the article in order to enable the defendant to plead to a case of alleged defamation”.
+6. Clearly, the scenario in the case of Pydannah (supra) is unlike the present case where the title of the impugned article and the quoted parts of the impugned article clearly link/refer the Plaintiff to the alleged swindling and arrest. Moreover, a meaning has also been ascribed to same at Paragraph 9 of the Plaint.
+7. It is also interesting to refer to the interlocutory judgment in the case of Jugnauth P.K v Sivaramen N. & Ors 2024 SCJ 109, where a Plea in limine to the effect that “… the Plaint is defective inasmuch as the alleged defamatory statements and innuendos have been insufficiently particularized” was taken. The Supreme Court found that “ In the case at hand, the plaintiff has stressed which parts of the articles he deems to be
+defamatory to his reputation by inserting them in bold text and he has also set down the meaning which, in his view, they bear.
+The defendants have been able to respond to the averments in the plaint with summons and file a plea on the merits without invoking any impossibility because of lack of precision. Further, the defendants have justified their actions by invoking a serious enquiry and the need to inform the public.
+For these reasons, I am of the view that the plea in limine cannot stand”.
+8. Similarly, in the present matter, Court notes that the Plaintiff has, in his Proecipe, made use of bold text and underlining in respect of words, sentences and passages which, presumably, the Plaintiff wished to lay emphasis on. And, it is noted that Paragraphs 5
+(i), (ii), & (iii) relating to the impugned article and broadcast are in such bold text and underlining. It is further noted that although the Defendants have invoked the impossibility of putting a defence targeted to address the alleged defamatory words, they have been able to do so by putting a plea on the merits and pleaded generally that the impugned articles and broadcasts as a whole were, respectively, published and made in good faith, after a full verification of all facts, with the legitimate aim of informing the public on a matter of public interest and with the degree of prudence and diligence required from professional journalists.
+9. In the light of all the above, this Court is of the view that the Plaint does particularise the specific parts of the articles and of the broadcast alleged to be defamatory to the Plaintiff; that same have been set out verbatim and a meaning also ascribed to them.
+Conclusion
+For the foregoing reasons, the Plea in limine litis cannot stand and is accordingly set aside.
+Ms. D.R.Dhooky Magistrate Intermediate Court (Civil Division)
+24.10.2024.
