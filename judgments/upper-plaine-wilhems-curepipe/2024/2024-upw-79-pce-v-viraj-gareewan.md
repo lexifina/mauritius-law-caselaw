@@ -1,0 +1,49 @@
+# Pce v Viraj Gareewan
+
+- Court: Upper Plaine Wilhems (Curepipe)
+- Delivered: 2024-11-18
+- Number: 2024 UPW 79
+- Source: <https://supremecourt.govmu.org/system/files/judgment/13004320/pce-v-viraj-gareewan.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/13004320>
+
+Pce v Viraj Gareewan
+2024 UPW 79
+CN 556/21
+THE DISTRICT COURT OF UPPER PLAINES WILHEMS (MAURITIUS)
+In the matter of: -
+Police
+v/s
+Viraj GAREEWAN
+JUDGMENT
+1. Accused stand charged under two counts for the offence of embezzlement in breach of section 333(1) of the Criminal Code (“Code”). Under count I, for having on or about 13 March 2018 at Phoenix, wilfully, unlawfully and fraudulently embezzled to the prejudice of one C. P. R. Fevrier (“W2”), the sum of Rs.36,000.- remitted to him merely in pursuance of the construction of an aluminium gate with condition that it be delivered by 14 April 2018 but he failed to do the work or to return the money. Under count II, for having embezzled to the prejudice of W2, on 22 March 2018, the sum of Rs.8,400.- which was remitted to him merely in pursuance of placing a camera with its screen at the latter’s place with
+condition that it be completed by 14 April 2018 but he failed to do the job or to return the money. Accused pleaded not guilty to both counts and was represented by Counsel.
+Case for the prosecution
+2. Following a complaint made by W2 on 20 April 2024, CPL Roussaye (“W1”) enquired into the allegations made against the accused. During the course of the enquiry, W2 remitted to him a contract dated 13 March 2018 as well as four receipts (Doc C, Doc D, D1 to D3).
+Doc C refers to a contract between the company Technotronics Wood and Metal Works Ltd trading under the name of Nivi Wood & Metal Works signed by the accused and W2 for the installation of an aluminium gate and its motor which was to be completed by 14 April 2018. W1 confirmed that during the course of the enquiry, the accused explained that he could not perform the work since he was remanded to jail three weeks after the signature of the said contract and the remand period lasted for months. His version was verified and confirmed to be correct. W1 also confirmed that the accused informed him that he had already purchased the relevant materials so as to execute the contract.
+However, he did not verify that part of accused’s version. Only a search was done at the accused’s dwelling house where no raw materials were found and no search was done at the latter’s workshop.
+3. W2 confirmed in Court that he contracted with Nivi Wood as represented by accused whom he positively identified in Court. He confirmed that they both signed on Doc C. He also explained that despite having effected different payments to the accused, he did not hear from the accused afterwards and was not refunded the money paid nor was the gate installed by the agreed date. Following a post he saw on Facebook to the effect that accused was a thief, he decided to report the matter to the police. He was aware that accused was on remand and his parents contacted him to reimburse the money but no refund has been effected as at date.
+Case for the defence
+4. Accused was confronted with the present charge on 04 August 2020 by W1 and after being duly cautioned and informed of his constitutional rights, he gave a written statement (Doc A). Therein, he was confronted with the contract and receipts remitted to police by W2 and admitted their content. He highlighted that the contract was one made with the company for which it received cash payments. However, the other payments made by cheques were made under the name of Avishek Haurshan who was the then Company Secretary. He also explained that due to a flooding problem he was not able to prepare the gate. The following week he was arrested and remanded in view of cases reported against him. The remand period was for more than 10 months thus the reason that W2 could not reach him over the phone. He denied the charge put to him.
+5. Two representatives from the Registrar of Companies were called as witnesses for the defence’s case. The first representative produced an extract from the Companies Division records for the company Technotronics Wood and Metal Works Ltd. The second representative was from the Business Registration Department and produced a business extract (Doc E, F & G) for the said company. The second representative of the Registrar of Companies confirmed that as from the date of incorporation 23 November 2017 up to 17 April 2018, the company Technotronics Wood and Metal Works Ltd was trading under the name of Nivi Wood & Metal Works and as from 17 April 2018, it started trading under the name of Techtronic Electronic & Metal Solution. She further explained that the company was now defunct and thus no copy of the business registration card could be retrieved and produced.
+Analysis
+6. It is trite law that the prosecution bears the burden of proving the charge against the accused beyond reasonable doubt. In the present matter, the nature of the embezzlement rest on a contract made for the installation of an aluminium gate, its motor and that of a camera. Based on the documents produced to W1 during the course of the enquiry and the evidence adduced by the representatives of the Registrar of Companies, it is not
+disputed that the transaction entered into by W2 involved a company trading under the name of Nivi Wood and Metal Works. W2 confirmed in Court that the said company was represented by the accused who was the one who signed on the documents on behalf of the company.
+7. As per Doc E, upon its incorporation, the company Technotronics Wood and Metal Works Ltd had as sole Director and shareholder, the accused. The Company Secretary was one Mr. Avishek Haurdhan and the proposed business name provided upon incorporation for the trading activities of the said company was that of Nivi Wood and Metal Works. The nature of business was described as ‘automated gate and metal works’. Moreover, as per Doc F, I note that the nature of the trading activities changed as at 17 April 2018 from ‘Aluminium, metal, welding, panel beating and/or paint workshop’ to ‘Job contractor’ and ‘Workshop for repair of chemical appliances, refrigerator and other electrical, mechanical appliances and washing of vehicles etc.’ Based on the above undisputed documents, I consider that the accused acted in his company of sole director of the company Technotronics Wood and Metal Works Ltd when he signed the contract, subject matter of the present matter.
+8. At this junction, it is apposite to consider section 44(1) of the Interpretation and General Clauses Act (“IGCA”) which triggers the responsibility of body corporate and that of its agent. The relevant extract reads as follows –
+“44. Offence by agent or body corporate
+(1) Where an offence is committed by—
+(a) an agent, the person for whom the agent is acting;
+(b) a body corporate, every person who, at the time of the commission of the offence, was concerned in the management of the body corporate or was purporting to act in that capacity, shall also commit the like offence, unless he proves that the offence was committed without his knowledge or consent and that he took all reasonable steps to prevent the commission of the offence.”
+9. In the case of Jhungee v State (2019 SCJ 40), the Supreme Court highlighted that –
+“…when we are dealing with a case where an offence has been committed by a body corporate having a legal personality, a natural person working in or for that body corporate can also commit the like offence and can be prosecuted in his personal name provided that certain conditions are met, namely;
+(a) that the person ‘was concerned in the management of the body corporate’ or that, alternatively,
+(b) that person ‘was purporting to act in the capacity of a person who was concerned in the management of the body corporate.
+A person who is thus prosecuted in his personal name has two defences available to him, namely where he can prove that:
+(a) the offence was committed without his knowledge or consent; or
+(b) he took all reasonable steps to prevent the commission of the offence.”
+10. The Supreme Court made it clear that in absence of particulars averred in the body of the Information as regards the capacity in which the agent was acting, the Court cannot apply the provisions of section 44(1) of the Interpretation and General Clauses Act. It was held that whenever the drafting of the Information ‘is vague and does not make any specific averment concerning the element of the capacity in which the appellant was supposed to have acted within the company when the alleged offence was committed,’ same was to be construed as being defective.
+11. In the present matter, the evidence on record is clear that the transaction was one made by the company Technotronics Wood and Metal Works Ltd and that the accused was a representative of the company at the time he was remitted the money. Yet no reference was made in the heading of the Information of section 44(1)(b) of the IGCA. The only section of the law quoted was the one of section 333(1) of the Code invoking an offence of Embezzlement. Secondly in the body of the Information there is no reference to the fact that accused was acting in his capacity of Director of Technotronics Wood and Metal Works Ltd. Thus the accused was deprived from availing himself of the defence available under section 44(1)(b) of the IGCA.
+12. Therefore, I consider that the evidence lying before me does not tally with the offence as averred in the Information and applying the principles of Jhungee (supra), I consider that the Information is fundamentally defective and dismiss the present Information against the accused.
+Delivered this 18 November 2024
+M. Lambert-Henry (Mrs)
+Magistrate Intermediate Court
