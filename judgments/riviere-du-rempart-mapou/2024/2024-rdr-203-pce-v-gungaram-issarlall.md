@@ -1,0 +1,28 @@
+# Pce v Gungaram Issarlall
+
+- Court: Riviere du Rempart (Mapou)
+- Delivered: 2024-12-19
+- Number: 2024 RDR 203
+- Source: <https://supremecourt.govmu.org/system/files/judgment/13494654/pce-v-gungaram-issarlall.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/13494654>
+
+Pce v Gungaram Issarlall
+2024 RDR 203
+IN THE DISTRICT COURT OF RIVIERE DU REMPART Cause No.: 6145/22 Police v/s Issarlall Gungaram Judgment Accused stands charged with the offence of ‘‘involuntary wounds and blows by imprudence’’ in breach of sections 239 (2) of the Criminal Code coupled with sections 133 (1) (2) and 52 under the 2nd schedule of the Road Traffic Act. The accused pleaded not guilty to the said charge and was legally represented at trial stage.
+Prosecution Case At the outset and in the course of the proceedings, the prosecution produced the following documents namely, a PF 58 of Mr Satyanand Loll, an NTA certificate of vehicle bearing registration number ‘‘5049 ZL 02’’, a rough sketch of the locus and a road accident report stipulating the damages concerning the vehicle ‘‘5049 ZL 02”.
+PS Arnasala stated that on 15/05/2019 at 8.00 he recorded a statement from accused after the charge was put to him and duly cautioned. He confirmed that the pedestrian involved in the accident was facing his back to the car involved, due to which the accident could not have been prevented.
+Ex-CPL Bandoo, who deponed and produced the rough sketch, stated that the measurements were taken in the presence of the accused around 15-20 min after the accident occurred. He confirmed that the road in 6.60 m with a straight line in the middle. Accused was coming from Cap Malhereux towards Goodlands. He further confirmed that when the accident occurred, as per his measurements, accused’s car was within his lane and that there were no brake marks on the road, which indicate that the car was “not driving fast enough”. There were also no debris on the road. He further added that the victim could not state how the car hit him. On a question as to whether the accused was using his phone at the time of the accident, the witness stated that although the declarant did say so, he cannot confirm same.
+The victim, Mr Satyanand Loll depone to the effect that he was standing around 1 m from the bustop and “1 pied from rebord chemin”. He stated that he saw the vehicle coming in his direction from around 9 metres away. He could not confirm the approximate speed the vehicle was driving nor the colour of the vehicle but he stated that the saw that the driver of the vehicle was holding a mobile phone with his right hand while his left hand was on the steering wheel.
+Defence case
+The Defence closed its case without calling any witnesses nor adducing any evidence.
+Analysis I have considered the testimonies of the prosecution witnesses and submissions made by the Defence.
+The standard of proof pertaining to the charge of ‘‘involuntary wounds and blows by imprudence’’ has been stated in the case of Chaddee v State [2011 SCJ 149] and the following guidelines were expressed namely; ‘‘On a charge of imprudence, the focus should not be on the choice of versions between that of the prosecution and the defence but whether objectively speaking the driver in question may be stated to have driven his motor vehicle with the standard required in the given conditions of light, weather, time and traffic as revealed generally by the particular facts and circumstances of the case of which the trial court is the sovereign judge. The test is an objective one as decided in McCrone v Riding [1938] 1 All ER 157. What the prosecution has to prove is “that the defendant has departed from the standard of a reasonable, prudent and competent driver in all the circumstances of the case.” As per the version of Mr Loll, he stated that he was standing “1 pied from rebord chemin” and this is reflected in the rough sketch where the point of impact shows that the accused was standing on the road rather than the empty space which was available for the people using the bustop. During cross-examination, it was also confirmed from witness 2, that the road was narrower on the side where the accident occurred in addition to there being an unbroken white line on the road. Moreover, it was also confirmed that the accused was not driving his car above speed limits.
+Pertaining to the use of mobile phone by the accused while he was driving his car, as alleged by the declarant, I find it difficult to be sustained for the following reasons:
+(i) The declarant has stated that he saw the car coming towards him but he had turned his back when the car hit him. The car was about 9 metres away from him when he saw the car;
+(ii) The declarant states that he is unable to remember the speed or colour of the car but he remembers that he saw the driver using the phone despite the brief moment he saw the car and the distance from which he saw the car;
+(iii) There is no evidence except the evidence of the declarant before this court.
+Given the evidence before this court, applying the objective test as described in the case of Cheddee (supra), it cannot be said that the accused departed from the standard of a reasonable, prudent and competent driver in the present case. It was also the responsibility of the declarant, as a road user, to take reasonable precaution to not stand on the road and to stand in such a way that he can see upcoming traffic, in order to prevent any collision from upcoming vehicles.
+As such, the court holds that the prosecution has failed to prove its case beyond reasonable doubts and therefore the charge is dismissed against the accused.
+B.W Galamali (Ms)
+District Magistrate
+Dated this 19/12/24
