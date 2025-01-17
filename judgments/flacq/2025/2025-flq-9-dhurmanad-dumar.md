@@ -1,0 +1,54 @@
+# Dhurmanad Dumar
+
+- Court: Flacq
+- Delivered: 2025-01-17
+- Number: 2025 FLQ 9
+- Source: <https://supremecourt.govmu.org/system/files/judgment/13572220/dhurmanad-dumar.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/13572220>
+
+Dhurmanad Dumar
+2025 FLQ 9
+IN THE DISTRICT COURT OF FLACQ CN: 5785/20 In the matter of:-
+Police v Dhurmanand Dumar JUDGMENT
+A. The charge
+1. The Accused stands charged with an offence of Involuntary wounds and blows by imprudence in breach of Section 239(2) of Criminal Code, as amended by Act 36/2008, coupled with Sections 133(1) of RTA as added by Schedule (Sect 12) of Road Traffic Act as amended by Section 10 of Act 7/2015.
+2. As per the particulars of the information lodged before this court, on or about the 30th day of September two thousand and eighteen at Royal Road Quatre Soeurs, the Accused did whilst driving a motor vehicle to wit, motorcycle BF 116, on a road at the place aforesaid unlawfully and by imprudence been the unwilling cause of wounds and blows in and upon the person of Samah Devi Doobree.
+3. The Accused pleaded not guilty to the charge and was represented by counsel at the trial.
+B. The case for the prosecution
+4. The NTA certificate of motor vehicle BF 116 was produced and marked as DOC A.
+5. The PF 58 of witness no.5 signed by witness no.6 was produced and marked as DOC B.
+6. Witness no.3 testified that on 03.10.18 at 10:00hrs at Bel Air Rivière Sèche, he examined the motor vehicle BF 116 and put up a report in respect of the damages he observed. The report was produced and marked as DOC C. He was not cross-examined.
+7. Witness no.1 testified that on 30.09.18 at 08:30hrs, he attended to a road accident involving a motor cycle and pedestrian which occurred at Quatre Soeurs. The pedestrian was injured and had already been conveyed to the hospital. He observed that the motorcycle was on the road but the rider was not there. He took notes and measurements.
+He recorded the statement of witness no.5 after four months, i.e., on 01.08.19. The rider was looked for and on 05.10.18, he interviewed the latter for a written statement but he refused and he also did not want to accompany the police on spot of the accident. On 01.08.19, witness no.5 accompanied him on spot of the accident and showed him a spot.
+He put up a rough sketch of the locus of the accident which he produced and same was marked as DOC D. He also produced the NIP which he served on the Accused (DOC E).
+8. In cross-examination, witness no.1 confirmed that both the Accused and witness no.5 were conveyed to the hospital as they were both injured. He could not say whether the Accused was seriously injured. He confirmed that Point C on the rough sketch is the point of impact as shown by witness no.5 and Point A are patches of blood on the road. It was only on 01.10.19 that witness no.5 showed him Point C. Point B is the spot where the Accused’s motorcycle was found, which is also where the Skyline Store is.
+9. Witness no.2 testified that he met with the Accused on 06.02.20 at 11:30hrs at Bel Air Rivière Sèche after he was informed of the charge, his constitutional rights and cautioned.
+He was invited to give a statement and to also accompany the police to the locus of the accident. He refused by stating: “mo pas pou donne oken l’enquet, mo malade, mo pas pou kave montrer place accident”. The Accused also stated having no witnesses. Witness no.2 was not cross-examined.
+10. Witness no.5 testified that on 30.09.18, she was at Quatre Soeurs on her way to the Bazaar. Whilst crossing the road to get a taxi, she was knocked by a motorcycle which was coming from Bel Air. Upon being asked what precautions she took before crossing the road, she replied “nanien”. She averred that the motorcyclist left the spot after having knocked against her. She fell and cried. The taxi driver then came to assist her and conveyed her to the hospital. She explained that she was still on the side road when she was knocked by the motorcycle, in her words: “mo ti dans bord chemin meme”. Upon being
+shown DOC D, she confirmed that Point C was the spot where she was. She was injured as a result. She identified the Accused as being the rider.
+11. In cross-examination, witness no.5 was made to identify her statement which she gave to the police on 01.08.19. She confirmed that in her statement she stated that at 08:20 she was at Royal Road Quatre Soeur at Gopaul Shop and she had to cross the road to get her taxi. She confirmed that Gopaul Shop is situated on the left side of the road when facing Bel Air and that the taxi had stopped in front of her on the right side, and she had to cross the road to get to the taxi. When it was put to her that she had crossed the road quickly, she replied in the affirmative but stated that she had looked on both sides and that there were no incoming motor vehicles. She stated that the motorcycle was still far. Upon being asked at which point she noticed the motorcycle, she stated that it was far and she did not look, and that it then knocked against her. She was injured and bled at the spot where she fell. She averred that the motorcycle then left. When confronted with the fact that the police stated that the Accused was also injured, she did not agree. It was also put to her that she did not mention in her statement that the rider left after having knocked against her, to which she replied that she did. When it was put to her that the rider was actually present at the locus, she answered being unaware but went on to say that he had left and then came back. She did not agree that the accident happened through fault of hers.
+12. Witness no.4 testified that on 30.09.18 at around 08:30hrs, he was working as taxi driver and taking passengers at Quatre Soeurs. He stated having brought witness no.5 to the hospital after the accident but he did not witness the accident.
+C. The case for the defence
+13. The Accused exercised his right of silence and submissions were tendered by learned counsel on his behalf. I do not propose to reproduce them here.
+D. Analysis
+14. The relevant sections of the law are reproduced thereunder.
+15. Section 239 of the Criminal Code provides:
+“(1) Any person who, by unskilfulness, imprudence, want of caution, negligence or nonobservance of regulations, involuntarily commits homicide, or is the unwilling cause of homicide shall be punished by imprisonment and by a fine not exceeding 150,000 rupees.
+(2) Where wounds or blows only have ensued, the punishment shall be a fine not exceeding 100,000 rupees and imprisonment for a term not exceeding one year.” 16. Section 133 of the Road Traffic Act reads:
+“(1) Where a person is convicted of an offence under section 239 of the Criminal Code in connection with the driving of a motor vehicle, the offence of which he is convicted shall, for the purposes of sections 52 and 134, be deemed to be an offence under this Act.
+(2) Where on the trial of a person for an offence under subsection (1) the court is-
+(a) not satisfied that his driving was the cause of the death or of the wounds and blows, as the case may be; but
+(b) is satisfied that he has committed an offence under section 123A, 123C, 123E and 123F, it may convict him of that offence, whether or not section 130 has been complied with in relation to that offence. ...”
+17. The prosecution ought therefore to establish that the Accused was imprudent and the unwilling cause of wounds and blows upon witness no.5.
+18. On a charge of imprudence, the focus should not be on the choice of versions between that of the prosecution and the defence but whether, objectively speaking, the driver in question may be stated to have driven his motor vehicle with the standard required in the given conditions of light, weather, time and traffic as revealed generally by the particular facts and circumstances of the case which the trial court is the sovereign judge.1 The test is an objective one and what the prosecution has to prove is that the Accused has departed from the standard of a reasonable, prudent and competent driver in all the circumstances of the case.2
+1 Chadee v The State 2011 SCJ 149 2 ibid
+19. It is not disputed that on 30.09.18 along Royal Road Quatre Soeurs, an accident occurred between the Accused, rider of motorcycle reg. No. BF 116, and a pedestrian, witness no.5, and the latter was injured as a result of the said accident, as evidenced by DOC B.
+20. I have carefully assessed the evidence on record.
+21. It is the version of witness no.5 that she was knocked over by the Accused whilst she was crossing the road from Skyline Store to get to her taxi which was on the other side of the road. She stated that she was knocked over whilst she was still close to the side road. If that is her version, then the point of impact cannot be Point C on DOC D. To corroborate with her version, the point of impact should have been somewhere on the other lane close to Skyline Store near the footpath. I hence find that witness no.5, without any justification, gave two inconsistent versions as regards the point of impact.
+22. Based on her testimony, it is also clear that she was imprudent in failing to check for upcoming vehicles before crossing the road. At first, she replied “nanien” upon being asked in examination-in-chief if she had taken any precautions before crossing. Then, in crossexamination, she mentioned having done so but that the motorcycle was still far from her, and that once she crossed the road, it knocked against her. On this aspect, I find that the motorcycle could not have possibly been that far if it went knocking against her as soon as she stepped foot on the road. She herself agreed that she was in a rush when she crossed the road.
+23. I am of the view that the accident was due solely to the fault of witness no.5, or alternatively, that the imprudence of witness no.5 was ‘si grossière’ that it absolved the Accused of any fault.3 The Accused cannot be said to be imprudent for having merely failed to notice witness no.5 when she suddenly crossed the road.4 At this stage, I find it apt to refer to the following extract in Chadee (supra):
+“A driver, more often than note, has little time as well as space to avoid a collision when a pedestrian takes a suicidal or near suicidal leap as it were into the past of his car when the pedestrian emerges from the nearside of the road. Unless he otherwise anticipates the move, by the time the driver is able to see and brake promptly, the colliding may have already taken place. It is unlikely that imprudence may be imputed to the driver in such circumstances.”
+3 Sham v R 1982 MR 224 4 Beegoo v The State 2006 SCJ 169
+E. Conclusion
+24. For all reasons as stated, I find that the prosecution has failed to establish its case against the Accused beyond reasonable doubt and accordingly dismiss the charge against him.
+Mrs. M. D. Chung Kow Cheong District Magistrate 17.01.25
