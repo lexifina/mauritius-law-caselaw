@@ -1,0 +1,37 @@
+# Police v Abdool
+
+- Court: Riviere du Rempart (Mapou)
+- Delivered: 2025-01-17
+- Number: 2025 RDR 10
+- Source: <https://supremecourt.govmu.org/system/files/judgment/13703018/abdooljudcurfew-order-wap.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/13703018>
+
+Police v Abdool
+2025 RDR 10
+IN THE DISTRICT COURT OF RIVIERE DU REMPART CN 4039/2023 In the matter of:
+Police V Mohammad Raman Noodhir ABDOOL JUDGMENT A. THE CHARGE 1. The accused is being prosecuted for the offence of breach of curfew order in breach of Regulations 14(1) of the Prevention and Mitigation of Infectious Disease (Coronavirus) Regulations 2020 (GN 58/2020). He pleaded not guilty and was not legally represented.
+2. The offence is alleged to have occurred on 04 May 2020.
+B. THE PROSECUTION CASE 3. The prosecution produced the Work Access Permit (WAP) of the Accused, dated 02 April 2020 (Doc A), after the Accused had no objection to the production of same.
+C. THE CASE FOR THE DEFENCE 4. After being informed that the Accused may depone under oath, from the dock, call witnesses or exercise his right of silence, the Accused made a statement from the dock. He explained that he had a valid WAP and he showed it to Witness No. 1.
+D. THE LAW
+5. Regulations 14(1) of the Prevention and Mitigation of Infectious Disease (Coronavirus) Regulations 2020 empowers the minister responsible for health matters to issue a curfew order where “he is satisfied that it is necessary or expedient for the purposes of preventing the spread of coronavirus” and no person is allowed to be outside during the curfew order.
+6. Regulation 14(3) of the Prevention and Mitigation of Infectious Disease (Coronavirus) Regulations 2020 creates the offence of a breach of curfew order.
+7. There were 4 curfew orders whereby the curfew period was provided, as follows:
+a. GN 512/2020 – 23 Mar 2020 at 8 pm until 02 April 2020 at 8 pm b. GN 548/2020 – 02 April 2020 at 8 pm until 15 April 2020 at 8 pm c. GN 561/2020 – 15 April 2020 at 8 pm until 04 May 2020 at 8 pm d. GN 576/2020 – 04 May 2020 at 8 pm until 01 June 2020 at 8 pm
+8. Regulation 14(4) of the Prevention and Mitigation of Infectious Disease (Coronavirus) Regulations 2020 provides that the requirement of a curfew order does not apply to the following:
+“(a) a person who has to avail himself of medical treatment, or procure essential supplies, food stuff, medicine or any other item essential for his or his family’s subsistence or livelihood;
+A police officer or a member of the armed forces shall have the same powers
+(b) a Judge or Magistrate for the purpose of attending Court;
+(c) a barrister or an attorney whose services have been retained by a person to attend a police station, place of detention or Court;
+(d) a medical practitioner for the purpose of attending a hospital, private medical institution or patient in need of urgent medical care;
+(e) a pharmacist for the purpose of attending his place of work;
+(f) a member of the National Assembly for the purpose of attending a sitting of the National Assembly or any other meeting in relation to the sitting of the National Assembly.”
+9. The elements of the offence of breach of curfew order are:
+a. There must be a valid curfew order;
+b. The person was found outdoors;
+c. The reason for the person to be found outdoors is not one of the exceptions under Regulation 14(4) of the Prevention and Mitigation of Infectious Disease (Coronavirus) Regulations 2020
+E. ANALYSIS 10. The Curfew Order was made in virtue of Regulation 14 of Prevention and Mitigation of Infectious Disease (Coronavirus) Regulations 2020 and was published in the Government Gazette.
+11. The Court notes that the Curfew order was duly extended from 04 May 2020 to 01 June 2020 as per GN 576/2020 and there was therefore a valid curfew order at the time the offence was committed. GN 576/2020 has also been averred in the heading of the information.
+12. Given that the Accused had a valid WAP at the time the offence occurred, he ought not to have been prosecuted in the present matter.
+13. In the circumstances, the prosecution has failed to prove its case beyond reasonable doubt and I dismiss the case against the Accused.
+Ms D THAKOOR DISTRICT MAGISTRATE 17 Jan 2025
