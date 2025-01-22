@@ -1,0 +1,145 @@
+# R. Dwarika& Anor vs S.Dwarika & Ors (consolidated)
+
+- Court: Intermediate
+- Delivered: 2025-01-22
+- Number: 2025 INT 17
+- Source: <https://supremecourt.govmu.org/system/files/judgment/13586060/dwarika-vs-dwarika-1.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/13586060>
+
+R. Dwarika& Anor vs S.Dwarika & Ors (consolidated)
+2025 INT 17
+Cause Number: 583/18
+IN THE INTERMEDIATE COURT OF MAURITIUS In the matter of:
+1. Ramanand Dwarika 2. Bhoopul Dwarika
+PLAINTIFFS
+V 1. Sohun Dwarika 2. Eshwarparsad Dwarika 3. Ramesh Dwarika DEFENDANTS
+Cause Number: 237/19
+1. Ramesh Dwarika 2. Sohun Dwarika PLAINTIFFS
+V
+1. Bhoopul Dwarika 2. Ramanand Dwarika DEFENDANTS
+Judgment:
+On the sitting of 08.06.2020 there was a joint motion to have the above-mentioned cases consolidated. The motion was granted. The trial started by calling evidence in CN: 583/18.
+When the trial was over, Mr Sohun Dwarika had passed away and the affidavit was filed prior to judgment being delivered.
+1. The Proecipe In CN: 583/18
+l. Plaintiffs are respectively the bare owner and usufruct owner of a portion of land of an extent of 25 perches 15/100 situate in the District of Plaine Wilhems, place called Floreal attributed as Lot No 3, duly registered and transcribed in Volume TV 6531 No. 14.
+2. Defendant No. I is the legitimate father of Defendant No. 2 and 3.
+Defendant No. I and his lawful wife Mrs Madoodree Dwarika (born Choytah) who are presently occupying the residential building constructed on a portion of land of an extent of 34 perches % belonging to Defendant No. 3, the whole morefully described in Volume 6420 No. 41.
+3.Defendant No. 2 is the owner of a portion of land adjacent to the plot of land of Defendant no.3; still he uses same access to move to his property.
+4.Plaintiffs aver that Defendant No. I caused a concrete wall to be erected separating the land belonging to Defendant No.3 to that of Plaintiffs land.
+5. Defendant No.3 who is abroad is the owner of an adjacent plot of land as transcribed in Volume 6420 No. 41.
+6.Plaintiffs aver that there was part of a concrete wall measured at 10-15 feet in length between the two plots of land, which is not contentious in any way, near to the main road.
+7. Plaintiffs aver that on Friday the 14th of July 2017, Defendant No. I started the construction of an extension of the original concrete wall between the two plots of land, the works started from the backyard near the property of K. Mungra and Panchoo Family, Defendant no 1 was putting metal column and taking measurement well into plaintiff’s plot of land.
+8. Plaintiffs aver that on Sunday 16th July 2017 Defendant No. I & 2 and their workmen their fixed a nylon cord from the existing wall leading to the
+backyard of property, they dug holes and put iron bars columns in concrete bases. These construction steps encroach by 4 feet in width and 25 metres in length into Plaintiffs' plot of land without respecting any statutory distance. A mark delimiting the two plots of land was even taken out and thrown away by Defendant No.2, whereas another mark painted in yellow was left out as the latter was unbeknown to this Defendant.
+9. Plaintiffs aver that at no point in time did the Defendants seek their consent nor did Plaintiffs give any oral, verbal or written consent or authorisation for such construction from the Defendants. On the contrary, Plaintiffs have on several occasions requested the Defendants not to proceed with this construction on the said original concrete structure and to stop the measurements for the concrete extension but in vain.
+10.Plaintiffs aver that they also had to lodge a complaint with the Floréal Police Station on the 1 6th of July 2017 due to a threat made in person by Defendant No.2 who was holding a pickaxe — 0B 1088/17.
+I l. Plaintiffs aver that the Defendants' clear intention is to continue to erect the concrete extension of the original wall illegally, unlawfully and without any right and permission to Plaintiffs detriment and prejudice inasmuch as the said construction would infringe and obstruct Plaintiffs' activities such as gardening in their lawful plot of land.
+12. Plaintiffs aver that substantial hardship is being caused to the Plaintiffs by the said early construction steps.
+13. Plaintiffs aver that they had called for a land surveying which was conducted on Saturday 16th September 2017 by Sworn Land Surveyor A.S Calloo in the presence of Iswarlall Dwarika who owns a plot of land a next to Defendant No.2 ,Dhaneswar Dwarika, the brother of Defendant No.2 and No.3 and Mr Devanand Nathoo, Sworn Land Surveyor of the Defendants plus his assistant representing Mr Ramesh Dwarika.
+14. Plaintiffs aver that the Defendants No. 1 and No. 2 were not present during the land surveying exercise.
+15. Plaintiffs aver that Sworn Land Surveyor A. S Calloo surveyed Plaintiffs' property and drew up a report dated 16th October 2017, with the following observations:
+"Mr Ramesh Dwarika (Defendant No. 3) has caused to dig trenches and also put up iron bars columns in concrete bases on the portion of land belonging to Mr Ramanand Dwarika (Plaintiffs) in order to erect a concrete block wall, thus causing an encroachment of 36.35m2.’
+16.Plaintiffs aver that it is clear that Defendants have encroached on Plaintiffs' plot of land.
+17. Plaintiffs aver that they entered an application before the Honourable Judge in Chambers praying for :-
+A. An Order in the nature of an INTERIM INJUNCTION be issued by the Honourable Judge sitting at Chambers i.
+RESTRAINING AND PROHIBITING the Defendants (then Respondents) and/or their agents and/or their préposés and/or their workmen from erecting/constructing the concrete extension without respecting any statutory distance and/or encroaching on Plaintiffs'(then Applicants') private land at Dunputh Lane, Floréal;
+ii.
+Any other order(s) that the Honourable Judge may deem fit and proper in the circumstances of the present case.
+At Plaintiffs' (then Applicants') own risks and perils and this pending the hearing and determination of the main case which Plaintiffs (then Applicants') intend to enter shortly.
+B. A SUMMONS to issue calling upon the abovenamed Defendants (then Respondents) to show cause, if any, why the above Interim Order(s) should not be converted into an Interlocutory Injunction or otherwise enlarged pending the hearing and determination of the main case which Plaintiffs (then Applicants) intend to enter shortly.
+C. IN THE ALTERNATIVE should the Honourable Judge sitting in Chambers decline to grant the injunction sought for, then Plaintiffs (then Applicants) most humbly pray that a SUMMONS do issue calling upon the abovenamed Defendants (then Respondents) to be and appear before the Honourable Judge sitting at Chambers to show cause, if any, why the above orders as prayed for above should not be granted pending the hearing and determination of the main case which the Plaintiffs (then Applicants) intend to enter.
+D. And any other order(s) that the Honourable Judge may deem fit and proper in the circumstances in the present case. With Costs 18. Plaintiffs aver that they were granted an interim injunction and the said chambers case has been fixed to the 07th June 2018 to determine why the interim order made should not be made interlocutory pending the determination of the main case.
+19. Plaintiffs aver that by the illegal acts and doings of the Defendants they have suffered further prejudice which they value at Rs 500,000/- which sum the Defendants have to jointly and in solido make good to them.
+20. Plaintiffs therefore pray from the above Court for:
+(A) A PERPETUAL INJUNCTION RESTRAINING AND PROHIBITING the Defendants and/or their préposés and/or their workmen from erecting concrete
+extension without respecting any statutory encroaching on Plaintiffs' private land at Dunputh Lane floreal.
+(B) A MANDATORY ORDER ordering the Defendants to remove all encroachments made on the land of the Plaintiffs and to restore Plaintiffs' land situate at Dunputh Lane, Floréal to its original state in such delay that the Court may deem fit and proper in the circumstances AND
+(C) CONDEMNING AND ORDERING the Defendants to pay to the Plaintiffs the sum of Rs 500,000/- as damages. WITH COSTS.
+2. The proecipe in CN: 237/19 1. Plaintiff No 1 is the owner of a portion of land of the extent of 34 3/4 perches or 1166.45 M2 situate at Dunputh Lane, Floreal, which Plaintiff No I purchased from his father, Plaintiff No 2 on 13/12/2006 - The whole more-fully described in Volume 6420 No 41.
+2. The Defendant No 1 is the usufruct owner of a portion of land of the extent of 25.15P situate at Dunputh Lane, Floreal. The bare ownership of the said land is owned by Defendant No 2 the whole more-fully described in title deed transcribed in TV 6531 No 14.
+3. Whereas both aforesaid plots of land are adjacent.
+4. Plaintiffs have constructed a concrete blocks boundary wall from the main road half way along the boundary line between both aforesaid adjacent properties.
+5. In/or about July 2017, the Plaintiff No 1 with the intention to continue the wall up to the back/rear boundary started digging trenches to fix the concrete column and iron fencing.
+6. The Defendants applied and obtained an Interim Order to prevent the construction of the said wall and fencing along the boundary, pretending that there is encroachment.
+7. Plaintiffs aver that the works were stopped. All construction materials were left on site. Plaintiffs retained the services of Legal Advisers, Sworn Land Surveyors to oppose the application for an interim injunction.
+The Defendants undertook to the Judge in Chambers not to construct until the boundary line is determined and fixed by their respective land surveyors.
+8. Plaintiffs aver that the survey report of Mr Devanand Nathoo, Land Surveyor, reports that the Plaintiffs have not encroached over Defendants' land.
+9. Plaintiffs aver that the Defendants have abusively sought to stop the construction of the said enclosing wall, when in facts there is absolutely no encroachment, thus causing the Plaintiffs to incur unnecessary expense to resist the writ, the plaint, and loss of building materials.
+10. Plaintiffs aver that the Defendants have by their acts and doing committed a
+"faute" towards them and which has caused great distress prejudice and moral damages, which is assessed at 500,000 rupees in which sum the Defendants are jointly and severally bound in law to pay to the Plaintiffs.
+11. Plaintiffs therefore humbly pray from this Honourable Court for a judgment condemning and ordering the Defendants, jointly and severally, to pay to the Plaintiffs the aforesaid sum of 500,000 rupees with interest and costs as from the date of entry of the present plaint. WITH COSTS 3. The evidence adduced:
+Mr Ramanand Dwarika, was called. (Plaintiff in CN 583/18). He deposed along the line of the proecipe.
+On 14th July 2017 Defendant no 1 (thereafter D1) started his construction of the wall.
+On 16th July, plaintiff (thereafter P) was informed that D1 and D 2’s workmen had placed a nylon cord from the existing wall ie as measurements to construct the wall.
+By this, he found out that the planned construction would encroach by 4 feet ie ab 35- 45 metres in length on plaintiff’s plot of land.
+They were never asked for their consent for such a construction. Plaintiffs even went to the police station of floreal due to a threat made by the defendants when they requested them not to proceed with this construction. Plaintiffs mentioned that they were not agreeable to such a construction since the 14th of July 2017 which was illegal.
+He had retained the services of an attorney who entered an injunction case. He won an interim injunction by the supreme court whereby the defendant had to stop the construction. He also had retained the services of land surveyor Mr Calloo to see if there was encroachment or not. There was a site visit whereby both his surveyor (Mr calloo) and the surveyor of the other side, Mr Nathoo were present. However he changed surveyor and retained the services of Mr Koherattee later. He put up a memorandum of survey whereby he also found that there was an encroachment.
+Plaintiff added that he had a lot of mental disturbance. Several times he had to absent himself from work to go do certain “demarches”. There is all the legal costs.
+He is asking for a perpetual injunction. All the metal is still on his land and representing a hazard on his land. He is asking that same be removed. He is claiming damages in the sum of Rs 500,000.
+D 3 and D 1 entered a case Cn 237/2019 where they are P1 and P2 and he is D no 1 and his father is D 2. He added that he entered this case since he did not have a choice. He had to have recourse to the court to get a remedy. Without a court case, they would not pay heed.
+He denied having committed any faute in relation to the actions he has taken. He denied owing anything to the plaintiffs in the consolidated case.
+During cross examination it came out that–Mr calloo said that the encroachment of the land be cut in half. He was agreeable but his cousins did not agree to this.
+There was a joint survey ordered by court. On 06.11.21, there was a joint visit. Mr koherattee proposed to divide 1m 47 in equal part. The plaintiffs were agreeable.
+However D2 wasn’t agreeable to this.
+During Re examination it came out that there was a proposal to divide the encroachment in 2. Such a proposal was made by land surveyors in the interest of all parties.
+Thereafter, Mrs Mardaymootoo from Ministry of Housing and land was called. She mentioned that there is no report available at the Ministry from SLS Bahadoor.
+However (doc B) which made mention of a refence number is filed. There was no cross examination.
+The representative of the Commissioner of Police, Pc Nagawa produced a copy of the OB ( produced doc C and C1). He was cross examined. There was no reexamination.
+Lastly, the Sworn Land Surveyor (thereafter SLS) Mr Koherattee was called for the plaintiffs and he deposed to the effect that his services were retained by Mr Ramanand Dwarika. He Produces a report – (doc D). The testimony of the SLS is considered in detail under the consideration and analysis part below.
+The case was closed for the plaintiff.
+4. Defendant’s version:
+Learned Senior Counsel for the defendants called Mr Nathoo, SLS, out of turn. The testimony of the SLS is considered in detail under the consideration and analysis part below. At this stage it is to be pointed out that during cross examination Learned Counsel for the plaintiffs only put it to this witness that the did not mention any “peg” in his report (page 19 of transcript). It was never put to this witness that this is important and WHY this is important. Additionally, it was put to this witness that notice had to be served on all neighbours. This SLS agreed to this and mentioned
+that on site, Mr Deowan Panchoo took the responsibility for the remaining heirs of Panchoo family. The point in dispute was point x- z. This fell within the land of the Dwarika Family.
+Thereafter, Mr Ishwar Parsad Dwarika was called. He is the son of Mr Sohun Dwarika (defendant no 1). The latter could not come to court since he is “invalide”.
+His brother (defendant no 3) lives in Australia and gave him a proxy. (doc R). It is to note the power of attorney did mention that it gives the attorney the power to manage his legal and financial affairs.
+Prior to this matter this witness went before a judge in chambers and did several affidavits. Several pictures were taken by plaintiff. At page 23, (in the bundle), the line represented the “ sa la ligne la ti dresse pou divise la terre mo frere pou piquet”.
+For him to build a wall. Same was done by his father and his stone masons. Page 27 there is a base done in concrete and the wall could not be completed since Mr Ramanand Dwarika had an injunction. They have to wait for the present matter to continue the building of the wall. Defendant no 3 made a document (doc S) in relation to the expenses he made. There was a declaration made by plaintiff to the effect that he spoke to him violently with a “pioche” in hand. He mentioned that this is a false allegation. He is asking the court to reject plaint and to consider his cross action of Cn 237/19 where he is representing his brother.
+He was cross examined and re examined.
+Mr Dhaneshwar Dwarika was called. He mentioned that he is representing his father in court. He produced 2 photos in court. (doc T and T1). He was cross examined briefly and there was no re examination .
+The case was closed for the defendants.
+Consideration and analysis:
+This court has analysed all the evidence adduced during the course of this trial as well as the submission of both sides. It is to be highlighted that Learned Counsel for the plaintiffs, Mr Dookhee had raised a number of points in his submission however these are addressed in the facts, since no authorities or law was submitted on these.
+This court take all this into account and find as follows:
+1. Is there an encroachment on the land of plaintiffs in CN 583/18? Plaintiffs averred that the start of the construction of a wall by the defendants have encroached on the plot of land of the plaintiffs. The encroachment is said to be of 36.35 m2 as set out in the report of SLS Calloo. This is averred via paragraph 15 of the plaintiff’s proecipe. However this court is not favoured with such a report from Mr Calloo dated 16.10.2017 which allegedly established such an extent of an encroachment. Neither did Mr calloo testify in court in that regard.
+Secondly, another SLS, ie Mr Koherattee stepped in this matter whose report mentioned an encroachment of 36.65 m2 (at page 5). To note here that there is already a variance in the degree of encroachment via the reports of the plaintiffs’ SLS for the same plot of land.
+On the other hand, the report of Mr Nathoo, SLS for the defendants mentioned that there is no encroachment from his clients.
+Now the next step that needs to be determined, is whose report should be preferred? 2. Which SLS report should be preferred out of the 2 conflicting reports? The methodology used by both SLS was set out in court and this is a summary of the testimony of both of them.
+2.1 The report of SLS Koherattee:
+It is to be highlighted that this SLS deposed in a rather evasive manner in court all along during his cross examination. To start with, he tried to prove Mr Nathoo as being wrong since latter had referred to the SLS report of Mr Bahadoor which had a wrong reference number. This was proved to be inaccurate since Mr Nathoo himself mentioned in his report that the measurements of SLS Bahadoor were wrong and cannot be relied upon. (page 9 of transcript) and as per page 3 of Mr Nathoo’s report dated 21.09.2017. This witness went round and round before giving such an answer.
+Secondly, this witness was not agreeable to a “from a whole to the part” approach as, adopted by SLS Nathoo, on account that the original land of 1 acre did not have any dimension. On the issue that such dimensions were in fact set out - this witness would not answer the questions put to him in a straightforward manner. All the questions can be seen from pages 14 of the transcript and it is only at page 20 of the
+transcript that when he was asked by court to listen to questions put to him by counsel and answer accordingly that he finally replied to the question put to him. He finally admitted that the dimensions were set out in the report of SLS Tyack which was taken on board in the title deed. This is set out in detail below.
+After various questions put to this witness (SLS Koherattee), he finally admitted that the dimensions were in fact set out (and these were the measurements used by SLS Mr Nathoo) as follows:
+It came out that the original bigger plot of land was acquired by Mr Mohabeer Dwarika for one acre and transcribed in the volume 450 no 12. A first distraction was done by Mr Tyack in 1968 by means of a survey report with a relevant plan. (Doc F).
+The Tyack report was embodied in a title deed. (Doc G). This is the starting point of the land of 34 ½ perches which is devolved to the defendants. (page 18 of the transcript). It was put to this witness that this is the boundary line which was first established through the report of Mr Tyack. And that boundary line is the line which separates the property of both parties.. Hence there was a boundary line contrary to what this witness had said before. This witness then changed his version by saying that “ I cannot start the survey as per the Tyack’s report” (page 20 of transcript). (the underlining is mine). The reason he gave is that if he does that, then there will be MORE encroachment between the two neighbours.
+Thirdly, this witness, SLS Mr Koherattee doubted the version of various person. He doubted the report of SLS Mr Bahadoor, the version of SLS MrTyack, the report of SLS Mr calloo and also the title deed drawn up by the Notary Silarboccus (page 25-
+26).
+Yet the standard he adopted while putting up his report is as follows:
+. “And I put it to you also that if your starting point is the wall which you take to be the boundary line when it is not, your whole survey therefore, will be tainted? A. “no your honour. I did not start my survey directly on the concrete wall. I started my survey starting from Riviere Seche Lane, verifying all the land of the various adjoining neighbours. I came to the conclusion that the concrete wall was correct because all the neighbours agree. There was boundary stone which was found along Dhunputh road and all the adjoining neighbours agreed that there was a boundary
+stone which was found below the concrete wall, which I did not find at time of the survey. But there was a boundary stone which my client will confirm later”. ….. (page 27).
+Meaning that he did not go on any title deed but on the word of the neighbours and on a boundary stone which he was told was there but that he did not see at the time.
+Finally, SLS Nathoo explained in great detail why such an approach adopted by SLS Koherattee cannot be relied upon:
+This SLS explained why the report of Mr koherattee is flawed is because he adopted
+“un mur en bloc de ciment as being the correct Boundary. He says in his report. I told him and I am saying it now, there is a difference between a fixed boundary according to the definition in the Cadastral Survey Act and what we see on the land, comme un mur, on ne peut le prendre directement comme un balisage fixe. This is what we discussed and I don’t agree on this issue with my colleague Mr Koherattee when he is adopting the block enclosure wall. It is not a fixed boundary. We cannot start from something that is not fixed, your Honour. He says that this boundary has been told by his clients to be the correct boundary line. To me a fixed boundary would be as per the definition of the law, that is, a boundary that has been measured, fixed and agreed upon after having a formal survey by a land surveyor. I have not seen this anywhere and it will be improper, I think , your honour to start a baseline from something that is being disputed”.
+2.2 The SLS report of Mr Nathoo:
+This SLS (for the defendants in CN: 583/19), explained his methodology as being
+“from the whole to the part” approach to determine the boundary line.
+First he mentioned that he did not rely on Mr Bahadoor’s report at all and mentioned this in his report already.
+The methodology used to determine the land is an approach from the whole to the part to minimise all errors. There is a wall from Point D to K. That wall wasn’t properly put. The exact boundary line should have been Point D to C and not D to K.
+It came out that it is not proper for a land surveyor to adopt a landmark such as a wall in order to determine another boundary line on the other side. (page 13). It was
+asked why the version of this SLS report should be preferred and the answer is as follows at page 14 of the transcript:
+“A. After survey all the dimensions that appears on the title deeds they do tally with the matrix.
+….
+Q.…..you need at the end of the day to fit into the puzzle? A. Correct.” This witness mentioned that there were dimensions whereby he could do his survey contrary to the averments of SLS Koyrattee. This is set out at page 15 of his testimony. He explained in detail that the measurements were obtained when Mr Mohabeer Dwarika started dividing his land, he got the measurements, for the boundary line from the report of SLS Mr Tyack when the excision of the 34 perches were done. (Doc F and G). He added that there were 4 dimensions in the said report which were embedded in the title deed. (Doc G). The transfer of the property was done from Defendant no 1 to Defendant no 3 via a title deed. The deed of sale was executed before a notary dated 13.12.2006. The description given in the deed, matched the measurements of SLS Tyack. (page 18 of transcript). Additionally, this also matches the measurements of the deed of sale of 1970 executed by Hart de Keating.
+It was also pointed out that this SLS gave his description of the land of his client as per the title deed, and not as per the report of SLS Mr Bahadoor.
+It was also highlighted that his services were retained by the defendants after SLS Mr Calloo was surveying the land for the plaintiffs. This witness mentioned that SLS Mr Calloo agreed with him on the principles he adopted and “even with the boundary” (page 24 of transcript). This is set out in his report also (doc M). At page 4, of this report, mention is made of the methodology adopted by SLS Mr Nathoo which was communicated to the then SLS for the plaintiffs, Mr Calloo. SLS Mr Nathoo mentioned that there was no encroachment by the defendants on the land of the plaintiffs. At paragraph (VII) of the said document, It is mentioned that SLS Mr Calloo agreed with the findings of SLS Mr Nathoo as follows: “ after conferring with his clients (i.e Applicant), My colleague (sls) A.S. Calloo declared to me that
+although he personally shares the factual views, the applicant was not agreeable”.
+This part remained unchallenged in court. As also previously mentioned, the report of Mr Calloo is not on record and neither did he testify in court.
+3. Conclusion In CN 583/19 SLS Mr Nathoo supported his methodology by testifying in detail. He added that his measurements tally with those of SLS Mr Tyack and was agreed upon by SLS Mr Calloo who was the previous SLS for the plaintiffs. In the end, the measurements fit in the puzzle. He went according to title deeds (whereby the deed of sale was executed before a notary), as opposed to SLS Koherattee who did not go on any title ‘deed but on the word of the neighbours and on a boundary stone which he was told was there but that he did not see at the time of his survey. For these reasons, this court finds in favour of the report of SLS Mr Nathoo. Same mentioned that there is no encroachment on the land of the plaintiffs by the defendants in CN 583/2018.
+As such this court dismiss the proecipe in CN 583/18, with costs.
+4. Case CN237/19:
+In relation to this matter, true it is that it was the right of the defendants in this matter, to go have an injunction and lodge the present matter since they were only defending their rights to property. However, it is a fact that certain expenses had to be met by the plaintiffs which arose following the lodging of various court matters by the defendants. Mr Ishwar Parsad Dwarika had filed a compilation of the expenses they made (Via Doc S). At page 30 of the transcript, he mentioned that the fees he had paid for his SLS, attorney and counsel had reached Rs 250,600. He is rounding off the total claim for RS 500,000 which includes, moral fees, construction material and disturbance costs.
+This court is in presence of all the invoices from Attorney, Counsel, the Land Surveyor, the Notary and the receipts from Registrar General’s Department and Government of Mauritius. Therefore, this court orders the defendants in this matter, to pay the plaintiffs, the sum of Rs 250,600.
+However, no receipts are on record for the construction material, etc. Yet this court is alive to the fact that these plaintiffs had to go to court several times for these matters, they also had to go see the Attorney, Counsel, Notary as well as go pay
+different invoices. One of the cases is dated 2018. For all these disturbances, this court finds that an award of Rs 50,000 would be fair and reasonable. Thus, this court orders the defendants to pay this amount to the plaintiffs.
+At the close of this case, the matter was scheduled for judgment. In the meantime, the parties have informed court that Mr Sohun Dwarika, had passed away. An affidavit to that effect was filed (doc Affidavit). The proecipe was not amended to that effect. For execution of Judgment, the Attorney to do needful as per same, if need be.
+Delivered by: Mrs kadampanavasini Sockalingum- Juwaheer, Magistrate Children’s Court Delivered on: 22.01.2025
