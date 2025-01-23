@@ -1,0 +1,102 @@
+# Police v Ricco
+
+- Court: Riviere du Rempart (Mapou)
+- Delivered: 2025-01-23
+- Number: 2025 RDR 15
+- Source: <https://supremecourt.govmu.org/system/files/judgment/13703144/riccoprov-soruling.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/13703144>
+
+Police v Ricco
+2025 RDR 15
+IN THE DISTRICT COURT OF RIVIERE DU REMPART PCN 2206/2019 In the matter of:
+Police V Bryan RICCO RULING A. MOTION 1. The Accused is provisionally charged for the offence of doing any act preparatory, in any place outside Mauritius, to another act, namely “importation of cannabis with an averment of trafficking” in breach of section 29(2)(b) of the Dangerous Drugs Act .
+2. The provisional information was lodged on 06 Dec 2019 but the alleged offence dates back to 31 May 2019. The Applicant was released on bail on 20 Sep 2021.
+3. On 12 Jul 2024, defence counsel moved for the provisional information to be struck out on the grounds of delay. Arguments were heard on 11 Dec 2024.
+B. CASE FOR THE PROSECUTION 4. The prosecution called the Enquiring Officer (EO), PS 5700 Muckdoombaccus who explained that the Applicant is linked to the present case through the allegations of one Sunil Krishna Dowlat, who stated that the Applicant was in possession of a boat on 31 May 2019 from 3 – 4 pm until 01 June 2019 at about 7.30 am. This same boat was allegedly involved in a case by La Gendarmerie de la Reunion, where cannabis parcels were being embarked on a speedboat. The DCP of ADSU had a description of the boat and proceeded to arrest the different
+co-Accused on the basis of that description. The alleged speedboat was found unattended in the lagoon of Flic en Flac on 03 June 2019.
+5. The alleged speedboat belonged to one Mariette who sold the boat in different parts to different persons, so that each motor was sold to one person and the hull to another.
+6. The EO further stated that:
+a. The enquiry is almost completed and one last statement will be recorded from a co-Accused. There are 9 accused parties involved;
+b. Two requests for Mutual Legal Assistance were made and the first report was received in 2021 and second one in 2023;
+c. The main case may be sent to the ODPP in Feb 2025.
+7. The EO was cross-examined by defense counsel. It was borne out that:
+a. The DCP of ADSU did not see the boat allegedly involved in the Reunion Island case;
+b. The Applicant was arrested on 05 Dec 2019, well before the first MLA report and official information regarding the alleged boat;
+c. 7 statements were recorded from the Applicant and the last statement dates back to 19 Aug 2020;
+d. The co-Accused Sunil Krishna Dowlat stated that the Applicant allegedly took the boat for fishing;
+e. There is no forensic evidence of any trace of dangerous drugs on the boat, even if tests were done;
+f. There has been no formal identification of the boat allegedly involved in the Reunion Island case by the Reunion Island authorities;
+g. There is no evidence that the boat found in the lagoon of Flic en Flac was the same boat used in the Reunion Island case;
+h. There is no indication as to when the main case will be lodged.
+8. Counsel for the prosecution referred to the case of State v Bissessur 2001 SCJ 50 and submitted that the EO has explained the various steps taken by the police since the date of arrest until 2024. The police did not unduly procrastinate on this case and the Applicant has not suffered from trial related prejudice. Counsel stated that given the seriousness of the offence and limits on the resources, the prosecution has been able to justify the delay in the enquiry.
+C. CASE FOR THE DEFENCE 9. The Applicant deponed under oath and explained that since 19 Aug 2020, he did not hear anything about the present case. He was bailed out after 16 months. He stated that he has suffered prejudice since the main case has not been lodged.
+He cannot make any applications (“demarches”). He cannot travel and he has been very stressed due to this case. He attempted to commit suicide. He stated that there is no evidence against him.
+10. The Applicant was cross-examined and he stated that he wanted to settle abroad and this case has blocked him.
+11. Defence counsel submitted that it has been 5 years since the Applicant was arrested and prejudice started since the date of arrest. The prosecution could not explain the delay and there is no indication when the main case will be lodged. He further stated that the Applicant cannot progress with his life due to this case and he invited the court to strike out the provisional charge both on the grounds of inordinate delay and lack of reasonable suspicion.
+D. THE LAW Nature of a provisional charge 12. The basis of an arrest in our law is “reasonable suspicion”, as enshrined in our Bail Act. A brief explanation of “reasonable suspicion” can be read from Blackstone on Criminal Practice 2019, at paragraph D1.4:
+“Reasonable suspicion relates to the existence of facts and not to the state of the law. An officer who reasonably but mistakenly proceeds on a particular view of the law, and thus exercises his power of arrest, does not have reasonable suspicion (Todd v DPP [1996] Crim LR 344).
+(…)
+It has been held that reasonable suspicion requires both that the constable carrying out the arrest actually suspects (a subjective test) and that a reasonable person in possession of the same facts as the constable would also suspect (an objective test). In addition the arrest must be Wednesbury reasonable (Castorina v Chief Constable of Surrey (1988) 138 NLJ 180; Parker v Chief Constable of Essex Police [2017] EWHC 2140 (QB)). The test for whether an officer has reasonable grounds for suspicion for the purposes of stop and search under the PACE 1984, part I, is the same in all material respects (Howarth v Metropolitan Police Commissioner [2011]
+EWHC 2818 (Admin)). Whether the constable had reasonable suspicion must be determined according to what he knew and perceived at the time; reasonableness is to be evaluated without reference to hindsight (Redmond-Bate v DPP (1999) 163 JP 789). Information required to form a reasonable suspicion is of a lower standard than that required to establish a prima facie case.
+Prima facie proof must be based on admissible evidence whereas reasonable suspicion may take into account matters which are not admissible in evidence or matters which, while admissible, could not form part of a prima facie case (Hussien v Chong Fook Kam [1970] AC 942).” (emphasis is mine)
+13. In Manraj D v ICAC 2003 SCJ 75, the Court went at length to explain what is meant by reasonable suspicion. There are three conditions to be satisfied which are reproduced below:
+“First, the suspicion should be reasonable: King v Gardner (1979) 71 Cr. App. R. 13; Prince
+[1981] Crim. L. R. 638. Second reasonability should be gauged not from the personal point of view of an officer or his subjective standard. It should be appreciated from the objective standard, the point of view of a dispassionate bystander: Inland Revenue Commissioners v Rossminster Ltd [1980] A.C. 952. Finally, and importantly, the suspicion should be based on facts: King v Gardner (supra); Prince (supra); Ware v Matthew February 11, 1981, 1978 W. No.
+1780 (Lexis). The facts relied on should be such as are consistent with the implication of the suspect in the crime: Pedro v Diss [1981] 2 All ER 59, D.C.; [1981] Crim. L.R. 236. It should not be equivocal with his implication and his non implication. Only then will an Officer’s exercise of powers on reasonable suspicion be democratic and not autocratic and the power user be said to be making a difference between democracy and dictatorship.”
+14. In Manraj (supra), the Court went further and stated that when analysing the facts, they should “unequivocally” point to the view taken by police. Then the suspicion is reasonable. Otherwise, the police cannot take coercive action.
+15. The pronouncements in Manraj (supra) were endorsed in Ah Sue v State 2015 SCJ 110, where the Court, quoting Blackstone at paragraph D1.5, clearly provided that at the time of effecting arrest, there is no need for an officer “to seek complete proof of the suspected offence nor discount all possible defences which may be open to the suspect.”
+Purpose of arrest 16. After a person has been arrested on the basis of reasonable suspicion, he must be told the reason of his arrest. Then the suspect must be brought to court to explain to the court why he is being detained. This is what has been described, in our law, as a “provisional charge”.
+17. In Gordon-Gentil v State of Mauritius 1995 MR 38, the court stated:
+“But there is more. When a person is arrested, he must be taken before the Magistrate who is informed by the prosecutor of the reason for the arrest. This is but a prolongation of the initial process of arrest. Whereas at the initial stage the person arrested should be told the reason for his arrest, the next important step is to inform the Court why the person is detained and taken before the Court. This is not merely a formality. The Court acts as arbiter between the executive and the citizen and, in such cases, may control the regularity of an arrest if the need for it arises.” (emphasis is mine)
+18. Similarly, in Shaik v State of Mauritius 1994 MR 149, the process of arrest and lodging of the provisional charge has been explained as follows:
+“Now we have judicial notice of the fact that, having regard to certain constitutional and legal provisions, it has been, and is, the constant practice, when bringing a person suspected of a serious offence before a magistrate soon after his arrest, to do so by exhibiting an information which is marked "Provisional", and to ask that he be remanded in custody, or admitted to bail, pending the completion of the enquiry. The person charged will then periodically come up before the magistrate, to be further remanded or to have the bail enlarged. Eventually, unless the charge is not proceeded with at all, the magistrate will, in a case where he has no jurisdiction to deal with
+the matter, be invited to hold committal proceedings, or the accused will be formally charged before the Intermediate Court, or before a Judge sitting without a jury.” (emphasis is mine)
+19. The purpose of a provisional charge has been described in DPP v IOIB 1989 MR 110 in the following terms:
+“As everybody knows, a provisional information is entered when a suspect is arrested or is brought into custody. Its purpose is to bring the detention of the individual under judicial supervision and control so as to prevent an administrative detention and to enable a judicial authority to decide whether the detainee should be released on bail or not and, if not, for how long he should be detained. No detainee pleads to a provisional information and no trial takes place. Consequently no question arises as to whether evidence is required to be given in those proceedings. When the need arises for evidence to be given, the provisional information is simply struck out and an information is lodged to which the accused pleads and in respect of which a trial takes place.” (emphasis is mine)
+20. Finally, the “distinctive features” of the provisional charge were clearly spelt out in Mootoosamy v The Queen 1981 MR 476, including the fact that the lodging of a provisional charge may or may not lead to a formal charge.
+“Its distinctive features are that it is fundamentally a process to bring a suspect before the Court, and at the same time to inform him of the nature of the charge against him. If the enquiry results in a prosecution, the suspect is never tried under the provisional information, which is struck out and replaced by a regular information. Sometimes, the provisional information is struck out without being replaced, and the case is filed, in a number of cases because the answer of the suspect to the provisional information shows a good defence. By reason of its nature, the provisional information is normally lodged in the early stages of the enquiry, before the evidence of all the material witness has been collected, and frequently (as in this case) before the suspect has given any statement.” (emphasis is mine)
+21. It is therefore clear, from the above quoted authorities, that the provisional charge serves as the mechanism to inform the suspect what is being reproached of him and why he has been arrested. The provisional charge is the process by which the Police can justify the continued arrest or release of the suspect, the more so if the suspect has not been released on bail.
+22. However, the authorities do not specify for how long a provisional charge remains in force. The real question is, actually, for how long a person can be kept under arrest, whether released on bail, detained at a police station or remanded jail.
+23. If a provisional information is the prolongation of the initial process of arrest, and even if the suspect has been released on bail, can he be kept under this state of
+“judicial supervision” indefinitely?
+Right to be tried within a reasonable time and pre-trial delay 24. Section 10(1) of the Constitution provides that:
+“Where any person is charged with a criminal offence, then, unless the charge is withdrawn, the case shall be afforded a fair hearing within a reasonable time by an independent and impartial court established by law.”
+25. In State v Wasson 2008 SCJ 209, the Court, commenting on section 10(1) of the Constitution, held that:
+“The Courts have a duty to protect the integrity of the criminal process and to secure fair treatment to any person charged with a criminal offence in conformity with the norms prescribed under the Constitution. In exercising its power to ensure that there should be a fair trial in accordance with these norms, a criminal Court has a general and inherent power to stay proceedings not only to protect its process from abuse but also to secure a fair trial to those persons who are charged with a criminal offence.”
+26. In Boolell v State 2005 PRV 39, their Lordships summarized the position in Mauritius in the following terms:
+“(i) If a criminal case is not heard and completed within a reasonable time, that will of itself constitute a breach of section 10(1) of the Constitution, whether or not the defendant has been prejudiced by the delay.
+(ii) An appropriate remedy should be afforded for such breach, but the hearing should not be stayed or a conviction quashed on account of delay alone, unless (a) the hearing was unfair or (b)
+it was unfair to try the defendant at all.”
+27. Pre-trial delay can become a relevant consideration at the time of trial, in assessing whether there has been a breach of the reasonable time guarantee. The relevant cases and extracts are reproduced below:
+a.
+In Dyer v Watson [2002] 4 All ER 1 at 22, it is stated that:
+“But a marked lack of expedition, if unjustified, will point towards a breach of the reasonable time requirement, and the authorities make clear that while, for purposes of the reasonable time requirement, time runs from the date when the defendant is charged, the passage of any considerable period of time before charge may call for greater than normal expedition thereafter.”
+b.
+In Darmalingum v State (Appeal no. 42 of 1999), Lord Steyn, in an obiter comment, stated that:
+“Objectively considered there is a strong argument that the pre-trial delay by itself amounted to a breach of the constitutional guarantee. On balance, however, their Lordships have found it unnecessary to rule on this matter as an independent ground of appeal.”
+c.
+Lord Steyn, also went further and stated that the reasonable time guarantee has a very wide reach and may be applicable in cases where there is no constitutional guarantee, probably meaning at pre-trial stage.
+In this own words, this is what he said:
+“Moreover, the independence of the “reasonable time" guarantee is relevant to its reach.
+It may, of course, be applicable where by reason of inordinate delay a defendant is prejudiced in the deployment of his defence. But its reach is wider. It may be applicable in any case where the delay has been inordinate and oppressive. Furthermore, the position must be distinguished from cases where there is no such constitutional guarantee but the question arises whether under the ordinary law a prosecution should be stayed on the grounds of inordinate delay.” (emphasis is mine)
+d.
+In State v Jeeva 2010 SCJ 366, which was a motion for stay of proceedings on the ground of inordinate delay and breach of accused’s right to a fair trial, the Court applied the factors enunciated in Barker v Wingo 407 US 514 and concluded that the prosecution had been able to establish that it went step by step in prosecuting the accused and in view
+of the complexity of the case, lodging of the case five years after the date of alleged offences was not “long and excessive as to constitute a breach of the constitutional reasonable time guarantee.”
+e.
+In Dahall v State 1993 MR 220, their Lordship stated that “this is a fit case to consider the delay which has occurred since the time at which the enquiry into the occurrence started in 1983.”
+28. For a criminal case to be heard and completed within a reasonable time, it follows that the main case must first be lodged and therefore, the Court has a duty to monitor delay. [Police v Guillaume 2020 ROD 69]
+29. The test in a motion to strike out provisional charge is therefore whether there is a need to control the regularity of the arrest as the court, acts as “arbiter between the executive and citizen”. [Gordon-Gentil v State of Mauritius (supra)]
+30. Delay is one of the considerations, the Court would balance against the progress made on the investigation and the complexity of the case.
+E. FINDINGS 31. In the present case, there does not appear to be any direct evidence linking the Applicant to the present case. The arrest of the Applicant is based on the allegation of a co-Accused who stated that the Applicant was in possession of the speedboat from 31 May 2019 to 01 June 2019.
+32. The Applicant has denied the charge and according to the co-Accused, Sunil Krishna Dowlat, he used the boat to go fishing.
+33. However, the issue is whether the speedboat which was secured in the lagoon of Flic en Flac was the very boat which proceeded to Reunion Island and back.
+Even if the Reunion Island case has been disposed of, there has been no formal identification of the alleged boat in Mauritius.
+34. The Court is aware that a provisional charge is based on reasonable suspicion.
+However, as the enquiry progresses, the evidence should either point to a primafacie case or no case to answer. The suspicion cannot remain stagnant.
+35. After 5 years, the evidence against the Applicant is still based on an assumption that the boat found in the lagoon of Flic en Flac was the very boat which proceeded to Reunion Island and back, although the EO conceded that there was no evidence to confirm that speedboat which was secured in the lagoon of Flic en Flac was the very boat which proceeded to Reunion Island and back.
+36. While the EO has been able to explain the steps taken in the enquiry and the reason for the delay, there is still no indication as to when the main case will be lodged, if any.
+37. The Accused has explained that he suffered prejudice as a result of this case, albeit not trial-related prejudice. The main case has not yet been lodged and there would not be trial-related prejudice at this stage. The fact that a person has a Damocles sword over his head for the past 5 years, had spent some 16 months on remand and is still unaware whether he will face formal charges, are sufficient to establish prejudice within the context of a provisional charge.
+38. In light of the above authorities, I find that the Court must act as the arbiter between the executive and the citizen. A person cannot be kept indefinitely under a state of arrest.
+39. I do not find that the police has unduly procrastinated in this matter but I am not convinced that there is sufficient evidence, after 5 years, to maintain the present provisional charge against the Applicant.
+40. Given the delay since the provisional charge was lodged (06 Dec 2020), the weak evidence on which the present case is based, and that there is no indication as to when the main case will be lodged, if any, I exercise my discretion and strike out the present provisional charge against the Accused.
+Ms D THAKOOR DISTRICT MAGISTRATE 23 Jan 2025
