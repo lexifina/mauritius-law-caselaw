@@ -1,0 +1,25 @@
+# Police v. Sadasiven Chengabroyen
+
+- Court: Intermediate
+- Delivered: 2025-02-06
+- Number: 2025 INT 53
+- Source: <https://supremecourt.govmu.org/system/files/judgment/13898770/police-v-sadasiven-chengabroyen.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/13898770>
+
+Police v. Sadasiven Chengabroyen
+2025 INT 53
+IN THE INTERMEDIATE COURT OF MAURITIUS
+CN: - 471/20 In the matter of: -
+Police v.
+Sadasiven Chengabroyen JUDGMENT
+Accused stands charged with the offence of wilfully and unlawfully inflicting wounds and blows in and upon another person without intention to kill but the wounds and blows so wilfully inflicted had nevertheless caused the said death in breach of section 228 (1) (3) of the Criminal Code. Accused pleaded not guilty and was represented by counsel.
+It is the case for the prosecution that on 20th May 2010, the deceased sustained burns at her residence and was admitted to the ICU, Burns Unit, Candos Hospital where she passed away on 26th May 2010. It is the version of Ms Marie Lorina Paletemps that the deceased was her mother and she was seven years old at the material time. In May 2010, she was living with her mother, her brother, her sister and the accused, whom she identified in court as the paramour of her mother. She stated that on 21st May 2010, she gave a declaration to the police because the accused set fire to her mother. She explained that the incident occurred outside, in a small yard behind the house, near the kitchen. The accused and her mother had an argument and she saw the accused pull a gas hose from the gas cylinder found in the kitchen. He then put the cylinder outside on the edge of a water basin located outside the kitchen and set her mother on fire by throwing a lit matchstick on her.
+Accused did not adduce evidence. In his unsworn statement given under caution to the police, the accused denied having set the deceased alight with a gas cylinder. His version is that he saw the deceased on fire and he went to help extinguish same.
+Learned Stated Counsel submitted that the evidence supports the version of Ms Lorina Paletemps and that her version shows that the accused had the wilful intention to inflict wounds and blows upon the victim.
+Learned counsel for the accused for his part submitted that the there is an inconsistency in the version of Ms Lorina Paletemps as to whether she related the incident to the mother of the accused. Furthermore, it was submitted by counsel that had the version of Ms Lorina Paletemps been correct, there would have been an explosion and furthermore Mr Domun stated that he found the presence of benzene and no evidence of a gas fire. He therefore submitted that the case should be dismissed.
+It is not disputed that the deceased passed away as a result of “shock following extensive burns” [Doc B refers] The circumstances in which the deceased was set on fire is however disputed. The case for the prosecution rests essentially on the version of Ms Marie Lorina Paletemps who stated in court that she witnessed the incident and gave details as to how it occurred. I have considered her version and note the following, (1) according to the version of Ms Lorina Paletemps, she was in a corner between a fridge and a cupboard when she saw the incident. Both the fridge and the cupboard are in the plan [Doc C] and in my view there is a contradiction in her version as the position between the fridge and the cupboard cannot be spot C which she indicated as the spot where she witnessed the incident; (2) it is the version of Ms Lorina Paletemps that the fire was set by removing the gas hose and throwing a matchstick at the deceased. I have considered same and I note that this is inconsistent with the findings of Mr A Domun, Forensic Technologist who upon examination of the locus did not find “any sign of a gas fire” but instead concluded that a petroleum product was used, more particularly benzene, which is commonly used as a paint solvent. [Doc D and D1]; (3) although Ms Lorina Paletemps stated in court that she had related what had happened to Mrs Santa Chengabroyen, the mother of the accused, the latter denied same. I have taken into consideration the fact that the witness Parvatee Chengabroyen was the mother of the accused, but I do find that she was a temoin de complaisance. There is a further contradiction with the version of Ms Lorina Paletemps in court and as per her statement to the police wherein
+she mentioned having related the incident to her sister and made no mention of the mother of accused. Taking all the above into consideration, I find that it would be unsafe to rely solely on the version of Ms Lorina Paletemps as to the circumstances in which the deceased was set on fire and I do not find that the prosecution has proved its case beyond reasonable doubt.
+I therefore dismiss the case against the accused.
+S Chui Gunness
+[Judgment delivered by S Chui Gunness (Mrs) Ag Vice President, Intermediate Court, Criminal Side]
+[Judgment delivered on 06th February 2025]
