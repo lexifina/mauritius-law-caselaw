@@ -1,0 +1,92 @@
+# Shubashni Ramrekha v Police
+
+- Court: Pamplemousses
+- Delivered: 2025-02-12
+- Number: 2025 PMP 3
+- Source: <https://supremecourt.govmu.org/system/files/judgment/13859944/shubashni-ramrekha-provisional-be-struck-out.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/13859944>
+
+Shubashni Ramrekha v Police
+2025 PMP 3
+IN THE DISTRICT COURT OF PAMPLEMOUSSES Prov. CN: 1186/21 In the matter of:-
+Shubashini Ramrekha Applicant v
+Police Respondent RULING
+A. Introduction
+1. The Applicant is provisionally charged with an offence of Involuntary homicide by imprudence in breach of Section 239(1) of the Criminal Code coupled with Section 52 Second Schedule and 133 of the Road Traffic Act.
+2. As per the particulars of the provisional information lodged before this court, on or about the 20th day of June 2021 at Bon Air Road Morc. St André, the Applicant did whilst driving a motor vehicle, to wit 1887 MR 16 on a road at the place as aforesaid, unlawfully by imprudence been the unwilling cause of homicide of one Bijanti Mala Brijmohun.
+3. The Applicant, through her learned counsel, has moved for the provisional charge to be struck out on the grounds of:
+i.
+No reasonable suspicion to sustain the provisional charge; and ii.
+Delay and prejudice being caused to the Applicant.
+4. The Respondent having objected to the said motion, the matter was fixed for Argument.
+5. PS 5645 Subnauth, the enquiring officer (the “EO”), was deputed on behalf of the Respondent for the purpose of the Argument.
+B. The case for the Respondent
+6. The EO explained that the alleged offence occurred on 20.06.21 and an OB was opened for enquiry on the same date. At about 19:00hrs on that date, the Applicant was driving her motor vehicle 1887 MR 16 along Bon Air Road Morc. St André and proceeding towards Triolet. Upon reaching a certain spot, she heard something knocked against her motor vehicle. She immediately applied her brakes, stopped her car a few distance away and alighted therefrom to investigate the noise. She there found a pedestrian, who was late Mrs. Brijmohun, lying on the road with injuries to her head. The Applicant called for police and SAMU for assistance. The doctor in charge of the first treatment certified the death of the victim, and the body was conveyed to Jeetoo Hospital where autopsy was carried out on 21.06.21 at 10:15hrs at the mortuary house. Death was attributed to Shock due to Multiple Injuries.
+7. The EO further explained that the provisional charge against the Applicant was lodged on 21.06.21 and that the enquiry has already been completed. The case file was sent to the ODPP and same returned three times with queries, the last of which is dated 28.11.24. A further report is needed from the FSO, Ms. Teeluckdharry, and the latter is resuming from her leave on 31.01.25.
+8. In cross-examination, the following came to light:
+(a) The photographs and the plan were done on 14.07.21, and the EO received them 16.07.21;
+(b) The enquiry was completed well before 20.05.24, exact date is unknown.
+(c) The PF 100 was sent to superior officers for vetting on 20.05.24;
+(d) The case file was first sent to the ODPP on 23.05.24;
+(e) The file returned with the first queries from ODPP on 02.07.24;
+(f) The queries were attended to and sent back to ODPP on 25.10.24;
+(g) The file came back for further queries on 06.11.24;
+(h) The queries were attended to and sent anew to ODPP on 20.11.24;
+(i) The last queries from ODPP returned to the police on 28.11.24.
+9. To explain the delay from 21.06.21 to 23.05.24, the EO explained that several witnesses were looked for and the movement of the deceased had to be established through her relatives. The deceased was intoxicated at the time of the accident and the road where the accident occurred is a straight road. As per the information which the police obtained, the deceased was returning to her place of residence at St André, and was walking along Bon Air Road on the left side when facing towards St André. The Applicant’s daughter is the only independent witness in the present case and she corroborated the version of the Applicant.
+10. The EO was not aware whether a main case or a judicial enquiry will be lodged. The only version which the police have of the accident is the one given by the Applicant and her daughter.
+11. The Applicant’s version is to the effect that she was driving and heard a noise as if something had knocked against her motor vehicle. The Applicant is subject to a PO and there is no indication whether the Applicant will be tried.
+C. The case for the Applicant
+12. The Applicant exercised her right of silence and submissions were tendered by her learned counsel on her behalf. I do not propose to reproduce them here.
+D. The law
+The provisional charge
+13. It is well settled in our jurisprudence that the purpose of a provisional charge is to bring the arrest of an individual under judicial supervision and control within the least possible delay.1 It is a mechanism whereby a court is informed of the reason for the arrest of an individual and only an offence known to the law should give birth to the provisional information.2 I hereunder reproduce an extract from the case of Director of Public
+1 DPP v Indian Ocean International Bank and Ajay Shanto 1989 MR 110; State v Rome 2009 SCJ 139A 2 Gordon-Gentil Alain v State of Mauritius 1995 MR 38 1995 SCJ 118
+Prosecutions v Indian Ocean International Bank3 at page 112 wherein the nature of a provisional information was explained.
+“...a provisional information is entered when a suspect is arrested or is brought into custody. Its purpose is to bring the detention of the individual under judicial supervision and control so as to prevent an administrative detention and to enable a judicial authority to decide whether the detainee should be released on bail or not and, if not, for how long he should be detained. No detainee pleads to a provisional information and no trial takes place”.
+14. The following extract from the case of Jugnauth P K v The Secretary to the Cabinet and Head of the Civil Service Affairs & Ors4 is also pertinent –
+“When a provisional charge is lodged against an accused party at the stage of investigation, this does not mean that he is brought to trial on that charge. The provisional charge is merely a preliminary stage when the prosecution is still carrying its investigation and has not made any decision whether to lodge a criminal charge or not. The provisional charge does not lead to a determination of issues of guilty or otherwise and an accused party does not run any risk of being convicted or of being sentenced at this stage. A provisional charge may culminate into a criminal charge or it may be purely and simply struck out without any further charge.”
+Reasonable suspicion
+15. The foundation of a provisional charge is based on a reasonable suspicion that an offence has been committed.
+16. The case of Manraj D D & Ors v ICAC5 provides clear guidance as to what constitutes a
+“reasonable suspicion” and what it should be based on. I hereunder reproduce relevant extracts quoted therein:
+3 1989 MR 110 4 2013 SCJ 132 5 2003 SCJ 75
+“‘Reasonable suspicion’, in contrast to mere suspicion, must be founded on fact. There must be some concrete basis for the officer’s belief, related to the individual person concerned, which can be considered by an objective third person.”
+“‘Mere suspicion’, in contrast, is a hunch or instinct which cannot be explained or justified to an objective observer.”
+“‘Reasonable suspicion’ is no instinct, allows no guess, no sixth sense. It is scientific. It has to find support on facts, not equivocal facts but facts consistent with guilt.”
+“Whether reasonable grounds for suspicion exist will depend on the circumstances in each case, but there must be some objective basis for it.”
+17. In Ghuttoo v the State,6 the court, making reference to the case of Ah Sue v The State of Mauritius,7 stated that the question to ask is “whether the police had at the material time reasonable grounds to suspect that the plaintiff had committed any such offence is a condition precedent for the exercise of the power to arrest and this is a question of fact to be determined by the court after consideration of all circumstances”. The police must act on reasonable or probable cause for arresting a person and the reasons for the arrest must be based on some evidence before the police arrests and deprives a person of his right of free movement and provisionally charge him.8
+18. In the case of Fox, Campbell and Hartley v The United Kingdom,9 the European Court of Human Rights noted that “the fact of having a ‘reasonable suspicion’ presupposes the existence of facts or information which would justify an objective observer that the person concerned may have committed the offence”. However, what may be regarded as ‘reasonable’ will depend upon all the circumstances of the case.
+19. In Hussein v Chong Fook Kam,10 the Court whilst considering what is needed to establish reasonable suspicion which would justify an arrest by the police, stated the following:
+6 2017 SCJ 57 7 2015 SCJ 110 8 Dr Navinchandra Ramgoolam GCSK FRCP v The State of Mauritius & Ors 2024 SCJ 113 9 30 August 1990, Series A, No. 182 p.16, para.32 10 1970 AC 942
+“Information required to form a reasonable suspicion is of a lower standard than that required to establish a prima facie case. Prima facie proof must be based on admissible evidence whereas reasonable suspicion may take into account matter which are not admissible in evidence or matters which, while admissible, could not form part of a prima facie case”.
+20. Furthermore, a police officer who has reasonable ground to suspect that an offence has been committed is under no obligation to discount all possible defences or seek complete proof before carrying out an arrest.11
+Delay
+21. Section 10(1) of our Constitution provides that a person charged with a criminal offence shall be afforded a fair hearing within a reasonable time. The right to a trial “within a reasonable time” secures, first, that the accused is not prejudiced in his defence by delay and, secondly, that the period during which an innocent person is under suspicion and any accused suffers from uncertainty and anxiety is kept to a minimum.12 Hence, the period during which a person is under suspicion of having committed an offence and suffers from uncertainty begins from the time that he or she is under arrest and subsequently brought before a District Court under a provisional information.
+22. In the case of State v Wasson & Ors,13 it was held that the courts have a duty to protect the integrity of the criminal process and to secure fair treatment to any person charged with a criminal offence in conformity with the norms prescribed under the Constitution. In exercising its power to ensure that there should be a fair trial in accordance with these norms, a criminal court has a general and inherent power to stay proceedings not only to protect its process from abuse but also to secure a fair trial to those persons who are charged with a criminal offence. Magistrates and judges should be astute to detect delay in the conduct of criminal trials and should be pro-active in seeking to eliminate it.14
+11 Ward v Chief Constable of Avon and Somerset Constabulary The Times, 26 June 1986 12 Bissoon Mungroo v The Queen 1990 PRV 22 13 2008 SCJ 2009 14 Rummun Hassen Eid-En v State of Mauritius 2012 PRV 33
+23. Safe to say that the reasonable time guarantee extends to pre-trial proceedings and in computing delay, time starts to run as from the date on which a suspect is cautioned.15 Hence, even at the provisional information stage, the court has a duty to ensure that the constitutional rights of the suspect are adhered to.
+24. In Rummun Hassen Eid-En v State of Mauritius,16 the Privy Council made reference to the case of Dyer v Watson,17 wherein Lord Bingham of Cornhill set out a number of propositions by which the reasonableness of the period taken to complete the hearing a criminal case was to be judged. These propositions were endorsed by the Board in Boolell v State of Mauritius.18 I hereunder reproduce the relevant extracts which the Board deemed fit to quote:
+“53. The court has identified three areas as calling for particular enquiry. The first of these is the complexity of the case. It is recognised, realistically enough, that the more complex a case, the greater the number of witnesses, the heavier the burden of documentation, the longer the time which must necessarily be taken to prepare it adequately for trial and for any appellate hearing. But with any case, however complex, there comes a time when the passage of time becomes excessive and unacceptable.
+54. The second matter to which the court has routinely paid regard is the conduct of the defendant. In almost any fair and developed legal system it is possible for a recalcitrant defendant to cause delay by making spurious applications and challenges, changing legal advisers, absenting himself, exploiting procedural technicalities, and so on. A defendant cannot properly complain of delay of which he is the author. But procedural time-wasting on his part does not entitle the prosecuting authorities themselves to waste time unnecessarily and excessively.
+55. The third matter routinely and carefully considered by the court is the manner in which the case has been dealt with by the administrative and judicial authorities. It is plain that contracting states cannot blame unacceptable delays on a general want of prosecutors or judges or courthouses or on chronic under-funding of the legal system. It is, generally speaking, incumbent on contracting states so to organise their legal systems as to ensure that the reasonable time requirement is honoured...”
+15 Celine Joseph Stewart v State of Mauritius 2011 PRV 42, 2012 UKPC 32 16 2012 PRV 33, 2013 UKPC 6 17 2004 1 AC 379 18 2006 UKPC 46, 2012 1 WLR 3718
+25. Three matters fall to be considered, therefore, in deciding whether the delay constitutes a breach of the right to a trial within a reasonable time: (i) the complexity of the case; (ii) the conduct of the suspect/accused; and (iii) the conduct of the administrative and judicial authorities. There is no mathematical calculation for how long is too long.19 It differs from jurisdiction to jurisdiction and each case has to be decided on its own facts.20
+26. In the case of State v Bissessur & Ors,21 the court, making reference to the case of Barker v Wingo,22 a judgement of the Supreme Court of the US, quoted Powell K’s observations who listed four factors to be considered in the court’s assessment of whether a particular defendant has been deprived his right to a speedy trial, namely:
+(a) length of delay;
+(b) the reasons given by the prosecution to justify the delay;
+(c) the responsibility of the accused for asserting his rights; and
+(d) prejudice to the accused.
+E. Analysis
+27. I bear in mind the legal principles cited above when assessing the evidence adduced by the EO. I have also duly considered the submissions of both counsel for the Applicant and Respondent.
+28. I will first address my mind as to whether there is reasonable suspicion. At this stage, I bear in mind that it is not the role of this court to determine the merits or demerits of the provisional charge but to assess the nature of the evidence in order to determine whether the provisional charge should be struck out on the basis of no reasonable suspicion.23
+29. It is the contention of Applicant’s counsel that it was the victim who went knocking against her vehicle and not vice versa, and hence the accident occurred through the fault of the victim. It is however not the task of this court to assess who’s fault it was.
+19 State v Bissessur 2001 SCJ 50 20 ibid 21 ibid 22 [1972] 407.45.514 23 Dr Navinchandra Ramgoolam GCSK FRCP v The State of Mauritius & Ors 2024 SCJ 113
+30. Given that it is not a matter in dispute that the Applicant was involved in the accident which occurred on the 20th day of June 2021 at Bon Air Road Morc St André whilst being the driver of the motor 1887 MR 16, and it is also not in dispute that there was a collision between her said vehicle and the deceased, I find that there is reasonable suspicion which justifies the provisional charge levelled against her.
+31. I shall now address the issue of delay and prejudice.
+32. The accident occurred on 20.06.21. According to the EO, the enquiry started on the same date and was completed well before the date the case file was sent to the ODPP. Be it as it may, I note that a period of almost three years has lapsed before the file was sent to the ODPP, and as at now, one last query is yet to be attended to by the police as the FSO is on leave. The Applicant has thus been provisionally charged and under judicial supervision for more than three and a half years now.
+33. I bear in mind that the charge against the Applicant is a serious one. A person died. Enquiry into a case like the present one cannot be said to be as simple and straightforward. The EO explained that several witnesses were looked for, some of which were totally unknown to the police, and the movement of the deceased had to be established through her relatives. Undoubtedly a number of statements had to be recorded from witnesses. In cross-examination, the EO stated that there were 6 witnesses in total. Needless to say, a case like the present one also entails an examination of the locus and a reconstruction exercise, post mortem and laboratory analyses, examination of the Applicant’s vehicle as well as having to confront the Applicant with all the evidence pertaining to the case altogether. Moreover, further enquiry had to be attended to by the police following the queries by the ODPP. In light of these, I do not find the delay which has lapsed to be unreasonable, the more so that there is no evidence on record as to show how the Applicant is being prejudiced by such delay.
+34. True it is that her freedom of movement is limited given the prohibition order against her, she is however not precluded from applying for a variation should she need to travel, and having perused the court record, I note that on 31.10.23, she was allowed to travel to England and France upon furnishing a security of Rs.2000.
+F. Conclusion
+35. For all reasons as stated, the Applicant’s motion is set aside.
+Mrs. M. D. Chung Kow Cheong District Magistrate 12.02.25
