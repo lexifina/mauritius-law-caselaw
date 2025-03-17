@@ -1,0 +1,42 @@
+# pce v Vishi Luchaya
+
+- Court: Flacq
+- Delivered: 2025-03-17
+- Number: 2025 FLQ 77
+- Source: <https://supremecourt.govmu.org/system/files/judgment/14376029/pce-v-vishi-luchaya.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/14376029>
+
+pce v Vishi Luchaya
+2025 FLQ 77
+IN THE DISTRICT COURT OF FLACQ Cause No.: 504/24 Police v/s Vishi Lutchaya Judgment 1. Accused stands charged with the offence of smoking a tobacco product in a public place in breach of regulations 3(1)(a) and 26 of the Public Health (Restrictions on Tobacco Products) Regulations 2022 GN 139 of 2022.
+Accused, then aged 15 years old was charged for having on 01 July 2020 for having unlawfully smoked a tobacco product at Flacq Bus Stand.
+2. Accused was represented by Me G Dayal.
+Case for the Prosecution 3. At the outset, Witness No 1 Pc Nundoo testified to the effect that on 01/07/20 at 8.00 in the morning, whilst he was doing a patrol as Brigade de Mineur, he saw numerous children at the bus stop. It was at that time that he saw a man smoking at the bus stop. He approached the man and showed him his warrant card and informed him that he committed an offence by smoking in a public place. The man then replied that “sorry missier, done moi ene chance”. He informed the man that he would be fined for the offence and asked for his ID card. That is when the man showed his student ID. He then took the details of the man and contravened him. The man was thereafter identified in court as being the accused, Mr Vishi Lutchaya.
+4. Witness No 1 was duly cross-examined by counsel. During cross-examination, it came to light that the latter was aware at the time of contravening the accused that he was aged 15 years old. Witness No 1 admitted in court that given that the accused was a minor, he was supposed to charge him in the presence of an adult responsible party or legal guardian, which he did not do in this case. It was put to him that in his statement he stated that he was shown the NID card of the accused to which he replied that it was by mistake and it should have been written as student pass. Witness No 1 denied not having respected the proper procedures for charging a minor child.
+Case for the Defence
+5. The defence closed its case without adducing any evidence. In submissions, learned counsel for the accused stated that the present trial has been rendered unfair since the accused, a minor, had been charged in the absence of an adult responsible party or legal guardian. She further added that the first duty of the police is to protect the interest of a child. The law provides for a specific procedure regarding minors, so that the minor is able to understand fully the charge put to him, and this had not been respected. This failure of the police renders the whole process unlawful, illegal and against the interest of the child.
+Analysis 6. I shall first address the submission by Learned Counsel for the defence, that the question before this court is not whether the minor was smoking but whether the police carried out its duties as per the law.
+7. It is apposite to refer to the Appendix B of the Judges’ Rules which deal with ‘administrative directions to the police on interrogation and the taking of statements’, which provides the following regarding the interrogation of children and young persons, namely:
+“As far as practicable children (whether suspected of crime or not)
+should only be interviewed in the presence of a parent or guardian, or, in their absence, some person who is not a police officer and is of the same sex as the child. A child or young person should not be arrested, nor even interviewed, at school if such action can possibly be avoided.
+Where it is found essential to conduct the interview at school, this should be done only with the consent, and in the presence, of the head teacher, or his nominee.”
+8. This rule therefore sets out the procedures that the police officers should follow should they interrogate a minor. This is supported by the standing order 135(4)
+of the Mauritius Police Force. In the present case, this rule has not been respected. Indeed, Witness No 1, the contravening officer, admitted to having duly charged him at the bus stand itself and the accused was not brought to the police station to secure the presence of his responsible party. However, does this make the whole process unlawful?
+9. In this respect, one can rely of the case of Carpen v State 2010 SCJ 105, which provides as follows:
+“There are certain rules known as the Judges’ Rules which are not rules of law but rules of practice drawn up for the guidance of police officers;
+and if a statement has been made in circumstances not in accordance with the Rules, in law that statement is not made inadmissible if it is a voluntary statement, although in its discretion the court can always refuse to admit it if the court thinks there had been a breach of the Rules.”
+10. It follows from the above, that a breach of the Judges’ Rules does not mandatorily mean that the whole process has been rendered unlawful. Whether the whole process has been rendered unlawful will depend on a case-to-case basis and it is for the court to decide whether it will be fair to try an accused in the given circumstances.
+11. “The concept of fair trial guaranteed by Section 10 of the Constitution implies fair and impartial inquiries into the allegations of accused parties. One should not read into it more than what it actually says. It does not say that where an enquiry is unfair (with whatever degree of unfairness) there cannot be a fair trial.” Vide Mamode v R [1991 SCJ 126]. Accordingly, this court should proceed to determine whether a breach of the above-mentioned Judges’ Rule will render the trial unfair.
+12. The evidence before this court is to the effect that Witness No 1, whilst on duty, saw the accused smoking in a public place. The accused was thereafter informed that he has committed an offence. The reply of the accused thereafter clearly shows that he was fully aware of the offence that he had done and he voluntarily asked for forgiveness. Witness No 1 was not cross-examined on this part of his evidence and as such it remained unrebutted in court. Moreover, no evidence was adduced by the defence to the effect that accused did not understand the charge against him at that instance or with regards to any prejudice suffered by the accused with regards to the procedure adopted by the police. It can therefore be concluded that the accused, being a student of 15 years old, had clearly understood the charge which was put to him. In light of the above, I therefore find that by relying on the evidence before this court, the accused will still benefit from a fair trial.
+13. With regards to the elements of the offence, it is for the prosecution to prove its case beyond any reasonable doubt. Regulation 3(1)(a) and 26 of the Public Health Act Regulations GN 139 of 2022 provides as follows:
+3. Restricted use of tobacco products
+(1) No person shall smoke a tobacco product –
+(a) in a public place;
+26. Offences
+(1) Any person who contravenes these regulations shall commit an offence and shall, on conviction, be liable to a fine of not less than 5,000 rupees and not exceeding 10,000 rupees and to imprisonment for a term not exceeding 12 months.
+14. The case of the prosecution rests on the evidence of witness No 1 who saw the accused smoking in a public place, before charging and contravening him. This part of the evidence has remained unchallenged by the defence. True it is that witness no 1 stated that he recorded the details of the accused from his NID.
+Nevertheless, on cross-examination, he admitted that a minor will not have an NID and this was a wording mistake on his behalf. I find that given his admission in court, witness no 1’s credibility has not been impeached. Accordingly, “Where the prosecution adduces evidence which is strong and credible enough to support the charge, it will be open to the trial court to act upon that evidence unless the accused party adduces such evidence as to satisfy the trial court that it should not act on the evidence adduced by the prosecution’’ Vide CN 2006 SCJ 262 Annia v State.
+15. In light of the above, accused having elected not to give any evidence in court, I find that the prosecution has proved its case beyond reasonable doubt.
+Conclusion 16. Accused is found guilty as charged.
+B. W Galamali (Ms)
+District Magistrate Dated 17/03/25
