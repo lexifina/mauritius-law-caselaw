@@ -1,0 +1,68 @@
+# Hurnam v Mungly Gulbul & Ors
+
+- Court: Intermediate
+- Delivered: 2025-03-25
+- Number: 2025 INT 91
+- Source: <https://supremecourt.govmu.org/system/files/judgment/14305738/hurnam-v-mungly-gulbul-ors.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/14305738>
+
+Hurnam v Mungly Gulbul & Ors
+2025 INT 91
+THE INTERMEDIATE COURT OF MAURITIUS (Civil Division)
+In the matter of:
+CN 779/2023
+Devendranath HURNAM
+Plaintiff v.
+1. Bibi Rehana MUNGLY GULBUL 2. Asraf CAUNHYE
+Defendants
+In the presence of:
+1. The Prime Minister, Minister of Defence, Home Affairs and External Communications, Minister of Finance and Minister for Rodrigues, Outer Islands and Territorial Integrity Service 2. The Interim Director General, Financial Crimes Commission 3. The Mauritius Bar Association 4. Gavin Glover
+Co-Defendants
+RULING
+1. The Plaintiff is suing the Defendants on account of “faute” or “faute grave” coupled with “abus de droit” for the acts and doings which allegedly caused him tremendous damage and prejudice. The Plaintiff contends that he has a claim of Rs.50 million against the Defendants. He has, however, reduced this claim to Rs.2 million to meet the jurisdiction of the Intermediate Court. He is, thus, praying that the Defendants, jointly and in solido, pay to him the aforesaid sum together with interests as from the date of the entry of the plaint and costs. No remedy is being sought against the Co-
+Defendants.
+2. The Defendants and the Co-Defendants have not yet filed their defence and have all raised preliminary objections. However, at the outset, only one of the points raised by the Defendants was pressed upon. Both Defendants took issues with the present
+proceedings having been lodged by the Plaintiff without the retention of the services of an attorney. The matter was set down for Arguments.
+3. In a gist, Learned Counsel for Defendant No.1 submitted that the appeal case of Guness v. Jankee [2018 SCJ 87] has been decided per incuriam and could, therefore, not be authority for the proposition that a person can be dispensed from retaining the services of an attorney when lodging a civil plaint before the Intermediate Court. He expatiated on the grounds according to which he considered the case of Guness v.
+Jankee (supra) had been wrongly decided and submitted that it did not constitute a binding precedent on this Court. He requested for some time to favour this Court with authorities on the doctrine of precedents and in support of his contention that the present Court is not bound by a decision of the Appellate Court when such a decision has been made per incuriam. His motion for postponement was acceded to and the case was fixed for further submissions.
+4. On the day fixed for further submissions, Learned Counsel for Defendant No.1 did not, however, pursue his line of arguments. Instead, he raised a motion for the matter to be referred to the Supreme Court on a substantial question of law as to interpretation of the constitution under section 84 of the Constitution. A written motion was filed in Court and the question of law for referral was formulated as follows:
+“whether the judgment of the Supreme Court in Guness v. Jankee [2018 SCJ 87], which so far constitutes a binding precedent on the Intermediate Court, deprives Defendant No.1 of the protection of the law under section 3(a) of the Constitution.”
+5. The Plaintiff objected to the said motion whilst Learned Counsel for Defendant No.2 stated that he would not be joining the motion. Learned Counsel for Defendant No.2 did not insist on offering submissions on the preliminary point at that stage and stated that the proper course of action would be to wait for the Court’s decision on the question of referral. Arguments were thus heard on the motion for referral.
+6. Learned Counsel for Defendant No.1 offered both oral and written submissions whereas the Plaintiff made only oral submissions.
+7. Learned Counsel for Defendant No.1 submitted that the question of law raised is one of interpretation and not application of the Constitution. Whilst conceding that the case of Guness v. Jankee (supra) is a binding precedent on this Court, he maintained that it has been decided per incuriam. He referred this Court to the case of Tatarah v.
+Juglall [1987 MR 54] in support of his arguments.
+8. Learned Counsel for Defendant No.1 further submitted that the judgment of Guness v. Jankee (supra) takes away the protection of the law afforded by section 3(a) of the Constitution. He argued that it renders section 3(a) of the Constitution
+nugatory by removing the necessary filter of having an action entered before a court by an attorney, thus enabling a plaintiff to misuse the process of the Intermediate Court by lodging plaints which contain callous allegations and personal attacks on a defendant.
+9. Learned Counsel for Defendant No.1 also submitted that the case of Guness v. Jankee
+(supra) undermines the right to the protection of the law in that it affords a litigant the possibility to resort to forum shopping and choose the jurisdiction where proceedings may be instituted without an attorney.
+10. On the other hand, the Plaintiff submitted that the law has been properly interpreted in Guness v. Jankee (supra) and that there was no need to interpret section 3(a) of the Constitution. He contended that the question raised pertains more to an application of the Constitution rather than its interpretation. The Plaintiff highlighted that the line of reasoning adopted in the case of Guness v. Jankee(supra) is the same as that of Tatarah v Juglall (supra).
+11. The Plaintiff also argued that by not taking the point in earlier cases where process was initiated by the Plaintiff against Defendant No.1 without recourse to an attorney, Defendant No.1 has already acquiesced the procedure adopted by the Plaintiff. It was further submitted that neither the Court nor the Defendant can dictate to the Plaintiff how to frame his case and what he should write in his proecipe and that the court is the safeguard of whether protection of the law and due process have been observed.
+12. We have thoroughly considered the arguments offered as well as the authorities cited.
+13. Section 84 of the Constitution stipulates as follows:-
+“(1) Where any question as to the interpretation of this Constitution arises in any court of law established for Mauritius (other than the Court of Appeal, the Supreme Court or a court martial) and the court is of opinion that the question involves a substantial question of law, the court shall refer the question to the Supreme Court.
+(2) Where any question is referred to the Supreme Court in pursuance of this section, the Supreme Court shall give its decision upon the question and the court in which the question arose shall dispose of the case in accordance with that decision or, where the decision is the subject of an appeal to the Court of Appeal or the Judicial Committee, in accordance with the decision of the Court of Appeal or, as the case may be, of the Judicial Committee.”
+[underlining is ours]
+14. It can be gathered from a careful reading of section 84 of the Constitution that the following two conditions have to be fulfilled before a referral is made by the Intermediate Court to the Supreme Court:-
+(i) The referral should pertain to a question as to the interpretation of the Constitution; and
+(ii) The court must be satisfied that the question involves a substantial question of law.
+15. In addition to the two above conditions, a third condition has emerged through case law, namely that the question of law must be one on which there has been no prior pronouncement by the Supreme Court. Otherwise, the question would be excluded from the ambit of section 84(1) of the Constitution [vide the cases of ICAC v.
+Peermamode [2011 SCJ 178] and Accountant General v. Baie du Cap Estates
+[1988 MR 1]].
+16. Moreover, it is well-settled that a referral is not granted for the mere asking and that not every question of law warrants the intervention of the Supreme Court. In Police v A. Roheman [2010 SCJ 415], the Supreme Court emphasised on the need for a strict application of section 84 of the Constitution and had the following to say:-
+“It is important that lower courts should be able to distinguish between questions involving the interpretation of the Constitution and questions involving the mere application of the Constitution. Although this court has on some occasions condoned references of questions of the second type, and simply given its decision thereon, we believe that a stricter insistence on what is precisely provided for in section 84(1) of the Constitution is called for in order to avoid an abuse of the reference contemplated in that section. The wise words of the learned Judges in Accountant General v Baie du Cap Estates [1988 MR 1] with reference to that section of the Constitution are apposite here:
+“The whole range of our criminal law or civil law affects in one way or another some provision or other of the constitution and it would simply be unacceptable if matters were, for this reason alone, automatically upon application, to be referred to the Supreme Court.” ”
+[underlining is ours]
+17. Bearing in mind the above cited principles, we shall proceed to make a determination on whether the question as formulated by Learned Counsel for Defendant No.1 falls within the ambit of section 84 of the Constitution.
+18. It clearly transpires from the submissions of Learned Counsel for Defendant No.1 that he is not in agreement with the decision of the Appellate Court in the case of Guness
+v Jankee (supra), which, according to him, has been made per incuriam. We were initially requested to disregard the judgment and to give a ruling which goes against it. However, we were not provided with any authority in which a different pronouncement has been made or which has reversed the ratio decidendi in Guness v Jankee (supra) or which would allow the Intermediate Court to depart from the judgment of the Appellate Court. In fact, on the day Learned Counsel undertook to provide us with relevant authorities, he conceded that we are bound by the decision of Guness v Jankee (supra) in view of the doctrine of precedents. He reformulated his motion and moved that the matter be referred to the Supreme Court for interpretation on the ground that section 3(a) of the Constitution is rendered nugatory following the judgment of Guness v Jankee (supra). He, however, maintained that the decision of the Appellate Court has been reached per incuriam.
+19. We note that the bulk of Learned Counsel for Defendant No.1’s submissions rests on the implications of the ratio decidendi in Guness v. Jankee (supra). According to him, this judgment has opened a floodgate and allows a litigant in person to make all sorts of averments without the input and moderation of an attorney, thus, entailing a breach of the right to protection of the law catered for under section 3 of the Constitution. We observe that he offered lengthy submissions on the consequences of the application of the judgment of Guness v. Jankee (supra). He, has, however, failed to establish in what manner this calls for an interpretation of section 3(a) of the Constitution.
+20. Having regards to the motion made by Learned Counsel for Defendant No.1, we find that the latter did not satisfy this Court as to how having a litigant in person bringing a plaint without recourse to an attorney calls for an interpretation of the right to protection of the law. Contrarily, it is clear from his line of arguments that the aim behind the motion for referral is in effect to bring the matter before the Supreme Court for it to make a pronouncement on the soundness of the ratio decidendi in Guness v. Jankee (supra). This, in fact, constitutes a disguised attempt to appeal against that decision and we are of the opinion that it is not the proper course of action available to Learned Counsel for Defendant No.1, should he not be satisfied with the said decision.
+21. In so far as Learned Counsel for Defendant No.1’s complaint that the decision of the Appellate Court has been made per incuriam is concerned, we are unable to agree that his contention is in line with the case of Tatarah v. Juglall (supra). On the contrary, we are of the view that Tatarah v. Juglall (supra) goes along the same line as the case of Guness v. Jankee (supra) although we do note that the former appeal pertains to a matter before the District Court.
+22. Furthermore, we note from the submissions of Learned Counsel for Defendant No.1 that much emphasis has been laid on the misuse of the process of the Intermediate
+Court by a plaintiff as a result of the absence of moderation by an attorney. On that score, suffice it for us at this stage to remark that, irrespective of whether an action is entered through an attorney or not, there exist procedural and substantial safeguards in our law which would allow this Court to uphold the rights of all parties before it and ensure that there is no abuse of its process.
+23. For all the reasons set out above, we find that Learned Counsel for Defendant No.1 has failed to establish that there is a substantial question of law which arises whereby a provision of the Constitution has to be interpreted before we can proceed further with the case. The required conditions for a referral to the Supreme Court under Section 84 of the Constitution not having been met, we set aside the motion accordingly.
+25th March 2025
+C. SERVANSING BHURUTH
+Y. NATHIRE BEEBEEJAUN Magistrate
+Magistrate Intermediate Court
+Intermediate Court
