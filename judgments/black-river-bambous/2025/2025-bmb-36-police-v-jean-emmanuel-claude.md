@@ -1,0 +1,40 @@
+# Police v Jean Emmanuel CLAUDE
+
+- Court: Black River (Bambous)
+- Delivered: 2025-04-23
+- Number: 2025 BMB 36
+- Source: <https://supremecourt.govmu.org/system/files/judgment/14487745/bail-p32525.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/14487745>
+
+Police v Jean Emmanuel CLAUDE
+2025 BMB 36
+BEFORE THE DISTRICT COURT OF BLACK RIVER
+In the matter of:
+prov CN 325/2025
+POLICE
+V
+Jean Emmanuel CLAUDE
+BAIL RULING
+1. Applicant is provisionally charged with the offence of larceny breaking, pursuant to sections 301 and 309 of the Criminal Code.
+2. The Applicant has, through his counsel, moved to be admitted to bail. The Enquiring Officer PS Mootoocurpen of Flic en Flac CID was called on behalf of the Respondent to substantiate the three grounds of objection, namely the risk of interfering with witnesses and tampering with evidence, risk of reoffending and the risk of absconding.
+3. The Court is alive to the principles governing bail as authoritatively laid down in the cases of Maloupe v The District Magistrate of Grand Port 2000 SCJ 233, Deelchand v The DPP 2005 SCJ 215 and Hurnam v State 2005 UKPC 49.
+4. The enquiry officer expatiated on the circumstances which led to the arrest of the applicant, and they are as follows: on 14th March 2025, the applicant and a confederate broke into a villa in Tamarina Golf, Tamarin by forcing their way through an Aluminium window opening and stole jewellery in gold and crystals, several luxury watches such as a Rolex, an Omega and a smartwatch, one laptop, two iPads, three iphones, several wine bottles, one drone, one headphone of brand Bose, two pairs of golf shoes, one wingsuit and foreign currency.
+5. The total estimated value of stolen property amounts to approximately Rs930,000.
+6. The applicant was arrested on the 28th March 2025 and he confessed the charge. The EO stated that the acolyte is still at large. However, police already know his identity and that his arrest is imminent. Furthermore, the EO stated that only a small part of the exhibits have been recovered from the Applicant’s house and the rest of the loot is still unlocated. The EO stated also that the part of the enquiry which involves the applicant is almost over. However, the applicant will be required anew once the police arrest the acolyte.
+7. Under the risk of interfering with witnesses and tampering with evidence, the EO based himself on the fact that most of the stolen property have not been recovered yet and should the applicant be released on bail, he may tamper with evidence. Furthermore, the police have interviewed a few witnesses already and the police fear that the applicant might interfere with them and/or intimidate them to change their version. Furthermore, the acolyte is still at large.
+8. Under the risk of absconding, the EO stated that the applicant has failed to surrender in the past and has been found guilty of the offence of breach of condition of release. The applicant’s criminal record was produced. Furthermore, the EO stated that the applicant is already on bail for three other cases, out of which, two cases are related to larceny
+9. As for the risk of reoffending, the EO stated that the applicant has committed the present offence whilst on bail and also whilst on bail he has breached his conditions of release.
+10. The EO was quite lengthily cross-examined.
+11. At the close of the respondent’s case, the applicant made a statement from the dock and stated that he would abide by all conditions imposed by court.
+12. In carrying out the balancing exercise between the alleged risks posed to society and the administration of justice in granting the Applicant bail and the Applicant’s rights to his fundamental rights to liberty and presumption of innocence, the Court considers that the grounds of objection have to be viewed in conjunction with the facts and circumstances of the case, the nature of the evidence, the seriousness of the offence and the record of the Applicant.
+13. As laid down by the Supreme Court in the case of Deelchand (supra), the strength or weakness of the evidence is a relevant factor in assessing the risks put forward by the police and consideration has to be given to the type of evidence and factors affecting its quality but without going into the details of those evidence [vide Maloupe (supra)].
+14. At this stage of the proceedings, the nature of the evidence shows that the applicant has confessed the charge and admitted that he did the present case together with a confederate, whom the police are still actively looking for. Furthermore, the exhibits which have been recovered partly were secured during a search carried out at the Applicant’s house. The nature of the evidence is strong against the applicant and the likelihood that the applicant may be meted with a custodial sentence upon being found guilty is not excluded at this stage.
+15. Furthermore, I disagree with defence counsel when she stated that the applicant had committed only one case of breach of condition since 2020. In fact, a perusal of the Doc X shows that the applicant was found guilty and was sentenced for 11 counts of ‘breach of condition of release’ for which applicant was fined. Moreover, the applicant was also on bail whilst committing the present matter, which goes on to show that the imposition of bail conditions in the past has had little deterrent effect on him to prevent him from being implicated in other cases again.
+16. In light of the above, I form the view that the risk of flight is real, more especially in light of the strength of the evidence against the applicant, his previous convictions for breach of condition of release in the past. Furthermore, in view of the severity of the penalty which may be imposed by the court, and taking into account the fact that the applicant was on bail whilst committing the present offence, the risk that he may reoffend whilst on bail is not unreasonable. I find the risks of absconding and reoffending plausible.
+17. Insofar as the risk of interfering with witnesses are concerned, the EO has been very economical in his testimony to show how the applicant may interfere to have witnesses change their version when he had already confessed the charge. I find this risk unsubstantiated so far. Furthermore, the EO was also not examined as to the steps taken to recover the exhibits and what are the precise facts on which he was basing himself to stated that the applicant will tamper with the rest of the exhibits. It is to be noted that the alleged offence dates back to 15th March 2025 and the applicant was only arrested on 28th March 2025, so that, had the applicant wanted to interfere with witnesses and to tamper with evidence, he would have already done so.
+18. Even though the court has found the risks of absconding and reoffending substantiated, this does not entail that bail should automatically be refused to the Applicant. There is an inherent duty upon this Court to assess whether conditions can be imposed to adequately curb the risks, and if so, how the imposition of conditions would render them negligible [vide DPP v Aubert 2020 SCJ 214].
+19. Upon considering stringent conditions that the court may impose in the form of daily reporting conditions as well as a high surety and recognizance, and a duty to inform the police of daily movements, the court is satisfied that the risks can be rendered negligible by the imposition of stringent conditions. Whilst reiterating the fact that bail is the principle and detention the exception, the court is satisfied that the applicant can be admitted to bail, subject to the following conditions:
+a. Applicant to furnish a surety by way of bank cheque in sum of Rs30,000 b. Applicant to enter into a recognizance in his own name in the amount of Rs100,000;
+c. Applicant to report to the nearest police station every day between 6am – 8pm;
+d. Applicant to inform the police of his daily movements upon reporting daily.
+M I F NATHIRE Ag Senior District Magistrate This 23rd April 2025
