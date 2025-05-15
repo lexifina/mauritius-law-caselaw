@@ -1,0 +1,51 @@
+# POLICE v R GUNGA
+
+- Court: Savanne (Souillac)
+- Delivered: 2025-05-15
+- Number: 2025 SAV 93
+- Source: <https://supremecourt.govmu.org/system/files/judgment/14681680/police-v-r-gunga-judgment.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/14681680>
+
+Page 1 POLICE v R GUNGA
+2025 SAV 93
+IN THE DISTRICT COURT OF SAVANNE
+Cause No.: 1884/22 Police
+v/s
+Rishiduth Gunga
+Judgment
+The accused stands charged under four counts of an information dated 1st July 2022 with the offences of (i) « Failing to wear seat belt » in breach of Regulations 2, 87(1)(a)(i) and 125 of the Road Traffic (Construction and Use of Vehicles) Regulations coupled with Sections 123AG, 191, 192, 193 and Third and Fourth Schedules of the Road Traffic Act; (ii) « Failing to give signal when about to turn » in breach of Regulation 40(8) of the Road Traffic Regulations coupled with Sections 190(1), 190(3), 191, 192, 193 and Fourth Schedule of the Road Traffic Act; and (iii) « Rear registration plate lamp not lighted » in breach of Regulations 42(1) and 125 of the Road Traffic (Construction and Use of Vehicles) Regulations coupled with Sections 191, 192, 193 and Fourth Schedule of the Road Traffic Act; and (iv) « Failing to carry triangular warning sign » in breach of Regulations 70(1) and 125 of the Road Traffic (Construction and Use of Vehicles) Regulations coupled with Sections 191, 192, 193 and Fourth Schedule of the Road Traffic Act.
+The accused pleaded not guilty to all four counts of the information and inops consilii.
+The case for the Prosecution was conducted by PS Luchmun.
+Case for the Prosecution
+Four witnesses deponed on behalf of the Prosecution namely PC Molin, PC Caussy, PC Lamoureux and the representative of the Court Manager Savanne District Court.
+Page 2 Witness no. 1, PC Molin, gave evidence to the effect that the accused had refused to record any out of court statement. He was not cross-examined.
+Witness no. 2, PC Caussy, is the contravening officer and he gave evidence to the effect that on the material date, he was on duty at Camp Banane, Bois Chéri in respect of Maha Shivratree festival and as there was lockdown on that day, people who had gone to Grand Bassin had to be evacuated. Witness no. 2 stated that the vehicle bearing registration number 2382 JU 05, driven by the accused, was proceeding along the road but the latter was not wearing his seat belt and reaching a stop line, he turned left without signalling with the indicator. Witness no. 2 stopped the vehicle and together with witness no. 3 he approached the accused and then checked his vehicle. Witness no. 2 further stated that the rear registration plate lamp was not lighted and when the accused was asked to produce the triangular warning sign, he was unable to do so.
+According to witness no. 2, the accused refused to take the Fixed Penalty Notice (FPN)
+that he was serving upon him. Witness no. 2 therefore sent two FPNs to the accused by post (Doc B and Doc B1).
+Witness no. 2 was not cross-examined.
+Witness no. 3, PC Lamoureux, gave evidence to the effect that on the material date while he was on duty together with witness no. 2, he saw the vehicle bearing registration number 2382 JU 05 driven by the accused but the latter was not wearing his seat belt and when he reached a stop line, he turned left without signalling with the indicator. Witness no. 3 stated that witness no. 2 stopped the vehicle and together with witness no. 2, he approached the accused. According to witness no. 3, witness no. 2 checked the vehicle and observed that the rear registration plate lamp was not lighted and when the accused was asked to produce the triangular warning sign, he was unable to do so. Witness no. 3 further stated that the accused refused to take the FPN being issued to him.
+Witness no. 3 was duly cross-examined.
+Witness no. 4, the Court Manager of Savanne District Court, was represented by Mrs S Naiko, who gave evidence to the effect that the two FPNs issued in the name of the accused had remained unpaid. She was not cross-examined.
+Page 3 The NTA certificate for the vehicle bearing registration number 2382 JU 05 was produced by the Prosecution (Doc A).
+Case for the Defence
+The accused deponed under oath and stated that at the material time there was a traffic jam and when he reached a crossroad, several police officers were signalling.
+The accused stated that a police officer on one side signalled him to proceed and he was proceeding but then police officers said to stop his vehicle. The accused stopped his vehicle and several police officers came up to him. The accused further stated that he was wearing his seat belt and was in possession of the triangular warning sign, fire extinguisher and lamp. According to the accused, the boot of his car was full at the time but he emptied the boot and showed the police where the triangular warning sign was.
+The accused was duly cross-examined and agreed that there is a possibility that he did not switch on the left indicator. The accused denied having received FPNs.
+Analysis
+The presumption of innocence established by Section 10(2)(a) of the Constitution places a burden upon the Prosecution to prove each element of the offence with which the accused has been charged. In fact, the burden rests on the Prosecution to prove all the elements of the offence beyond reasonable doubt1. When at the close of the case for the Prosecution, a prima facie case has been clearly established against the accused, the burden then shifts on him to satisfy the Court why it should not act on the evidence adduced by the Prosecution2.
+I find that it has been established and it is not disputed that on the material date, the accused was driving the vehicle bearing registration number 2382 JU 05 at Camp Banane, Bois Chéri and he turned left from Mambahal Road. I further find that it has been established and the accused does not deny that when he was about the turn to the left he did not signal that he is going to do so. I also find it established that on the material date, the accused was stopped by the police. Whether the accused was not
+1 Boodhoo A. v The State [2004 SCJ 235]
+2 Andoo M vs The Queen [1989 SCJ 257]
+Page 4 wearing his seat belt at the material time, the rear registration plate lamp was not lighted and the accused was not carrying a triangular warning sign has been hotly disputed. On that score, I find that the evidence of witnesses nos. 2 and 3 is pitted against that of the accused. Having had the opportunity of seeing witnesses nos. 2 and 3 and the accused depone under oath, I have accordingly assessed their respective evidence and demeanours.
+I find that witnesses nos. 2 and 3 have both deponed confidently and in a clear and straightforward manner. I find that both witnesses nos. 2 and 3 have deponed in detail and their respective testimonies on the manner in which the accused was stopped and booked on the material date are consistent on all material issues. In fact, I note that despite having deponed in Court four years after the material date, both witnesses nos.
+2 and 3 have been able to recollect and repeat the registration number of the vehicle driven by the accused and their testimony in respect of the make, colour and type of vehicle is consistent with the contents of Doc A. I further note that both witnesses nos.
+2 and 3 have specified that the accused had refused to take the FPN being issued to him at the material time. Witness no. 2 has not been cross-examined and despite the fact that witness no. 3 has been cross-examined, I find that neither has wavered from their common version. In the circumstances, I find that the credibility of witnesses nos.
+2 and 3 has not been impeached and I find no reason not to rely upon their common version.
+As for the accused, I find that he has deponed under oath without hesitation, equally in detail and in an equally clear and straightforward manner. I consider that the accused did not merely make a denial of the charges against him but he has given his version of the encounter which he had had with the police on the material date. I in fact find that the accused has explained in which circumstances he was stopped on the material date, how he was made to empty his boot and he showed the police the triangular warning sign he was carrying. I further find that the accused has maintained that he was wearing his seat belt and also explained how when he had opened his boot he had seen that his rear registration plate lamp was lighted and showed same to the police. I consider that the accused’s account of the encounter which he had had with the police on the material date has remained coherent all throughout. Despite having been lengthily cross-examined, I find that the accused has firmly stood his ground for at no point in time has he wavered from his version. In the circumstances, I find that the accused’s credibility has not been impeached either and I find no reason not to rely upon his version either.
+Page 5
+In all, I find that the accused and the contravening officer and his colleague have rebutted each other’s sworn evidence in respect of the charges under count I, III and IV of the information. The credibility of neither party has been impeached. Taking into account the sum total of the evidence before me, there is in effect the word of the contravening officer and his colleague against the denial of the accused under counts I, III and IV of the information. It is in such a case, particularly, that the principle of the presumption of innocence comes into operation. The application of that principle in every criminal case is the foundation of the right of the accused person to insist that the prosecution should discharge the onus that rests upon it to prove that he is guilty3.
+Conclusion
+In light of the above, I find that the Prosecution has proved the case against the accused under count II of the information. I therefore find the accused guilty as charged under count II of the information. I otherwise give the accused the benefit of the doubt under counts I, III and IV of the information. The charges against the accused under counts I, III and IV of the information are consequently dismissed.
+A Dhunnoo (Miss)
+District Magistrate This 15th May 2025
+3 Goburdhun vs The Queen [1956 MR 503]
