@@ -1,0 +1,56 @@
+# Police v. Asyrigadoo
+
+- Court: Flacq
+- Delivered: 2025-05-26
+- Number: 2025 FLQ 137
+- Source: <https://supremecourt.govmu.org/system/files/judgment/14824556/260525-police-v-asyrigadoo-cn-376522-l-140422-ls-020525-1-s-1ppt-jnr.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/14824556>
+
+Police v. Asyrigadoo
+2025 FLQ 137
+IN THE DISTRICT COURT OF FLACQ
+In the matter of:-
+CN 3765 / 22 POLICE Informant versus KAPILDEO ASYRIGADOO Accused JUDGMENT
+A. THE CHARGE
+[1] The Accused stands charged with the offence of unlawfully smoking a tobacco product in a public place in breach of Regulations 2, 3 (1) and 7 of GN 263 of 2008, made under Sections 193 and 194 of the Public Health Act.
+[2] The Accused pleaded not guilty and was inops consilii throughout the proceedings.
+[3] The case for the Prosecution was conducted by the Police Prosecutor.
+[4] Proceedings were held in Creole.
+B. THE CASE FOR THE PROSECUTION
+[5] Only one witness deposed on behalf of the Prosecution, namely Witness No.1, PS 8260 Cheetamun, who is the contravening officer. He gave evidence to the effect that on the 15th August 2017, at 08 30, he was on duty, in police uniform at Traffic Centre in Flacq, when he saw the Accused with a lighted cigarette and smoking. The Accused was standing near the bus stand. He informed the
+Accused of his Constitutional rights, duly cautioned the Accused and informed him that he had committed the offence of smoking tobacco product in public.
+When he booked Accused, Accused replied “Excuse moi, donne moi ene chance”.
+[6] The Witness was duly cross examined by the Accused and stated under cross examination that he did not remember with which hand he was holding a cigarette but he maintained that he seen the Accused committing the offence.
+[7] The Prosecution then closed its case.
+C. THE CASE FOR THE DEFENCE
+[8] After the Prosecution closed its case, the Accused elected to give evidence under oath. He explained that it was the first time that he was seeing Witness No.1 in Court. His National Identity Card got lost in 2015. He was not at the bus stand. He explained that it is only after three to four years that the Police contacted him for enquiry purposes and he produced a document certifying that he had joined Emtel Ltd on the 14th August 2015.
+[9] During cross examination, the Accused stated that he did not have any document certifying that on the material day and at the material time, he was working. He explained that he did not know Witness No.1 and candidly stated that he had no grudge against Witness No.1. He suggested that whoever committed the offence must have handed over his lost National Identity Card to Witness No.1 Finally, he denied that he had committed the present offence.
+D. THE COURT’S ASSESSMENT
+[10] I am fully alive to the constitutive elements of the offence and do not feel the need to reproduce them here. Suffice it for me to say that I have duly considered all evidence on record as well as the testimony of Witness No.1 and the Accused.
+[11] This case boils down to only one issue: Was the Accused the very person who was contravened by Witness No.1 on the material day? Witness No. 1 replies in the affirmative whilst the Accused raises the defence of mistaken identity.
+[12] In Parbhoonath v. Queen (1982 MR 54), the Supreme Court, sitting on appeal, had this to say:
+“The first set of grounds appears to have been substantially inspired by the judgment of the Court of Appeal in England in a series of cases (R. v.
+Turnbull and ors. 1976 3 All E.R. 549) which all raised problems relating
+to evidence of identification in criminal cases. In that judgment the Court recognised that such evidence could bring about miscarriages of justice and had done so in recent years in a number of cases which, although small by comparison with the number of cases where such evidence was known to have been satisfactory, it was nevertheless desirable to reduce still further. To this end, the Court adopted in a substantial measure the recommendations of Lord Devlin's Committee on “Identification in Criminal Cases” and evolved certain guidelines for trial judges to observe when giving directions to the jury. The Court also indicated that, although those guidelines involved only changes of practice and not of law, failure to follow them was likely to result in a conviction being quashed when, on the whole of the evidence, the verdict was, in the judgment of the Court, either unsatisfactory or unsafe.
+We do not propose to reproduce in full the guidelines. These are set out at pages 551 to 554 in Turnbull (supra) and at paragraph 1349 in the 40th Edition of Archbold's Criminal Pleading Evidence and Practice. Suffice it to say that these guidelines stress the necessity, first, to warn the jury of the special need for caution before convicting the accused where his defence depends solely or substantially on mistaken identification, the reason being, inter alia, that a mistaken witness can be a convincing one and that a number of such witnesses can all be mistaken; secondly, to direct the jury to examine closely the quality of the identification evidence, that is to say, the circumstances in which the identification came to be made by the prosecution witness or witnesses (inter alia, how long did the witness observe the accused at the time of the commission of the offence, at what distance; in what light; how long was it between the original observation and the subsequent identification), thirdly, to remind the jury of specific weaknesses in the identification evidence and, lastly, to withdraw the case from the jury and direct an acquittal where the identification evidence is, in the judgment of the trial judge, poor (e.g.
+when it depends on only a fleeting glance or on longer observation made under difficult conditions) unless there is other evidence which goes to support the correctness of the identification.
+Given the mischief that could very well result from an over rigid adherence to those guidelines or from an abuse of them, a few observations are called for. Our first observation is that those guidelines were not envisaged by the Court to have the effect that no person could be convicted on evidence of visual identification alone or, in other words, that crimes could be committed with the guarantee of immunity from conviction where the evidence against the offender consisted of visual
+identification which was not supported by other evidence. What is important is that, where the quality of the evidence is good, the jury can safely be left to assess its value, even in the absence of other supporting evidence, once an adequate warning has been given about the special need for caution. Our next observation is that the Court of Appeal in England has been alive to the danger of reading into the guidelines more than had originally been intended and of artificially creating problems relating to identification evidence where none exists. In R. v. Keane 1977 65 C.A.R. 248, Scarman L. J., delivering the judgment of the Court, felt bound to say the following as a prelude to an examination of the true purport of the guidelines:
+It would be wrong to interpret or apply Turnbull (supra) inflexibly. It imposes no rigid pattern, establishes no catechism, which a judge in his summing up must answer if a verdict of guilty is to stand.
+A year later, in R. v. Oakwell 1978 1 ALL E.R. 1223 Lord Widgery C.J.
+(who had delivered the judgment of the five Judge Court in Turnbull) felt bound to say that “R. v. Turnbull is intended primarily to deal with the ghastly risk run in cases of fleeting encounters”.
+[13] I am, in the present matter, fully aware of the warning for a special need for relying on the correctness of the identification of PS 8260 Cheetamun as the case depends wholly on the identification of the Accused by PS 8260 Cheetamun. I am further fully alive to the possibility that a mistaken witness could be a convincing one.
+[14] In Court, Witness No.1 clearly identified the Accused as the very person he had booked on the material day. He explained in a clear manner the circumstances in which he booked the Accused as well as his verbal reply.
+[15] As per Witness No.1, he had booked the Accused at around 08 30. This hence implies that Witness No.1 saw the Accused in broad daylight. The encounter that he had with the Accused cannot have been a brief one. Indeed, it must have taken some time for Witness No. 1 to inform the Accused of the offence and book him for same. I therefore find that during the said exchange, Witness No. 1 had ample time to see the Accused clearly. This is unquestionably not the case of a fleeting glance.
+[16] I am fully aware that it is the contention of the Accused that most probably someone who had got hold of his National Identity Card had presented same to Witness No.1. I find this, at best, to be far fetched. At any rate, if that were true, Witness No.1 would immediately have seen from the photo on the National
+Identity Card that the person who had allegedly committed the offence was not the Accused.
+[17] Witness No. 1 saw the Accused whom he booked on the material day in person.
+Had the Accused not been that very offender, Witness no. 1 would have no reason to identify him as such in Court. The moreso as the evidence on record does not show that Witness No. 1 had any grudge against the Accused.
+[18] I find it apt at this stage to reiterate the elementary principle that crossexamination of a witness is one of the most important constitutional rights which an Accused benefits. It is through cross examination that the testimony of a witness is tested and weaknesses from the testimony the witness are highlighted.
+An Accused who, notwithstanding the fact that he is inops consilii, elects not to cross examine a witness or fails to ask pertinent questions in cross examinations, does so at his own risk and peril. The trial Court’s duty stops at informing the Accused of his constitutional rights and making sure that he understands them. The trial Court should not act as the Accused’s legal adviser.
+[19] One would have expected the Accused to question Witness No.1 how he got the name of the Accused or how could he remember precisely that it was the Accused who committed the offence after eight years later and despite having possibly booked many other offenders. The Accused failed to do so.
+[20] On the other hand, the version of the Accused simply does not hold water. The document which he adduced in Court served no purpose as it did not prove that he could not have been on the spot where he was booked by Witness No.1, on the material day, at the material time.
+[21] For all the reasons fully set forth above, I find no reason not to rely upon the version of Witness No. 1. I therefore exclude all possibility of mistaken identification of the Accused by Witness No. 1. Witness No.1 deposed in a clear, coherent and straightforward manner and I find that I can safely rely on his testimony.
+E. THE CONCLUSION
+F. In light of the above, I find that the Prosecution has proven the charge in the Information beyond reasonable doubt against the Accused and I accordingly convict the Accused.
+M. I. MITTOO Ag. District Magistrate This 26th May 2025
