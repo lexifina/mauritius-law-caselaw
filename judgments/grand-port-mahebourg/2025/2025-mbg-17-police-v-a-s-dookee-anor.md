@@ -1,0 +1,72 @@
+# POLICE v A S DOOKEE & ANOR
+
+- Court: Grand-Port (Mahebourg)
+- Delivered: 2025-07-22
+- Number: 2025 MBG 17
+- Source: <https://supremecourt.govmu.org/system/files/judgment/15512642/police-v-s-dookee-anor-judgment.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/15512642>
+
+Page 1 POLICE v A S DOOKEE & ANOR
+2025 MBG 17
+IN THE DISTRICT COURT OF GRAND PORT
+Cause No.: 2268/19 Police
+v/s
+1. Abdool Shakeel Dookee
+2. Mohamud Zafir Irfann Ramjan
+Judgment
+Both accused stand charged with the offences of (i) « Larceny two in number » in breach of Sections 301(1) and 305(1)(b) of the Criminal Code; and (ii) « Possession of property unlawfully obtained » in breach of Sections 40, 301(1) and 305(1)(b) of the Criminal Code. Under count I of the information dated 3rd June 2019, both accused stand charged with having on or about the 20th October 2016 criminally, wilfully and fraudulently, whilst being then and there two in number abstracted certain articles not belonging to themselves, to wit: sum of Rs 4,000 and some documents. Under count II of the same information, both accused stand charged with having on the same date criminally, wilfully and without sufficient excuse or justification been found to have in their possession the said articles not belonging to themselves obtained by means of a crime.
+Both accused pleaded not guilty to both counts of the information. While accused no.
+1 was represented by Me Ramdass of Counsel, accused no. 2 was represented by Me Chummun of Counsel.
+Case for the Prosecution
+Nine witnesses deponed on behalf of the Prosecution, namely ex-PS Dassoo, PS Ramjane, PS Azeer, PS Jognee, PS Dinmahamed, ex-PS Groochurn, PC Lutchman, CPL Boodnah and the complainant Mr G Ruhee.
+Page 2
+Witness no. 1, ex-PS Dassoo, gave evidence to the effect that on the 21st October 2016 at 18.35 hours, he had recorded a statement from accused no. 1 at Rose Belle Police Station (Doc H). On 30th October 2016 at 15.10 hours, he had recorded a statement from accused no. 2 at Rose Belle Police Station (Doc H1). Witness no. 1 gave further evidence to the effect that on the material date at 18.22 hours, he had proceeded to Cluny Road, Union Park, after having been informed of a disturbance thereat. On the spot, witness no. 1 observed traces of blood on the road. He carried out a search and secured a screwdriver and a mobile phone.
+Witness no. 1 stated that he then proceeded to the hospital and met with the complainant who related to him that one Mr Shakeel and another male person had assaulted him in a van and took his wallet, documents and a sum of Rs 4,000. Witness no. 1 further stated that he had viewed video footages at Indian Oil Filling Station and had seen a suspicious vehicle of the same description as the one given to him by the complainant.
+Witness no. 1 was duly cross-examined and revealed that accused no. 1 had voluntarily remitted a box and a bag to the police which were then returned to the complainant.
+Witness no. 2, PS Ramjane, gave evidence to the effect that on the 25th October 2016 at 11.10 hours he had recorded a statement from accused no. 1 at Rose Belle Police Station (Doc E).
+Witness no. 2 was duly cross-examined.
+Witness no. 3, PS Azeer, gave evidence to the effect that on the 11th November 2016 at 11.30 hours and on the 23rd November 2016 at 12.50 hours he had recorded two statements from accused no. 1 at Rose Belle Police Station (Doc F and Doc F1 respectively). On the 28th October 2016 at 12.30 hours and at 13.15 hours respectively, he had recorded two statements from accused no. 2 (Doc G and Doc G1 respectively).
+Witness no. 3 was briefly cross-examined.
+Page 3 Witness no. 4, PS Jognee, gave evidence to the effect that on the material date at 18.16 hours, he was on mobile patrol and had proceeded to Cluny Road, Union Park where he had found the complainant lying on the road. Witness no. 4 stated that the complainant had told him that two persons had bolted away in the vehicle bearing registration number 732 ZG 89 after having assaulted him. He then conveyed the complainant to the hospital.
+Witness no. 4 was duly cross-examined.
+Witness no. 6, PS Dinmahamed, produced his explanatory statement of photographs taken under his instructions (Doc D). He was not cross-examined.
+Witness no. 7, ex-PS Groochurn, produced his explanatory statement of photographs taken under his instruction (Doc L). He was not cross-examined.
+Witness no. 8, PS Lutchman, produced the photographs which he had taken in the present matter (Doc C containing Docs C1 to C13). He was not cross-examined.
+Witness no. 9, CPL Boodnah, produced the photographs which he had taken in the present matter (Doc J containing Docs J1 to J10). He was briefly cross-examined.
+Witness no. 11, Mr G Ruhee, is the complainant and he gave evidence to the effect that on the material date he had been to the place of his agent and the latter’s husband, namely accused no. 1, to fetch a massage device. The complainant stated that he spent some time there after which accused no. 1 proposed to drop him in his van. As the vehicle was not starting, accused no. 2 was called for help following which both accused and the complainant left off in the van with accused no. 1 driving, the complainant next to him in the front and accused no. 2 at the back. The complainant stated that they stopped at a filling station where he told accused no. 1 to put petrol in the vehicle and he paid for the fuel. According to the complainant, while proceeding towards Cluny, accused no. 1 stabbed him on his head with a screwdriver while accused no. 2 who was at the back strangled him with a rope.
+The complainant related that he was able to throw himself out of the van but both accused sought to run him over with the vehicle. They then stopped the van and started beating him up. The complainant stated that while he was getting stabbed in the van accused no. 1 had taken his wallet and his belongings, namely the massage
+Page 4 device and his bag containing his files, remained in the van. According to the complainant, both accused attacked him as they had a lot of debts and thought that there was a lot of money in his bag.
+The complainant was lengthily cross-examined.
+The NTA Certificate for the vehicle bearing registration number 732 ZB 89 and the PF 58 issued to the complainant were produced by the Prosecution (Doc A and Doc B respectively).
+Case for the Defence
+No evidence was adduced on behalf of the accused parties nor have they made any statement in Court.
+In his out of court statements, accused no. 1 had admitted having assaulted the complainant but denied having stolen his belongings. In his out of court statements, accused no. 2 denied the evidence against him.
+Submissions by Learned Counsel for accused no. 1
+Learned Counsel for accused no. 1 has referred to the flaws and inconsistencies in the complainant’s testimony and submitted that the latter cannot be believed. He invited the Court to dismiss the charges against accused no. 1.
+Submissions by Learned Counsel for accused no. 2
+Learned Counsel for accused no. 2 has highlighted that all throughout evidence has been ushered mainly for assault rather than for larceny. He also referred to the inability of the complainant to identify accused no. 2 during the identification exercise. Learned Counsel for accused no. 2 submitted that the Prosecution’s case fails if the identification exercise fails.
+The Law
+Page 5 The offence of larceny is provided for under Section 301(1) of the Criminal Code as follows:
+Any person who fraudulently abstracts anything not belonging to himself shall commit larceny and be liable on conviction to imprisonment, and to a fine not exceeding 100,000 rupees.
+Section 305(1)(b) of the Criminal Code further provides as follows:
+(1) The punishment of penal servitude shall be applied to any person convicted of the crime of larceny attended by any one of the following circumstances-
+…
+(b) where the larceny has been committed, or where the assault upon any person with intent to rob him, has been made by 2 or more individuals;
+Analysis
+The presumption of innocence established by Section 10(2)(a) of the Constitution places a burden upon the Prosecution to prove each element of the offence with which the accused has been charged. In fact, the burden rests on the Prosecution to prove all the elements of the offence beyond reasonable doubt1.
+I find that it has been established and it is not disputed that certain articles belonging to the complainant, namely a bag and a massage device, had been secured from accused no. 1. The latter has, in his out of court statements, voluntarily and unequivocally admitted having assaulted the complainant. Whether both accused parties had in fact stolen the complainant’s belongings is however hotly disputed. On that score, the complainant was the main witness for the Prosecution and having had the opportunity of seeing him depone under oath, I have accordingly assessed his evidence and demeanour.
+It is the case for the Prosecution and the version of the complainant, that while he was travelling with both accused in a van, they assaulted him and accused no. 1 stole his
+1 Boodhoo A. v The State [2004 SCJ 235]
+Page 6 wallet containing money, and his bag and a massage device remained in the van when he threw himself out of the vehicle and fled. The complainant, I find has deponed in great detail about the circumstances in which he had visited the place of accused no.
+1 on the material date, how he came to travel in the van with both accused, how he was assaulted and fled for his life. I however find that as much as he deponed in detail about the assault he was subjected to by both accused, his testimony about his wallet having been stolen by accused no. 1 was more akin to an afterthought. The charge against both accused parties under count I of the information is specifically that of larceny whilst being two in number. The articles which both accused are charged with having stolen from the complainant are a sum of Rs 4,000 and some documents.
+However, the complainant, far from principally explaining how the two accused parties stole those articles from him, extensively deponed as to the assault perpetrated upon him. On that material issue, I have also found the complainant’s testimony in Court to be inconsistent with the complaint which he had made to the police. Indeed, in Court, the complainant stated that while stabbing him, accused no. 1 took his wallet containing money. He also stated that there was no money in his bag but documents.
+In his complaint to the police, however, the complainant has related that before stabbing him, accused no. 1 snatched his bag which contained his money and documents.
+In addition, during the course of cross-examination, a number of inconsistencies in the different versions given by the complainant to the police came to light. Although not every inconsistency in the complainant’s various statements to the police is material in the present case, I have also found his version of the incident which had occurred on the material date to be flawed. Indeed, had both accused had the intention of committing a larceny upon the complainant, it is more plausible that they would have waited for him to deliver the massage device, obtain more money and then commit the larceny. Moreover, had both accused had the intention of stealing the complainant’s belongings, once he had thrown himself out of the van leaving his belongings in the vehicle, I fail to see why the accused parties would continue pursuing him in the van, alight from the van and continue assaulting him. I also fail to see why the two accused parties would assault the complainant with the brutality that he has described, pursue him and continue assaulting him when they had easily outnumbered him in the van itself and could have simply stolen his belongings.
+In all, I consider that the complainant has cut a poor figure in Court and his version cannot be believed. The moreso as he had failed to identify accused no. 2 during the
+Page 7 identification exercise carried out a week after the alleged incident. I do bear in mind that the third occupant of the van on the material date, was sitting at the rear while accused no. 1 was driving the vehicle with the complainant next to him. In addition, the complainant was being pursued and running for his life at the material time.
+However, I find that it is not a fleeting glance in difficult circumstances which the complainant had had of the person who had accompanied accused no. 1 and himself in the van on the material date. Indeed, while they were pushing the van, the complainant had had sufficient time to see that person and while they traveled all the way from Plaine Magnien to Cluny, he could not have remained oblivious to his presence and appearance. I therefore find that the complainant’s ill health or the fact that accused no. 2 had allegedly shaved his beard or cut his hair, cannot explain the complainant’s failure to positively identify him during the identification exercise. In addition, I cannot be oblivious to the effect that seeing accused no. 2 sitting in the dock in Court on various occasions may have had upon the complainant’s mind. In the circumstances, I find that the complainant’s failure to positively identify accused no. 2 during the identification exercise as the very person who had travelled with accused no. 1 and him has remained unexplained. I find that it would therefore be most unsafe to rely upon the complainant’s testimony in respect of accused no. 2.
+I do bear in mind that accused no. 1 does not deny that a bag and massage device belonging to the complainant was recovered from him. I however find that the Prosecution has not been able to establish beyond reasonable doubt that these articles had been abstracted from the complainant by accused no. 1 with the required mens rea. I also find that the Prosecution has not been able to establish beyond reasonable doubt whether these articles had been carried off by either or both accused parties by means of a crime or misdemeanour or whether they had been left behind by the complainant.
+Conclusion
+In light of the above, I find that the Prosecution has not been able to prove the case against both accused parties under both counts of the information. The charges against the two accused parties under both counts of the information are therefore dismissed.
+A Dhunnoo (Miss)
+Page 8 District Magistrate This 22nd July 2025
