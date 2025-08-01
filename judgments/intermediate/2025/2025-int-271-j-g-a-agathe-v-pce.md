@@ -1,0 +1,42 @@
+# J. G. A. Agathe v Pce
+
+- Court: Intermediate
+- Delivered: 2025-08-01
+- Number: 2025 INT 271
+- Source: <https://supremecourt.govmu.org/system/files/judgment/16002288/j-g-agathe-v-pce.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/16002288>
+
+J. G. A. Agathe v Pce
+2025 INT 271
+CN 375/23 IN THE INTERMEDIATE COURT OF MAURITIUS (Criminal Division)
+In the matter of: -
+Jean Gary Alfredo AGATHE
+v/s
+Police
+RULING 1. This is an application for a change of plea. The applicant stands charged under the present Information together with another accused party, one Jean Steeve Begue for an offence of sequestration in breach of sections 258(1) & (3)(a) of the Criminal Code.
+The legal principles
+2. It is a well settled principle that if a charge is read over to an accused party in a language, he understands then he is presumed to have understood the exact nature of the charge read to him vide Luk v R (1987 MR 25) and Babeea v W (1981 MR 67). Nevertheless,
+before a conviction is reached at any stage of the proceedings, an accused party may change his plea from one of guilty to not-guilty. As highlighted by the Supreme Court in the case of Udhin v ICAC & Anor (2015 SCJ 229) citing S v Recorder of Manchester
+(1971) AC 481, this discretionary power should be used by the Court in clear cases and sparingly. The motion may be favourably entertained by the Court, should it be satisfied that the guilty plea was entered on a mistake of fact or of law or when the plea appears to be unclear, ambiguous and equivocal vide Sookun v Queen (1982 MR 230).
+3. In the case of Lalloo v State (2011 SCJ 391) whilst reiterating the principles of Sookun
+(supra), Isidor v Q (1982 MR 262) and Vyraven v State (1995 MR 128), the Supreme Court pressed on the fact that the Court, upon considering “whether to allow a change of plea to one of not guilty, should be mindful of the presumption of innocence and of an accused’s fundamental right to a fair trial. It is therefore vital for the Court to ensure that he understands the nature of the charge against him before he pleads to it”. The Court further laid emphasis that a change of a plea will not be granted at the mere asking as the accused needs to “satisfy the Court that he has made a genuine mistake of fact or law…or when his plea of guilty appears to be unclear, ambiguous and equivocal”. Thus, a cautious approach must be adopted in the Court’s assessment of the facts before exercising its discretion. [Emphasis is added]
+The factual background
+4. On 10 October 2023, the applicant appeared before the Intermediate Court for the first time and his confederate was absent. The records show that a prohibition order was lodged against him and he elected not to retain services of Counsel. The Information was then read over to him in creole and he entered a guilty plea. Later during the course of the day, the second accused party attended Court, he entered a non-guilty plea and moved for time to retain services of Counsel.
+5. The matter was then called on 24 October 2023 in the presence of both parties, the second accused party filed a letter from his Counsel and the applicant then indicated to the Court that he also wishes to retain services of Counsel. He was then granted time to file letter of Counsel. On 13 November 2023, the applicant was represented by Counsel and a motion for change of plea was made on the basis that the applicant was confused at the time his
+plea was being recorded as the proceedings were held in English. The prosecution objected to the motion and the matter was then fixed for argued.
+6. For the purposes of the argument, the applicant gave evidence. He explained that he studied up to the 6th grade at primary school and was not a successful student. He confirmed that the charge was read over to him, he was panicked and did not understand the charge as read over to him. Under cross-examination, the applicant confirmed that the charge was read over to him in Creole but maintained that he was panicked. He was further questioned as to whether he complained about the situation to the Court. However, he could not answer this question as he could not recall. He maintained that he did not understand the charge but acknowledged having pleaded guilty.
+7. Of note, it is only on rare occasions that the Court’s discretion has been used in our jurisdiction. An analysis of the approach adopted is important. In the case of Vyrapen
+(supra), the accused moved for a change of plea on the basis that he did not understand the charge as he was sick and confused. On appeal, the Supreme Court upheld the decision of the trial court’s not to allow a change of plea. Likewise, in the case of Udhin
+(supra), the Court’s discretion was not exercised. In that case, the accused party who was not a Mauritian was asked to plead in the absence of an interpreter. The Court considered that as the accused party was fluent in Creole. The Court was satisfied that the accused nevertheless understood the nature of the charge put to him. Hence, the Supreme Court maintained that the plea was not equivocal.
+8. The situation was different in the case of Mooneeram v State (2014 SCJ 284). It was a case where the applicant was attending Court for another matter i.e. a social enquiry report which was to be filed. On that very day whilst he was in Court, he was asked to plead to another charge under a separate Information for which he had no prior knowledge. He was confused by such a situation and entered a guilty plea. He retained the services of Counsel who immediately made representations on his behalf, and evidence of the court proceedings held on that very day was adduced to support the motion for change of plea.
+Based on the above, the Supreme Court held that such circumstances were enough to render the plea of an accused party equivocal warranting a change of plea to be allowed.
+9. In the present matter, it stood unrebutted that the applicant is an uneducated person and was inops consilii at the time he was asked to plea. His motion for a change of plea is
+based solely on his evidence given in Court and the manner in which he reacted upon the charge being read over to him.
+10. Based on the principles mentioned above, it was for the applicant to satisfy the Court, that he made a mistake of fact or law. However, after a careful assessment of the applicant’s testimony in Court, I am not convinced that his contentions are plausible and that they should be retained. Although, the motion for the change of plea was initially based on the fact that the applicant was confused at the time he entered his plea as the proceedings were held in English, this contention was not canvassed for the argument purposes. On the contrary under cross-examination, the applicant admitted that the charge was read over to him in Creole.
+11. I am of the view that the Court’s records, stand unrebutted and that the charge was read over to the applicant on the material day in a language which he could understand.
+Although the applicant might not be conversant with the court procedures, he made no mention of any reason why he could not inform the Learned Magistrate of his state of panic before or after the recording of the plea. It was raised by the defence that the applicant could not make any complaint to the Court as he was not represented by Counsel. I am of the view that even in cases where an accused party is not represented, it is always open to him to draw the attention of the Court to any aspect which he does not understand or does not feel comfortable with. It is worth noting that in the present matter, although the applicant had already indicated his intention not to retain services of Counsel, he nevertheless moved at a later stage that he be given time to retain services of Counsel.
+This motion was entertained by the Court and he was subsequently given the required time needed. I therefore cannot retain the proposition of the defence on that aspect.
+12. Applying the legal principles referred above, the applicant is presumed to have understood the exact nature of the charge. I am of the view that it is not enough, for the applicant to allege that he was panicked to prove that he made a mistake of fact and law or that his plea was not clear, ambiguous and equivocal. In view of the above, I decline to grant the motion for the change of plea.
+Delivered this 01 August 2025
+M. Lambert-Henry (Mrs)
+Intermediate Court Magistrate
