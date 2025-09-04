@@ -1,0 +1,39 @@
+# Police v M C F Seblin & Ors
+
+- Court: Flacq
+- Delivered: 2025-09-04
+- Number: 2025 FLQ 270
+- Source: <https://supremecourt.govmu.org/system/files/judgment/16334722/police-v-m-c-f-seblin-ors.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/16334722>
+
+Police v M C F Seblin & Ors
+2025 FLQ 270
+IN THE DISTRICT COURT OF FLACQ
+Cause No: 2034/2023 In the matter of:
+POLICE V 1. MARIE CHRISTINE FLORISE SEBLIN 2. MARIE ANGELITA BONTEMPS 3. JEAN FABRICE SEBLIN JUDGMENT THE CHARGE 1. All three accused have been charged with the offence of insult under 1 count each in breach of section 296(a) of the Criminal Code. They all pleaded not guilty and were not legally represented. At the end of the trial, accused no.3 changed his plea from not guilty to guilty under count 3.
+THE PROSECUTION’S CASE 2. Witness no.1, PC 9976 Bhoobunboy, stated that he interviewed accused no.1 on 24.10.21 after the latter was duly informed of her constitutional rights, the charges against her and cautioned. The accused denied the charge and declined to give a defence statement.
+3. Witness no.3, PC 11197 Boyjoo, identified, read and produced a defence statement which he recorded from the accused no.2 on 27.09.2021 after explaining to her the charges, her constitutional rights and duly cautioning her wherein the latter denied the charges against her.
+4. Witness no.2, PC 2814 Dhurrun, stated that he interviewed accused no.3 on 18.09.2022 after the latter was duly informed of his constitutional rights, the charges against him and cautioned. The accused denied the charge and declined to give a defence statement.
+5. The version of witness no.2, Mr. Jean Daniel Rosalba, is that on 26.09.2021 at 19 30 hours , he was on the balcony of his house at Argy Flacq. He reproached accused no.1, his sister about an issue, when the latter threatened her as follows : “alala to pou res dan lacour. Mo faire toi sorti dans lacour la”. Accused no.2, her younger sister, uttered “sorti liki torma, mo nombreux zordi. Nou pou kass to liki zordi” to him. Accused no.3, his nephew told him “to zour mo mama liki torma. Sorti dehor mo pou touye toi langet torma”. Witness no.2 felt humiliated. He was duly cross-examined by accused no.1 and no.2.
+6. The prosecution did not call witness no.5 and closed its case.
+THE CASE FOR THE DEFENCE 7. All three accused testified under oath. Both accused nos.1 and 2 denied the allegations during the course of investigations and deponed under oath explaining that they never swore at witness no.4. Accused no.3 admitted to having sworn at witness no.4 during cross-examination.
+THE LAW 8. Section 296 (a) of the Criminal Code provides that:
+“Any injurious expression or any term of contempt or invective, or other abusive language, not carrying with it the imputation of a fact, is an insult (‘injure’) and any person who is guilty of the offence shall be liable to the following penalties –.
+where the offence is committed by means of words, exclamations or threats made use of in public, a fine not exceeding 50,000 rupees” 9. The constitutive elements of the offence of insult are that there must be an injurious expression; or a term of contempt; or invective; or abusive language addressed to some person or corporation by means of words, exclamations or threats.
+10. The words used must not carry with them the imputation of a fact (Bundhoo v The State ( 2001) SCJ 60).
+11. It was held in Coonjan v. The Queen (1978) MR 137 that “an ordinary sensible man knows an insult when he sees or hears it.” 12. The requisite mens rea is a malicious intent which is however presumed in expressions which are injurious or offensive per se «jusqu’à ce que l’auteur du propos eût prouvé qu’il ne voulait pas injurier la personne à laquelle il l’a adressée» ( Morel v. Couve 1912 MR 78).
+ANALYSIS 13. I have considered all the evidence on record.
+14. With respect to cases of insult, our jurisprudence has established that prosecution witnesses do not need to repeat verbatim the words averred in the information especially when taking into account the time lapse between the commission of the alleged offence and the time that a witness depones in court. The court needs to be satisfied that the words mentioned by the witness in court are essentially to the same effect and convey the same idea and expression of abuse as the words set out in the information (Rumjon M. R. V The State 2016 SCJ 315).
+Count 3 15. Accused no.3 has pleaded guilty under count 3 and admitted to having sworn at witness no.4 as alleged during cross-examination. Hence, I accordingly find him guilty as charged.
+Count 1 16. With respect to accused no.1, it has been averred under count 1 that the accused allegedly used invective words against witness no.4 - to wit: “to arete faire mari dans sa la cour la, mo pour casse to liki mo pou monter toi”.In court, witness no.4 stated that accused no.1 told him “alala to pou res dan lacour. Mo faire toi sorti dans lacour la”. In comparing what has been averred in the information and what witness no.4 stated in court, I find that the variance is substantial in this matter given that the testimony of witness no.4 did not address any of the invective words allegedly uttered by the accused as per count 1.
+In light of the above, and the denial of accused no.1, I find that the prosecution has failed to prove count 1 beyond reasonable doubt against accused no.1.
+Count 2
+17. Coming to count 2, I note that in the information, it has been averred that accused no.2 allegedly used invective words against witness no.4 - to wit: “to ene noire fam, mo pou casse to liki zordi nou montrer toi qui nou eter”. In court, witness no.4 stated that the accused no.2 told him: “sorti liki torma, mo nombreux zordi. Nou pou kass to liki zordi”.
+18. There is a variance between what has been averred in the information and the testimony of witness no.4. The question is whether the variance in the present case is ‘slight’ or ‘substantial’. In comparing what has been averred in the information and what witness no.4 stated in court, I find that the variance is not substantial. This is because the invective expressions “pou casse to liki zordi” as averred in the information tallies with the version of witness no.4 in court. I find that these expressions do not carry with them the imputation of a fact. Having seen and heard witness no.4 depone before me, I find his version plausible.
+19. On the other hand, accused no.2 has denied the charge throughout her defence statement and under oath in court. She confidently maintained that she never swore at witness no.4 during cross-examination. She appeared convincing, and her version seems equally plausible.
+20. Therefore, in this matter, the sworn evidence of the sole prosecution witness and accused no.2 rebut each other. I find the present matter to be a fit and proper case to apply the principle of the presumption of innocence as laid out in Goburdhun v The Queen 1956 MR 503, where it was held that:
+“When, therefore, the sum total of the evidence in the case is taken into account, there was, in effect, the word of the victim as against the denial of the appellant. It is in such a case, particularly, that the principle of the presumption of innocence comes into operation. The application of that principle in every criminal case is the foundation of the right of the accused person to insist that the prosecution should discharge the onus that rests upon it to prove that he is guilty.”
+21. In the given circumstances, the court is therefore satisfied that the benefit of the doubt should be given to the accused no.2 under count 2.
+CONCLUSION 22. For all the reasons given in this judgment, I dismiss counts 1 and 2 respectively and I find accused no.3 guilty as charged.
+Y. Ramsohok
+Senior District Magistrate Date: 04.09.25
