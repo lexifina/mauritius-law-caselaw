@@ -1,0 +1,37 @@
+# Police v. Pierre Alexis Etienette
+
+- Court: Intermediate
+- Delivered: 2025-09-30
+- Number: 2025 INT 303
+- Source: <https://supremecourt.govmu.org/system/files/judgment/16321250/police-v-pierre-alexis-etienette.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/16321250>
+
+Police v. Pierre Alexis Etienette
+2025 INT 303
+IN THE INTERMEDIATE COURT OF MAURITIUS
+CN: - 1093/18 In the matter of: -
+Police v.
+Pierre Alexis Etiennette JUDGMENT
+Accused stands charged with the offence of wilfully and unlawfully commit the crime of rape upon another person in breach of section 249 (1) of the Criminal Code. Accused pleaded not guilty and was represented by counsel.
+The case for the prosecution rested essentially on the testimony of the declarant who deposed to the effect that in or about April or May 2012, she went to the place of the accused, whom she identified in court and who she stated was her uncle. She explained that the accused had asked her to come to his new house, situated at Pont St Louis Pailles, to supervise works to be carried out by Mauritius Telecom. When she went there, she found out that there were no works and met with the accused, who asked her to help him with moving his belongings. They went to his old house situated near Domaine Les Pailles, where the accused pulled her inside a bedroom, pushed her on the bed, held both her hands with one hand, pulled his shorts, lifted her dress, then inserted his penis in her vagina and had sexual intercourse with her. In December 2012, she related what had happened to her to her paramour and in 2016 she reported the case to the police.
+Mr Christopher Nando Sockalingum deposed in court and stated that the declarant is his paramour. He confirmed that the declarant related that the accused had raped her some seven
+months afterwards. He explained that he had noticed that the declarant was drinking more and when being asked question would cry. He stated that in 2016, the declarant went to a party and saw the accused and then decided she would report the case.
+The accused did not adduce any evidence. In his unsworn statement given under caution to the police, the accused denied the charge levelled against him. He explained that the declarant did help him with moving his belongings on the material day but that she left afterwards and there was no incident.
+Learned counsel for the accused submitted that the case rests on the evidence of the declarant. Firstly, it was submitted that the delay in reporting the case affects the credibility of the declarant and there are four versions which were given to explain the delay. Secondly, the information states that the offence occurred at Cite St Louis Pailles, which is the new address of the accused and not where as per the version of the declarant, the offence took place. Third, certain inconsistencies were put by the prosecution to the declarant. Fourth, it is the contention of the defence that the version of the declarant is physically impossible taking into account the size of the accused. Fifth, the version put to accused is different from the version of the declarant in her statement.
+Learned State Counsel submitted for her part that the prosecution has proved its case beyond reasonable doubt because the firstly, declarant was a straight forward witness and was not undermined in cross examination. Secondly, the version of the declarant to explain the delay in reporting the case was corroborated by the version of the paramour of the accused. Thirdly, there was no evidence which was put forward regarding the physical size of the accused.
+Fourth, it was submitted that any inconsistencies were minor ones which did not affect the credibility of the declarant.
+Section 249(1) of the Criminal Code provides that: “Any person who is guilty of the crime of rape, shall be liable to penal servitude for a term which shall not be less than 10 years.”
+We further read from Garçon Code Pénal Annoté, Tome I, livre III, page 844, note 14, on the three main elements of rape, that is;
+“1. La conjonction sexuelle normale et illicite ;
+2.L’emploi de la violence ou plutôt l’absence de consentement de la femme ; et 3. L’intention criminelle de l’agent.”
+We have considered the evidence adduced as well as the demeanour of the witnesses and we are satisfied that the prosecution has proved all the elements of the offence beyond reasonable doubt. We find that the declarant was a reliable witness inasmuch as (1) she deposed in a straight forward manner and she was not materially shaken under cross examination; (2) we have given due consideration to certain inconsistencies which were highlighted in the course of the trial most notably, with the fact that she did not mention in court that the accused put his hand on her mouth as per the version put to the accused in his statement; (3) we have also taken into account the fact that the declarant only reported the matter in 2016. We note that her version is that it was following the baptism of her nephew where she noticed that the accused acted normally as if nothing had happened that she decided to report the case. This was confirmed by her paramour Mr Sockalingum in court. We do not find that the inconsistencies which were highlighted to materially undermine the version of the declarant on the main part of her evidence namely the rape itself. We refer to G Saman v. The State 2004 SCJ 3 which held the following; “Not every inconsistency is serious and material and inconsistencies need not affect per se the appreciation by a trial court that a particular witness’s testimony is true”; (4) we find there is no evidence before us to safely conclude that the acts and doings of the accused as per the version of the declarant were impossible taking into consideration the physical attributes of the accused and (5) we find the version of Mr Sockalingum to the effect that the declarant was psychologically affected in that she would drink more and cry when asked about what had happened to her to support the version of the declarant.
+We have also considered the submission of learned counsel to the effect that as per the information it is alleged that the offence occurred in the new house of the accused, situated at Cite St Louis Pailles. We note from the statement recorded under caution from the accused that whilst the offence as put to the accused was alleged to have occurred at Cite St Louis, Pailles, the accused stated that he lived at Chemin Roland Maurel, Pailles and moved to a new house at Pont St Louis, Pailles. We are satisfied from the evidence before us that the
+incident occurred in the house situated at Chemin Roland Maurel, Pailles, the one the declarant described as near to Domaine Les Pailles. We do not find the variance with the information to cause any prejudice to the accused as he was fully aware of the charge against him and we therefore propose to cure this variance by substituting “Cite St Louis, Pailles” with
+“Chemin Roland Maurel, Pailles”. [Vide Venkiah v. The Queen 184 MR 62]
+Finally, we have addressed our mind to the need to treat the uncorroborated evidence of the declarant with caution in view of the nature of the offence but are of the view that for the reasons highlighted above we can safely rely on her version.
+For all the above reasons we find the accused guilty as charged.
+S Chui Gunness
+R Sewpal Ramdhur Ag Vice President
+Magistrate
+[Judgment delivered by S Chui Gunness (Mrs) Ag Vice President, Intermediate Court, Criminal Side]
+[Judgment delivered on 30th September 2025]
