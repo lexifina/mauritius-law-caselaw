@@ -1,0 +1,48 @@
+# Police v Kreepanand POTHIAH
+
+- Court: Black River (Bambous)
+- Delivered: 2025-10-15
+- Number: 2025 BMB 77
+- Source: <https://supremecourt.govmu.org/system/files/judgment/16476002/pce-v-pothiah.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/16476002>
+
+Police v Kreepanand POTHIAH
+2025 BMB 77
+BEFORE THE DISTRICT COURT OF BLACK RIVER In the matter of:
+Provisional cause number 967/2023 Police V Kreepanand POTHIAH RULING 1. The applicant is provisionally charged under the present information dated 13th July 2023 for an alleged offence of conspiracy to commit money laundering, pursuant to sections 3, 4 and 8 of the Financial Intelligence and Anti-Money Laundering Act.
+2. The applicant has, through his legal representative, moved that the present provisional charge be struck out on the ground of inordinate delay.
+3. The motion is resisted by the prosecution and arguments were conducted by State Law Officer.
+4. The particulars provided as per the provisional charge are that the accused did unlawfully agree with one person in the month of February 2021 to engage in a transaction that involves property to wit: a pleasure craft which is derived from a crime.
+5. The enquiry officer deposed as to the brief facts and circumstances which brought about the arrest of the applicant. On the 12th July 2023, a speed boat bearing registration number PPC5644 OL 12 was found unattended in Reunion Island. Near the boat, a parcel weighing 99kg of suspected cannabis was found. The ADSU Head Quarters in Mauritius was informed of same and an enquiry was started. The total value of drugs was estimated at Rs118 million.
+6. The applicant was arrested and provisionally charged on the 13th July 2023 and was bailed out on the same day.
+7. The enquiry revealed that the boat belonged to one Mr Louis Kevin Louis who purchased it from the applicant on 8th May 2023 for a sum of Rs600,000. Moreover, the applicant himself purchased the boat from a French national Mr Samson Laurent Bernard George on the 9th February 2021 for a sum of Rs900,000 and the purchase price was paid in three instalments of Rs400,000, Rs400,000 and Rs100,000.
+8. The enquiry officer stated that the applicant was used as a “prête-nom” for his nephew Mr Davish Osa-Appadoo when the boat was purchased in 2021.
+9. The applicant, his nephew Mr Osa-Appadoo, and one Mr Dick were present on the day of the purchase in 2021 and the same persons were again present on the day of the sale in 2023.
+10. The police believe that there are 4 suspects in this case, namely the applicant, his nephew Mr Osa-Appadoo, Mr Louis (the purchaser of the boat) and the said Mr Dick.
+11. Defence statements have already been recorded from the applicant and further statements have to be recorded from him following new elements that have cropped up following the questioning of Mr Samson.
+12. The enquiry officer stated in court that the case file was only referred to him two months ago and that Mr Samson could only be traced out in July 2025. As for Mr Dick, the latter has remained untraceable so far.
+13. In cross-examination, the enquiry officer clarified that although the applicant had already sold the boat to Mr Louis in May 2023, the change of ownership of the boat had not yet been done. He explained that Mr Louis had some repairs to make to the boat and in the end, he did not have the means to transfer the ownership of the boat in his name. Furthermore, Mr Louis reported a case of larceny of the boat prior to the boat being discovered in Reunion Island.
+14. The enquiry officer was unable to state whether there was any link between the applicant and the discovery of drugs which sparked the ongoing enquiry. It was put to the enquiry officer that the only reason why the applicant was provisionally charged
+was because he was at some point in time the owner of the boat which was used in a drug-related activity.
+15. At the close of the Respondent’s case, the applicant deposed under oath and claimed that it was Mr Louis who did not transfer the ownership of the boat in his name. He also stated that he had nothing to do with this case and promised to cooperate with the police. He mentioned that this case was causing him prejudice as he has to report weekly and that his son was being bullied at school and eventually had to change school.
+16. I have considered the evidence elicited by both the prosecution and the defence. I have considered the explanations given by the enquiry officer to justify the lapse of time.
+17. First of all, it is quite apparent that the accused is provisionally charged for having engaged in the purchase of a pleasure craft in 2021 whereas the enquiry which is ongoing is in relation to the seizure of 99kg of suspected cannabis in Reunion Island in July 2023.
+18. As at July 2023, the applicant was no more in possession of the pleasure craft. It is undisputed that he had already sold the pleasure craft to one Mr Louis in May 2023, although the said Mr Louis had not yet transferred the boat in his name. Moreover, the enquiry officer also stated that the said Mr Louis reported the larceny of the boat prior to the boat being found in Reunion Island.
+19. The enquiry officer has, during cross-examination, stated that the enquiry was still ongoing and that he could not answer whether there was any link between the accused and the discovery of drugs in Reunion Island. It was also put to the enquiry officer that the sole reason why the applicant is presently provisionally charged was because he was at some point in time associated with the sale of the boat in question. He was further pressed with questions and in the end the enquiry officer conceded that there was no such allegation that the applicant was implicated in the drug related activity in Reunion Island.
+20. Based on these answers in cross-examination, it is quite apparent that the enquiry sparked with the discovery of the boat in Reunion Island in July 2023 and the police
+are enquiring into an alleged offence of conspiracy to commit money laundering at a time when the provisionally charged accused purchased the boat back in 2021.
+21. The police have not adduced any evidence or any circumstance from which the court could infer that the alleged conspiracy in 2021 and the drug related activity in 2023 were somewhat connected.
+22. Consequently, when the court considers the whole of the testimony of the enquiry officer, it turns out that there are parallel investigations going on. However, since July 2023 up to now, the police have not completed the enquiry in relation to the present provisional information.
+23. It is true that the enquiry also revolves around the discovery of the boat in Reunion Island, however the provisionally charged accused has been brought to court on a provisional information for an offence of conspiracy which dates back to 2021. The enquiry officer has failed to justify why it is taking so much time for the police to enquire into the purchase of the boat in 2021 by the accused.
+24. As an arbiter between the executive and the interest of the accused, the court should be satisfied of the reasons behind the lapse of time that has already elapsed. In the present case, no indication has been given as to the efforts put in by the police to locate a fourth suspect who has remained untraceable for two years. It is quite unacceptable that an enquiry is left hanging for two years because one of the suspects cannot be traced out by the police. The court is not satisfied with the explanations to justify the delay in the present case.
+25. Moreover, one of the tests of reasonable suspicion is the objective standard of the dispassionate bystander as laid down in the case of Manraj & Ors v ICAC 2003 SCJ 75, as follows:
+“Reasonable suspicion”, in contrast to mere suspicion, must be founded on fact. There must be some concrete basis for the officer’s belief, related to the individual person concerned, which can be considered and evaluated by an objective third person.” …
+“Reasonable suspicion” is no instinct, allows no guess, no sixth sense. It is scientific.
+It has to find support on facts, not equivocal facts but facts consistent with guilt. All that
+an investigatory authority may do with its hunches is keep the person under observation but it cannot act on it.”
+“An officer who had a hunch or instinct might well be justified in keeping the person under observation but additional grounds would be needed to bring suspicion to the level of reasonable suspicion.”
+26. To the eyes of the objective bystander, it appears that the present accused has become tangled in this enquiry because he was at some point in time the owner of the boat which was found connected with a drug-related activity in Reunion Island.
+27. When the court takes the answers that the enquiry officer candidly gave in crossexamination, it is apparent that there is very little to link the provisionally charged accused with the drugs discovery in Reunion Island in 2023 and that the only way the accused could be entangled in this case was because he was once the owner of the boat in question. The worse part is that the police have enquired into this alleged offence of conspiracy for two years and the enquiry is not over yet.
+28. For all these reasons, I decide to exercise my discretion to strike out the present provisional charge. All conditions attached to same henceforth lapse.
+29. This does in no way preclude the police from continuing their enquiry and to submit their full report to the office of the Director of Public Prosecutions for an advice thereon.
+M I F NATHIRE Ag Senior District Magistrate This 15th October 2025
