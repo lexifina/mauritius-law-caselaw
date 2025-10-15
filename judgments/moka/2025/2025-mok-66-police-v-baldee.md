@@ -1,0 +1,50 @@
+# police v baldee
+
+- Court: Moka
+- Delivered: 2025-10-15
+- Number: 2025 MOK 66
+- Source: <https://supremecourt.govmu.org/system/files/judgment/16472742/police-v-baldee.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/16472742>
+
+police v baldee
+2025 MOK 66
+IN THE DISTRICT COURT OF MOKA
+Cause No:980/21
+In the matter of :
+Police v 1. Bheesham BALDEE
+2. Khersing BALDEE
+JUDGMENT
+Introduction:
+Accused are charged with the offence of assault in breach of section 230(1) of the Criminal Code. They have pleaded not guilty and were not represented. The particulars of the information read as follows : on the 15.7.17, the accused committed an assault upon one Chandan Soomirtee.
+Case for the Prosecution:
+The prosecution called PC Antoinette, the police officer who recorded the declaration of the declarant. He stated having inserted at the footnote injuries seen on the declarant i.e a bleeding injury on left shoulder. No pf 58 was produced. The witness was not cross examined.
+PC Jeetun was called and he produced the defence statements of both accused. In their defence statements, both accused stated that they were not in good terms with the declarant. The witness was not cross examined.
+The declarant then deponed. He stated that he was leaving his house on 15.7.17 at around 8 a.m and he took his motorcycle. Accused no.1, who he identified in court as Mahesh Baldee, his neighbour, was standing on the roof of his house and from above, spitted on him. He stopped and upon queried as to why he did that, accused no.1 came down and started insulting him. Declarant averred that the accused no.1 held him and pushed him and the declarant fell down with his motorcycle. Accused no.1 started to strangulate him. He narrated that the accused no.2, who was in his house found on the ground floor and is the brother of accused no.1 came and started to hit him with his hands. He was injured on his neck and on his body. He went to the police and showed how he got injured. When he was heading to the police station,
+accused no.1 took a metal bar and ran after him and accused no.2 also followed him. He stated that both accused hit him.
+In cross examination, the declarant maintained that the accused no.1 spit and hit him. He denied that he was the one who spitted on accused no.2 when he was waiting for his transport. He stated that he was injured on his body when the motorcycle fell on him.
+The mother of declarant was called as a supporting witness. She stated that she was in her house and her son was going to work on his motorcycle and she saw her son coming back. However before he came back, she heard noises on the road. She did not know her son was involved. She stated that it was when he came back that she realised that an incident occurred. At this point, prosecutor moved to put her previous inconsistent statement to her as she was departing from same. Following this, she stated that she went on the road and saw accused no.1 and accused no.2 who are her neighbours, running after her son who was on his motorcycle. Accused no.1 had a metal bar in his hand. Again her statement was put to her where in it she had stated having seen accused no.1 hitting her son with a piece of wood on his shoulder. She could not say whether she had stated so.
+In cross examination, she conceded having never seen any of the accused assaulting her son and only saw them running after him with a metal bar. She denied that it is a false case.
+Case for the Defence:
+From the dock, both accused stated that it was a false case reported against them and that they never assaulted the declarant.
+Analysis:
+The burden is on the prosecution to prove beyond reasonable doubt that the two accused have assaulted the declarant. The case for the prosecution clearly lies mainly on the evidence of the declarant. I have duly considered all the evidence before me and have clearly analysed and assessed same. The parties are next door neighbours and from what it transpired in court clearly they are not in good terms.
+Version of the declarant
+I had the benefit of watching the declarant depone and he did not strike me as being a witness of truth. It was very apparent from his demeanour when deponing that he loathed the two accused.
+I note that the version that is put to an accused party when recording his defence is presumably the very version of the declarant as it appeared in his statement to the police. When the declarant deponed in court, he has without any justification, departed on a crucial aspects of his testimony from his previous statement to the police in order to come up for the first time with a new version in court. There were material discrepancies in the way the incident occurred and escalated, the nature of assault, the weapon used, the involvement of each accused and the injuries allegedly sustained by the declarant.
+Accused No.1 This court is faced, on the one hand, with the version of the declarant made under oath and on the other, the unsworn version of the accused no.1 from the dock and found in his out of court statement to the police. The version of the declarant in Court regarding the assault allegedly committed on his person was totally different to that which was put to the accused in his defence statement. The flagrant consistencies materially affect the credibility of the declarant and same were not cleared out by the prosecution.
+True it is that the court should not outright reject the evidence of the declarant merely because it contains inconsistencies. I also take into account that the alleged offence occurred in 2017 and the declarant is deponing only now, 8 years later. Hence he cannot be expected to recall all the details and allowance has to be made for any inconsistencies in his testimony which are not serious enough to significantly and adversely affect his credibility on the material part of his evidence. This being said, the declarant did not show any signs of having a defective memory and the above inconsistencies which adversely affect his credibility are seen to be quite material and serious in order to prove the case against the accused no.1 and same have not been explained or cleared out by the prosecution.
+For the above reasons, this makes it unsafe for this court to rely on the testimony of the declarant to convict the accused no.1 who has totally denied the charge against him in his out of court statement and in his statement from the dock.
+Accused No.2 With regards to accused no.2, he has denied the charge against him from the dock.
+In cross examining the declarant, he had put to the declarant that it was the declarant who had spitted on him. This version has also been averred in his defence statement and the court notes that in this aspect, even after 8 years, he remained consistent.
+However in his out of court statement, other than denying the version of declarant which was put to him, not only did he state that it was the declarant who approached him and spit on him but also stated that the declarant had also removed a penknife
+and tried to assault him with same. He explained having defended himself by slapping the declarant on his face. Hence when he gave this statement to the police he made a clean breast of the circumstances leading him to slap the complainant.
+His version given in the out of court statement has remained totally unrebutted.
+Finally in court, he has denied the version which declarant gave in court without forgetting that the testimony of declarant in court was totally different from the version put to accused no.2 in his defence statement.
+The Court hence finds that the version of accused no.2 could also be plausible and it does shed doubt in the version of declarant.
+As stated above, in addition to the inconsistencies in the version of the declarant, the Court has also been able to see and assess the declarant when he deponed. From his demeanour and from the whole evidence at hand, it clearly transpired that they were not in good terms. As such, the risk of concoction cannot be ignored.
+Also, with regards to the supporting witness, the mother of the declarant, she was called in order to corroborate the evidence of the declarant. However, her version was very inconsistent and the court does not find at all that it can be relied upon. She could not even say whether she had stated to the police the part of her statement read to her after she identified her own signature where she allegedly saw the accused assaulting her son. And in cross examination, she conceded that she did not see the accused parties hitting her son. Hence the court finds that it would be most unsafe to rely on her evidence and not much weight can be given to same.
+Conclusion:
+I find the present matter to be a fit and proper case to apply the principle of the presumption of innocence as laid out in Goburdhun v The Queen 1956 MR 503, where it was held that: “When, therefore, the sum total of the evidence in the case is taken into account, there was, in effect, the word of the victim as against the denial of the appellant. It is in such a case, particularly, that the principle of the presumption of innocence comes into operation. The application of that principle in every criminal case is the foundation of the right of the accused person to insist that the prosecution should discharge the onus that rests upon it to prove that he is guilty.” Based on the overall version of the declarant which is full of contradictions and inconsistencies, coupled with the unreliable version of the corroborating witness, the bad blood between the parties, the version of the accused in court and in their out of court statements, I therefore find that the prosecution did not establish the guilt of the accused parties beyond reasonable doubt.
+In the light of the above, I find that the prosecution has failed to prove its case beyond reasonable doubt against the accused parties.
+The charge against both accused is consequently dismissed.
+G.Rampoortab Senior District Magistrate 15.10.25
