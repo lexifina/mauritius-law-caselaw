@@ -1,0 +1,62 @@
+# POLICE v B SOOKEE
+
+- Court: Savanne (Souillac)
+- Delivered: 2025-10-21
+- Number: 2025 SAV 195
+- Source: <https://supremecourt.govmu.org/system/files/judgment/16521898/police-v-b-sookee-judgment.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/16521898>
+
+Page 1 POLICE v B SOOKEE
+2025 SAV 195
+IN THE DISTRICT COURT OF SAVANNE
+Cause No.: 694/20 Police
+v/s
+Bhopendra Sookee
+Judgment
+The accused stands charged with the offences of (i) « Involuntary wounds and blows by imprudence » in breach of Section 239(2) of the Criminal Code coupled with Sections 133, 52 and the Second Schedule of the Road Traffic Act; and (ii) « Driving a motor vehicle with alcohol concentration above prescribed limit » in breach of Sections 2, 123F(1)(a), 123F(3), 123F(4), 123F(5), 123H(1)(b), 52 and the Second Schedule of the Road Traffic Act. Under count I of the information dated 2nd March 2020, the accused stands charged with having on or about the 18th November 2017, whilst driving a motor vehicle, to wit: private van 3120 MY 08, on a road, unlawfully and involuntarily by imprudence, inflicted wounds and blows upon the person of one Shrivranee Luckshmee Devi Radhakissen. Under count II of the same information, the accused stands charged with having on the same day, unlawfully driven the same motor vehicle on a road after consuming so much alcohol that the proportion of it in his blood exceeded the prescribed limit, to wit: 178 milligrams of alcohol instead of 50 milligrams in 100 millilitres of blood.
+The accused pleaded guilty to count I of the information and not guilty to count II thereof. He was represented by Me Sumputh of Counsel.
+Case for the Prosecution
+Four witnesses deponed on behalf of the Prosecution namely, PS Nimdhoo, PS Nundlaul, PC Hazaree and Ms P Teeluckdharry.
+Page 2
+Witness no. 1, PS Nimdhoo, gave evidence to the effect that on the 23rd November 2017 at 16.50 hours and on the 29th August 2019 at 00.55 hours, he had recorded two statements from the accused at Grand Bois Police Station (Doc E and Doc E1 respectively).
+Witness no. 1 was duly cross-examined.
+Witness no. 2, PS Nundlaul, gave evidence to the effect that on the 13th June 2018 at 09.10 hours, he had recorded a statement from the accused at Grand Bois Police Station (Doc F).
+Witness no. 2 was duly cross-examined and revealed that the officer of the Forensic Science Laboratory (FSL) made the calculation and obtained the figure of 178 milligrams. He further revealed that in practice, the procedure of back calculation is used in accident cases when the alcotest is performed on the next day.
+Witness no. 3, PC Hazaree, gave evidence to the effect that on the 19th November 2017 at about 08.15 hours, he had attended to a request to perform an alcotest upon the accused who was involved in an accident. According to witness no. 3, a preliminary test was carried out upon the accused which was positive. The accused then opted to provide a specimen of blood and he was taken to the nearest hospital. Witness no. 3 stated that the sample of blood was left at the FSL for examination.
+Witness no. 3 was duly cross-examined and agreed that in his statement he had mentioned that the preliminary test was negative. He revealed that when the result of the preliminary test is negative, all procedures have to be stopped but witness no. 2 requested that a blood sample be taken for back calculation.
+Witness no. 7, Ms P Teeluckdharry, Forensic Scientist at the FSL, produced the report which she had drawn up (Doc G). She explained that to calculate the proportion of alcohol in the blood of the accused, she considered the time of the accident and the time at which the blood sample was taken and used an average rate at which alcohol is eliminated from the blood namely at 15 milligrams per hour. According to witness no. 7, the calculation gives the result that at the time of the accident, the proportion of alcohol in the blood of the accused was 178 milligrams.
+Page 3 Witness no. 7 was duly cross-examined and revealed that she took an average rate of elimination but she was not communicated with the weight, height or build of the accused or his medical reports.
+The PF 58 issued to witness no. 5, the NTA certificate for the vehicle bearing registration number 3120 MY 08, the PF 70 drawn up by witness no. 4 and the rough sketch drawn up by witness no. 1 were produced by the Prosecution (Docs A, B, C and D respectively).
+Case for the Defence
+No evidence was adduced on behalf of the accused nor has he made any statement in Court.
+In his out of court statements, the accused had explained the circumstances of the accident and the alcotest procedure carried out upon him. He had also admitted that on the material date at about 15.00 hours, after returning home from work, he had consumed beer.
+Submissions by Learned Counsel for the accused
+Learned Defence Counsel invited the Court to ignore the FSL report since at the time witness no. 7 drew up the report, she was not communicated with the particulars of the accused which as per her own admission would influence her report on back calculation. He further submitted that there is no provision in the Road Traffic Act which allows the police to do back calculation. According to Learned Counsel for the accused, the accused did not act voluntarily when he was told that he would have to perform the alcotest and the failure to give the warning is fatal.
+The Law
+Sections 123F(1)(a) and 123F(3) of the Road Traffic Act provide as follows:
+(1) Where a person -
+(a) drives or attempts to drive a motor vehicle on a road or other public place; or …
+Page 4 after consuming so much alcohol that the proportion of it in his breath, blood or urine exceeds the prescribed limit, he shall commit an offence.
+…
+(3) A person convicted for an offence under this section shall be liable to a fine of not less than 20,000 rupees nor more than 50,000 rupees and to imprisonment for a term not exceeding 5 years.
+Analysis
+The presumption of innocence established by Section 10(2)(a) of the Constitution places a burden upon the Prosecution to prove each element of the offence with which the accused has been charged. In fact, the burden rests on the Prosecution to prove all the elements of the offence beyond reasonable doubt1. When at the close of the case for the Prosecution, a prima facie case has been clearly established against the accused, the burden then shifts on him to satisfy the Court why it should not act on the evidence adduced by the Prosecution2.
+The accused having pleaded guilty to count I of the information, I find him guilty as charged thereto.
+In respect of the charge under count II of the information, I find that it has been established and the accused had voluntarily admitted in his out of court statements that on the material date, while he had been driving the vehicle bearing registration number 3120 MY 08, he had met with an accident. The accused had also admitted to having consumed an alcoholic drink in the afternoon after returning home from work.
+I consider that in the present matter, the only evidence adduced in respect of the proportion of alcohol in the blood of the accused at the time of the accident is the report drawn up by witness no. 7 (Doc G). This report is based on a specimen of blood taken from the accused not at the time of the accident, but on the following day at 09.10 hours.
+1 Boodhoo A. v The State [2004 SCJ 235]
+2 Andoo M vs The Queen [1989 SCJ 257]
+Page 5 I note that witness no. 3 has explained the alcotest procedure which he had carried out upon the accused on the 19th November 2017. I however find that he has not been able to adduce evidence of the specific warning, if any, which he had given to the accused at that time. Indeed, by virtue of Section 123H(5) of the Road Traffic Act,
+A police officer shall, on requiring any person to provide a specimen for a laboratory test in pursuance of this section, warn him that a failure, without any excuse, to provide it may render him liable to prosecution and may be used against him as evidence.
+In view of witness no. 3’s inability to adduce evidence of the wordings which he had used when requiring the accused to provide a sample of blood or two samples of urine for a laboratory test, I find that his testimony does not establish that he administered the warning provided for under Section 123H(5) of the Road Traffic Act. However, as regards an offence under section 123F, which is for driving with alcohol concentration in excess of the prescribed limit, a failure to give the warning under section 123H(5) would not operate as a bar to conviction for such an offence. Section 123F(6)(b) in fact provides, that in the absence of a warning under subsection (5), the prosecution would not be able to rely on any presumption, which is created under section 123H(6)(a) that at the material time the proportion of alcohol in the appellant’s blood exceeded the prescribed limit. This does not in any way preclude the prosecution from charging a person with an offence under section 123F and from relying on such other admissible evidence which it may have for the purpose of proving an offence under section 123F3. Inasmuch as the Prosecution, in the present case, is relying on the FSL report, I find that the absence of the mandatory warning will not be fatal in any manner.
+Although the defence has not objected to the production of the report drawn up by witness no. 7, I find that no weight can be attached to its contents in respect of the proportion of alcohol in the blood of the accused ‘at the time of accident’ as mentioned therein. By virtue of Section 123F(1)(a) of the Road Traffic Act, a person commits an offence when at the time that he is driving or attempting a motor vehicle, the proportion of alcohol in his breath, blood or urine exceeds the prescribed limit. In the present case, the alcotest procedure upon the accused was not carried out
+3 Luximon B v The State [2012 SCJ 276]
+Page 6 immediately after he had been found driving the vehicle bearing registration number 3120 MY 08 but on the following morning. As per witness no. 7’s report, a sample of blood was taken from the accused on the 19th November 2017 at 09.10 hours. A test was carried out in respect of that sample of blood and the result was found to be 25 milligrams Ethyl Alcohol per 100 millilitres of blood4.
+To evaluate the proportion of alcohol in the blood of the accused on the eve at 23.00 hours, witness no. 7 stated that she considered the time of the accident and the time at which the blood sample was taken and used an average rate at which alcohol is eliminated from the blood namely at 15 milligrams per hour. I however find that nowhere is such a procedure provided for in the Road Traffic Act whereby an almost arithmetical exercise is carried out using a standard average rate which does not take into account the age, height, weight, build and characteristics of the subject. Indeed, witness no. 7 has admitted that she has used an average rate of elimination and had not been provided with any of the characteristics of the accused when she calculated the figure mentioned in her report. Witness no. 7 has agreed that variables such as the age, build, weight can impact the calculation and she has also agreed that to obtain the rate of elimination for the accused, his specific characteristics had to be obtained.
+In the circumstances, I find that no weight can be attached to the result obtained by witness no. 7 in Doc G. Although the accused has admitted to having consumed an alcoholic drink in the afternoon of the 18th November 2017, I find that Doc G cannot be used to establish the proportion of alcohol in his blood at the time that he had been driving the vehicle bearing registration number 3120 MY 08 on the material date. I therefore consider that there is no evidence to establish that on the material date, the accused had actually driven the vehicle bearing registration number 3120 MY 08 with a proportion of alcohol in his blood which exceeded the prescribed limit.
+Conclusion
+In light of the above, I find that the Prosecution has not been able to prove the charge under count II of the information beyond reasonable doubt. The charge against the accused under count II of the information is consequently dismissed. I otherwise find the accused guilty as charged under count I of the information.
+4 Page 2 of Doc G
+Page 7
+A Dhunnoo (Miss)
+District Magistrate This 21st October 2025
