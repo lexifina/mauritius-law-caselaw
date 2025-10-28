@@ -1,0 +1,27 @@
+# Police v. Anderson Evans Chan Ta Cheong Chan Lan Wing
+
+- Court: Intermediate
+- Delivered: 2025-10-28
+- Number: 2025 INT 328
+- Source: <https://supremecourt.govmu.org/system/files/judgment/16596238/police-v-anderson-evans-chan-ta-cheong-chan-lan-wing_3.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/16596238>
+
+Police v. Anderson Evans Chan Ta Cheong Chan Lan Wing
+2025 INT 328
+IN THE INTERMEDIATE COURT OF MAURITIUS CN: - 71/2021 In the matter of: -
+Police v.
+Anderson Evans Chan Ta Cheong Chan Lan Wing
+JUDGMENT
+Accused stands charged under the information with the offence of wilfully, unlawfully and knowingly aid and abet the author of a crime in the means of facilitating the crime in breach of sections 38 (3) and 330 (1) of the Criminal Code. Accused pleaded not guilty and was represented by counsel.
+It is the case for the prosecution as per the evidence of Mr Roopun, Notary Public that on 29th April 2015, Mr Dipnarainsing Guddye and a person passing off as Mr Mahamud Sahid Bodhee attended the office of Notary Mr Roopun to complete the sale of a portion of land situated at Highlands. The sum of Rs 2, 134, 000 was paid to the office of Notary Mr Roopun out of which the sum of Rs 300, 000 was paid to accused on the instructions of the person passing off as Mr Mahamud Sahid Bodhee and Rs 1.6 million was paid to Mr Mahamud Sahid Bodhee. The sale was not registered because it later transpired that the person who came to the office of Notary Mr Roopun was not in fact Mr Mahamud Sahid Bodhee.
+The evidence of Mr Dipanarainsing Guddye, Mrs Beedoola Guddye and Mr Soomesh Parmessur all confirm that the person who came to sell the plot of land was not the real Mr Mahamud Sahid Bodhee. Mr Parmessur confirmed in court that the person who passed off
+as the owner of the land was the person whose photograph is on the National Identity Card bearing number B120749300240F issued on 17 Jul 12 and issued in the name of Mr Mahamud Sahid Bodhee.
+The accused did not adduce any evidence. In his unsworn statement given under caution to the police, he denied the charge levelled against him. His version is that one Mr Vincent Ramart approached him and told him that he was an estate agent and that he was in the process of selling a plot of land belonging to Mr Bodhee. He informed him that because he had already had many cheque payments, he could not accept any further payment and asked him to open a joint account with Mr Bodhee, in consideration for a commission. Accused accompanied Mr Ramart to the Mauritius Commercial Bank and there met with Mr Bodhee for the first time and they opened the joint account. A few days later, Mr Ramart asked him to meet him and remitted to him a cheque in the sum of Rs 300, 000 which he deposited in the joint bank account. On several occasions thereafter, Mr Ramart accompanied him to the bank where he signed several withdrawal forms.
+I have considered the testimonies of the respective witnesses and I am satisfied beyond reasonable doubt that firstly, as per the evidence of Mr Mohamed Aniff Abdullah, there is no record of a National Identity Card being issued to Mr Mahamud Sahid Bodhee on the date of issue so that the card on Doc D is a fake card. Secondly, that a person using a fake National Identity Card bearing number B 120749300240F passing off as Mr Mahamud Sahid Bodhee met with Mr Purmessur, attended the offices of Notary Mr Roopun, opened a joint bank account with accused and attended the bank of several occasions thereafter to effect withdrawals. Thirdly, hat as per the report of ASP Burumdoyal, the signature of the title deed and photocopy of the National Identity Card bearing number B120749300240F issued on 17 Jul 12 were found to be “dissimilar in appearance and design” with the specimen writing, initials and signatures of Mahamud Sahid Bodhee and bore “a number of corresponding identifying features of handwriting characteristics” with the specimen writing of Khaleck Rujubally. [Doc A refers]
+There is no evidence on record that any of the witnesses who deposed met with Mr Khaleck Rujubally. There is further no evidence before me that (1) the accused knew that the person whom he met at the bank and who introduced himself to him as Mr Mahamud Sahid Bodhee was not the real Mr Bodhee or knew that the person was in fact Mr Khaleck Rujubally or knew
+that it was someone passing off as Mr Mahamad Sahid Bodhee and (2) that the accused further knew that the sale was being effected by a person passing off as Mr Bodhee. In fact, it would appear that the person who passed off as Mr Bodhee successfully deceived many persons, including Mr Roopun as well as bank employees who opened the account and later authorised the many withdrawals which were effected.
+Whilst I am satisfied that the accused did open a joint bank account in his name and that of Mr Mahamud Sahid Bodhee, I have not been satisfied beyond reasonable that in so doing, he wilfully, unlawfully and knowingly aided and abetted Mr Khaleck Rujubally to commit swindling by opening a joint bank account with the latter and effected the bank transactions. I have therefore not been satisfied beyond reasonable doubt with the case for the prosecution.
+I therefore dismiss the case against the accused.
+S Chui Gunness
+[Judgment delivered by S Chui Gunness (Mrs) Ag Vice President, Intermediate Court, Criminal Side]
+[Judgment delivered on 28th October 2025]
