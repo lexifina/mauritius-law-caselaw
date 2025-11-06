@@ -1,0 +1,60 @@
+# Police v Désiré Antonyo Hollinsworth
+
+- Court: Grand-Port (Mahebourg)
+- Delivered: 2025-11-06
+- Number: 2025 MBG 40
+- Source: <https://supremecourt.govmu.org/system/files/judgment/17025748/desire-antonyo-hollingsworthddcn1513-23.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/17025748>
+
+Police v Désiré Antonyo Hollinsworth
+2025 MBG 40
+IN THE DISTRICT COURT OF GRAND PORT Cause Number: 1513/25 In the matter of:
+POLICE V/S DÉSIRÉ ANTONYO HOLLINGSWORTH JUDGMENT 1. The Accused stands charged with the offence of Drug Dealing: Possession of Heroin for the purpose of Selling in breach of S30(1)(f)(ii) and 47(5)(a) of the Dangerous Drugs Act.
+2. Accused pleaded Not Guilty to the charge and was inops consilli at Trial. The case for the prosecution was conducted by police prosecutor, PS Kureemun.
+Case for the Prosecution 3. Prosecution produced an FSL report dated 24.08.22 and it was marked as Doc A.
+4. PS Arlanda, Witness No 2, testified that on 01.02.21, following information received, he accompanied other ADSU officers, to Anthurium Street, Beau Vallon. He was accompanied by Witness No 3 and other police officers. He saw the Accused standing alone on the road and as soon as Accused saw the police, he put something in his mouth using his right hand. PS Arlanda and witness No 3 both approached Accused and informed him of their police identity. He blocked the jaws of the Accused to prevent Accused from swallowing what he put in his mouth and Accused struggled with them in a combative manner. He managed to subdue Accused using reasonable force and he continued to apply pressure to the jaw of the Accused to prevent him from swallowing. People were gathering around and for the safety of Accused they took him to his house which was around 4-5m away. They showed Accused the warrant for the search. At that moment Accused spat out an object along with his dentures. Witness No 2 picked it and it was a black tape. He opened the tape and in turn in contained 9 folded aluminium foils. He cautioned and questioned Accused and the latter replied
+“Doses heroin qui mo pe vender sa. Rs 500 dose”. He searched Accused and secured from the right side pocket a black purse which contained Rs 3150. He anew cautioned
+and questioned and Accused replied “cash ki mo fine vender sa missié. Donne moi aine chance.” No other incriminating articles were found during further searches.
+5. Accused was then taken to ADSU office where exhibits were weighed and sealed in his presence. The drugs were sealed and coded as GBA I/2021 and seal MP 169 was placed on same. Accused refused to sign on same and Witness No 2 and Witness No 3 both signed the envelope. It was taken to FSL on 04.02.21 and recuperated on 24.11.22 and thereafter it was left at ADSU headquarters. The money was placed in a police evidence bag and coded as GBA II/2021.
+6. Both the drugs and the money was produced in court without any objection from the Accused and the drugs were marked as Exhibit I and the money was marked as Exhibit II.
+7. During cross examination, Witness No 2 stated he had known Accused since a long time and he conceded he might have mistakenly stated Cité la Chaux instead of Cité Beau Vallon. If he did say Cité la Chaux it was a genuine mistake on his part and he was not lying regarding the address. The witness stated he was not aware if the fingerprints of Accused was found on Exhibit I but he maintained he had secured same from Accused. The witness agreed that Accused was alone on that day and when asked how Accused could have been dealing in drugs if he was alone, the witness replied that he had received information that Accused was selling drugs there and Accused had in his possession the object which was revealed to be drugs and he had placed same in his mouth. He maintained he did secure the drugs on the Accused and denied that he was lying. He denied that the money belonged to the son and daughter in law of the Accused and maintained his version in chief.
+8. Witness No 4, Inspector Ramtohul, testified that he was the main Enquiring Officer in the present matter. On 09.05.24 at 17.00 he met with the Accused at Anthurium Street, Beau Vallon and confronted the Accused with the FSL report. He explained constitutional rights to the Accused and invited Accused to give a written statement but Accused declined and replied “Mo d’accord avec sa rapport la mais mo pa pou donne aucaine l’enquête”. He testified that the value of drugs secured was Rs 4500.
+9. In cross examination, Accused put to witness No 4 that he did not know him. The witness maintained that he knew the Accused and had met him at Anthurium Street, Beau Vallon. Witness No 4 denied that he was lying.
+10. Witness No 1, PS Philidor, testified that on 17.02.21 at 13.18, he met with Accused at Beau Bassin, he explained the constitutional rights to the Accused and Accused gave his statement voluntarily. It was produced without any objection as Doc B. The witness was not cross examined.
+11. Witness No 3, PC Ram Serem, testified that on 01.02.21, following information received, witness No 2 and himself proceeded to Beau Vallon near Rue Anthurium.
+On the way, he saw Accused standing on the road at Rue des Pensée Beau Vallon.
+They alighted the vehicle and as soon as Accused saw them, Accused used his right hand and placed an object in his mouth. They immediately intercepted Accused and witness No 2 blocked the jaws of the Accused to prevent him from swallowing the
+object in question. They struggled with the Accused and took him to his house. Witness No 2 continued to apply pressure to the jaw of the Accused and he told Accused to spit the object out. Accused finally spat out the object and his dentures fell out. Witness No 2 picked up the object. It was a black tape enveloping 9 aluminium foils in turn containing a brown substance suspected to be heroin. Witness No 2 cautioned and questioned Accused and the latter replied “dose heroin mo pe vendé. Rs 500 sa”.
+Witness No 2 informed Accused he had committed an offence and continued the search. He found a purse contained the sum of Rs 3150 in bank notes and coins. He cautioned and questioned Accused and Accused replied that it was the proceeds of sales of drugs and begged for a chance: “donne moi aine chance”.
+12. Accused along with the money and the drugs were taken to ADSU office and the exhibits were weighed and sealed in presence of Accused. Accused refused to sign on same. Only Witness No 2 and himself signed on same.
+13. In cross examination, Accused put to the witness that he did not know him. The witness replied that Accused is well known to him and well known in the locality. He denied that he had learnt the version by heart and stated that he was simply describing what happened on that day. He maintained that he was there. There were other police officers around but Witness No 2 and himself were the one who intercepted him.
+14. He maintained the police had a warrant and denied he was lying.
+Case for the Defence 15. Accused opted to speak under oath. He stated he was not agreeable with the offence, the officers were lying and they had planted the drugs on him. He pleaded guilty each time before in the past and ‘they’ thought he would do so again. He stated there was no proof or prints on the exhibit.
+16. In cross examination, he denied that he had told witness no 2 it was heroin meant for selling and he stated it was not witness no 2 who arrested him. He stated that he had had a lot of cases in the past and he would know better than to say that response to a police officer. Accused denied that he had learnt about finger prints in jail and was trying to use that to exonerate himself. Accused swore that he was not lying and claimed that the money belonged to his son and daughter in law. When asked as to why he had not mention this in his statement, Accused stated that they did not ask him the question.
+Law 30. Drug dealing offences
+(1) Any person who unlawfully –
+[….]
+(f) possesses, purchases or offers to purchase any dangerous drug for the purpose of any activity in this section, shall commit an offence and shall, on conviction, be liable –
+[…]
+(ii) where the offence is in respect of a dangerous drug specified in Part II of Schedule I, to a fine not exceeding one million rupees together with penal servitude for a term which shall not be less than 5 years and not more than 25 years.
+Other relevant sections are:
+(3) Where on the trial of a person charged with an offence under subsection (1)(f), it is proved that the possession, purchase or offer to purchase, as the case may be, was not for the purpose of any of the activity specified in subsection (1), he shall not by reason thereof be acquitted but the Court may find such person guilty of an offence of possession, purchase or offer to purchase, as the case may be, under section 34(1)(b).
+Analysis of the evidence 17. In the present case, we have on the one hand the sworn testimony of the four witnesses for the prosecution and on the other hand the sworn testimony of Accused.
+18. Accused had claimed that the drugs were planted on him and in fact no drugs were secured from him on that day.
+19. I have carefully considered the version of the prosecution witnesses. They maintained their versions, even under cross examination. Witness No 2 and No 3 both maintained that money and drugs were secured from the Accused. Witness No 4 maintained that he did confront the Accused with the FSL.
+20. The version of these three witnesses especially was denied by the Accused who claimed all three of them were lying about what happened.
+21. However, I find that these witnesses deponed clearly and consistently and maintained their versions even under cross examination. I found them to be credible witnesses.
+22. On the other hand, I have assessed the demeanour of Accused and I have carefully assessed his out of court statement which was produced without any objection and his version in court. In court, for the first time Accused came up with the version that the money allegedly belonged to his son and daughter-in-law. I note however, he was questioned regarding this. I reproduce below the relevant part of his statement:
+Q:
+La police ape dire ou qui apres sa, policier la fine saisi sa l’argent la et fine dire ou qui ou fine faire ene l’autre offence d’apres la loi la drogue.
+Qui ou ena pou dire? A:
+Mo pena nanien pou dire
+[…]
+Q:
+Ou capave expliquer acote sa ou fine gagne sa trois mille cent cinquante roupies qui la police fine saisie avec ou la et qui police soupconner l’argent qui ou fine vende heroine? A:
+Mo cash travail qui mo fine economiser sa.
+23. I have noted that Accused agreed in his out of court statement that he was taken to ADSU office and that Exhibits were secured in his presence and he refused to sign on same. As for the incident itself, Accused agreed that the police did block his jaw and his ‘ratelier’ fell out but claimed nothing else fell out. After having observed Accused under oath and considered his out of court statement, I find that Accused did not come across as a truthful witness. He came across as having rehearsed his defence and was hiding behind general phrases like my fingerprints were not found on the exhibit.
+On material issues such as the provenance of the money, Accused was very inconsistent.
+24. I find that the Accused had not been able to raise a doubt, even on a balance of probabilities, on the prosecution case.
+25. I therefore, accept the version of the prosecution witnesses that Accused was found with the black tape containing the 9 aluminium foils containing heroin as shown by the FSL report (Doc A). I find that Accused voluntarily confessed that this was meant for selling and the money in his possession was the proceeds of the sale of drugs. I therefore find that all the elements of the offence has been proved Conclusion 26. I therefore find that the prosecution has proved its case beyond reasonable doubt and I therefore find Accused guilty as charged under the information.
+Jessie Asiriah District Magistrate Date: 06.11.25
