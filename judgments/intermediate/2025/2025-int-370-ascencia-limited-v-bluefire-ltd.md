@@ -1,0 +1,34 @@
+# ASCENCIA LIMITED v. BLUEFIRE LTD
+
+- Court: Intermediate
+- Delivered: 2025-12-22
+- Number: 2025 INT 370
+- Source: <https://supremecourt.govmu.org/system/files/judgment/17002276/ascencia-limited-v-bluefire-ltd.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/17002276>
+
+ASCENCIA LIMITED v. BLUEFIRE LTD
+2025 INT 370
+THE INTERMEDIATE COURT OF MAURITIUS (Civil Division)
+In the matter of:
+CN 592/2025
+ASCENCIA LIMITED Plaintiff v.
+BLUEFIRE LTD Defendant
+JUDGMENT
+1. In its proecipe dated 22nd August 2025, the Plaintiff avers that the Defendant is indebted to it in a total sum of Rs.1,595,320.78 representing rental and charges in relation to leased premises, 10% Attorney’s commission and 15% VAT on Attorney’s commission. The Plaintiff is, thus, claiming from the Defendant the aforesaid sum together with interest, legal fees and costs.
+2. The Defendant has, without any valid explanation, left default in spite of good service of the process at its main place of business. The Plaintiff was, accordingly, allowed to proceed with the make out of its case against the Defendant pursuant to section 16(1) of the District and Intermediate Courts (Civil Jurisdiction) Act.
+3. The Plaintiff was represented in Court by Mrs. Zora Maudarbaccus, Centre Manager, who deposed as per the averments of the proecipe and produced a series of documents in support thereof. She asserted that the Plaintiff is the landlord of premises situated in a shopping centre called So’flo by Ascencia at Floreal. She stated that pursuant to a lease agreement dated 30th January 2020, two premises were leased to the Defendant for a period of 5 years for the purposes of running a fashion shop under the name of “Ralph Lauren” [Doc A]. She added that the lease was renewed by way of letter dated 28th July 2025.
+4. The representative of the Plaintiff further related that the Defendant failed to comply with the payment conditions provided for under the lease agreement and the renewal letter. She drew the Court’s attention to clauses 9.1, 40.1, 40.2 and 45 of the lease agreement. She stated that as at 31st May 2025, the Defendant owed to the Plaintiff the sum of Rs.1,394,836.48 and produced a statement of account [Doc B] and a copy
+of a notice mise-en-demeure served upon the Defendant together with Usher’s return
+[Doc C]. She specified that the Defendant failed to comply with the aforesaid notice.
+She further affirmed that as at 30th July 2025, a sum of Rs.1,430,780.97 was owed as rental by the Defendant. She added that the Plaintiff is also claiming from the Defendant 10% Attorney’s commission plus 15% VAT thereon such that the total sum due is Rs.1,595,320.78. She moved for judgment in the aforesaid sum together with interest as from 27th May 2025, date on which the notice was served upon the Defendant. Finally, she stated that the Plaintiff is also claiming from the Defendant legal fees and costs which the Plaintiff has incurred as a result of the legal action.
+5. The case for the Plaintiff was, thereafter, closed and no further evidence was adduced.
+6. I have duly assessed the unchallenged evidence adduced on behalf of the Plaintiff. It can be gathered from the uncontested documents produced before me that a lease agreement dated 1st January 2020 was entered into between the parties whereby two premises situated in a shopping centre named So’flo by Ascencia at Floreal were leased to the Defendant for a period of 5 years starting from 1st August 2020. The Plaintiff’s representative asserted that the lease was renewed by way of letter dated 28th July 2025. In the absence of any contradictory evidence, I have no reason to doubt her words on that score. I also believe her when she affirmed that the Defendant failed to fulfil its contractual obligations towards the Plaintiff. The unrebutted evidence on record reveals that as at 30th July 2025, a total sum of Rs.1,430,780.97 was owed as rental and charges by the Defendant to the Plaintiff.
+7. Furthermore, I note that clauses 40.1 and 40.2 of the lease agreement provide that in case of failure by the Defendant to make payment in terms of the lease agreement within 7 days of written notice requiring that the breach be remedied, the Plaintiff is entitled to claim all costs and Attorney’s and Counsel’s fees borne out by the landlord in serving the notices and/or entering legal actions. Clause 45 further provides that when legal proceedings have been instituted for recovery of any amount due by the tenant under the lease agreement, the latter shall reimburse the landlord all legal costs incurred, including 10% Attorney’s commission.
+8. In the case at hand, a notice dated 23rd May 2025 was served upon the Defendant whereby the latter was requested to pay the sum of money owed to the Plaintiff under the lease agreement. As per the uncontested evidence adduced on behalf of the Plaintiff, the Defendant has failed to comply with same and the Plaintiff had to enter the present action to claim the money owed to it by the Defendant. I have, thus, been satisfied that the Plaintiff is entitled to all costs and legal fees incurred to recover the sum due to it.
+9. When testifying in Court, the Plaintiff’s representative affirmed that the Plaintiff is claiming 10% Attorney’s commission on the amount due to it and 15 % VAT thereon.
+The Plaintiff’s claim for Attorney’s commission is in line with clause 45 of the lease agreement. I, therefore, find that the Plaintiff is entitled to such a claim.
+10. The Plaintiff also claimed legal fees and costs incurred by it as a result of legal action entered to recover the sum due. It is, however, observed that no evidence was adduced to substantiate this claim. When the Plaintiff’s representative testified in Court, she merely stated that legal fees and costs were being claimed without giving any further detail. She did not even mention any figure for the legal fees and costs incurred. Although I do note that in the notice produced before this Court, it is written that the cost of the notice amounts to Rs.20,000, I am not prepared to make any assumption in light of the scanty evidence placed before me.
+11. On the whole, I find that the Plaintiff has proved on a balance of probabilities that the Defendant is indebted to it in a total sum of Rs.1,595,320.78 inclusive of 10% Attorney’s commission and 15% VAT thereon and that the aforesaid sum has become due and demandable.
+12. For the reasons set out above, I give judgment for the Plaintiff in the sum of Rs.1,595,320.78 together with interest as from 27th March 2025 at the rate of 2% above the prime lending rate of the Mauritius Commercial Bank as published on its official website in accordance to clause 9.1 of lease agreement. The Defendant shall also bear the costs of the present action.
+22nd December 2025
+C. Servansing-Bhuruth Magistrate Intermediate Court
