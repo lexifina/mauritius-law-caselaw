@@ -1,0 +1,48 @@
+# Police v Jean Christophe Bernard PIERRE
+
+- Court: Black River (Bambous)
+- Delivered: 2026-02-12
+- Number: 2026 BMB 14
+- Source: <https://supremecourt.govmu.org/system/files/judgment/17420586/pce-v-pierre-ruling.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/17420586>
+
+Police v Jean Christophe Bernard PIERRE
+2026 BMB 14
+BEFORE THE DISTRICT COURT OF BLACK RIVER
+In the matter of:
+P/CN 1630/2023 Police V Jean Christophe Bernard PIERRE
+RULING 1. The applicant is provisionally charged with the offence of involuntary homicide pursuant to section 239 of the Criminal Code coupled with section 133 of the Roat Traffic Act.
+2. The applicant has, through his legal representative, made a motion for the variation of the prohibition order to allow him to travel to England between the 15th February 2026 – 15th May 2026 to visit his father who is ill.
+3. The respondent has objected to the motion and the enquiry officer PS Seenundun was called upon to substantiate the ground of objection.
+4. The argument was conducted by state law officer and submissions were offered at the close of the arguments.
+5. The court has considered the evidence elicited by the enquiry officer as well as the testimony of the accused, their respective answers in cross-examination as well as the submissions of counsel for each side.
+The law
+6. The fundamental right of freedom of movement, as guaranteed by section 15 of the Constitution, is not absolute and can be restricted1. A prohibition order is one of the restrictions to this right and it remains in force until the disposal of the charge against the defendant/detainee2.
+7. A person against whom a prohibition order has been filed can apply to Court pursuant to section 16 of the Bail Act to vary the order.
+8. The Court may vary the prohibition order, if it is satisfied that it is necessary to do so, to avoid loss or prejudice to the Applicant; to avoid damage or loss to the Applicant’s property; because of the health of the Applicant or his next of kin; in such other cases as the Court thinks fit.
+9. In determining whether it is necessary to vary a prohibition order, the landmark authority of Peerthum v District Magistrate of Riviere du Rempart 2009 SCJ 283 succinctly lays down the test in law as follows:
+“a balancing exercise has to be carried between the responsibility befalling the prosecution authorities and the convenience of the applicant in accompanying his daughter for further studies. It is clear that the balance tips heavily, in the circumstances, in favour of the prosecution authorities, in the absence of any special reason why there is an almost absolute necessity for applicant to leave the country. Given the seriousness of the charges laid against him, the applicant may choose to find ways and means never to return to Mauritius to face those charges.”
+10. In determining the merits of this application, the court needs to consider whether, from the evidence ushered, the court is satisfied that a variation order is necessary on account of an ‘almost’ absolute necessity for the applicant to leave the country. The motion for the variation should be assessed in conjunction with the seriousness of the charge as well as the reasonableness of the objection(s) raised by the police.
+The case for the Respondent 11. The enquiry officer stated that in the year 2023, the applicant was involved in a fatal road accident whereby the pillion rider who was on the applicant’s motorcycle died as a result of the accident. He stated that the victim who was an officer of the National Coast Guard had asked the applicant for a ride with a view to stop a lorry. The applicant took the officer on his
+1 Maingard v The Commissioner of Police 1988 MR 57 2 Section 14(2)(a) of the Bail Act
+motorcycle and he stopped his motorcycle in front of the lorry in an attempt to stop the lorry.
+The lorry knocked against the applicant’s motorcycle and the pillion rider passed away. The applicant has denied the charge of involuntary homicide.
+12. As regards the risk of absconding, the enquiry officer stated that the applicant has no family ties in Mauritius; that the applicant lives alone and that the latter’s father is abroad. The offence with which the applicant may be formally charged is a serious one and since the applicant has no ties in Mauritius and that his father is abroad, the applicant may travel and never return, hence evading the criminal justice system.
+13. The enquiry officer mentioned that the police conducted an enquiry following the accused’s motion for variation of the prohibition order. He stated that the applicant had not seen his father for over 30 years and that the applicant now wished to visit his father as the latter was ill. No medical certificates were produced but only two letters which were signed by the applicant’s father have been produced.
+14. In cross-examination, he disagreed that the applicant lived in ‘concubinage’ with his girlfriend under the same roof but agreed that the applicant has a relationship here in Mauritius and that the alleged concubine resides in Tamarin whereas the applicant resides in Beau Bassin.
+Insofar as the applicant’s work is concerned, it has been elicited that the latter worked for Maurifacility which falls under the aegis of the Ministry of Environment. Although the offence is a serious one, the enquiry officer agreed that the applicant may likely be amenable to pay a fine and that prejudice may be caused to him if he is not allowed to travel.
+The case for the applicant 15. The applicant stated under oath that he had produced two letters signed by his father in support of his motion for the variation of the prohibition order. He stated that his father has undergone an eye surgery and that the latter cannot move around. He had not met his father for over 25 years and the applicant cannot tell for how long his father will live, hence his motivation to visit the latter. Moreover, he stated that his father does not like to expose his state of health and this explains why he made no mention of that in his letters.
+16. He stated that for more than 10 years he has someone in his life but that their respective jobs do not allow them to share the same roof. He also stated that he has been working with Maurifacility for approximately 8 years and that he loves his job here.
+17. In cross-examination, he agreed that although his father resides in the north of London, they intend to visit relatives in three different regions. When pressed with questions that the city of Manchester is found approximately three hundred kilometres away, the applicant agreed that his father will not be able to do that trip. He also agreed that in his letters, his father never explained his state of health. He agreed that he had not demonstrated that his father was ill but maintained that it was necessary for him to travel.
+Analysis 18. Having set out the test in law, it is clear that it is for the applicant to satisfy the court that it is necessary for the court to vary the prohibition order. Then the court will carry out the balancing exercise in assessing whether the ground of objection raised by the respondent has been substantiated having regard to the necessity of the applicant to travel.
+19. As per section 16 of the Bail Act, travelling to visit one’s parent is not one of the specific statutory grounds for the variation of a prohibition order but can fall under the wider category of cases under subsection (2)(d) “in such other cases as the court thinks fit”, provided the applicant can justify the need and the urgency to travel.
+20. It is undoubtedly the case of the applicant that he should be allowed to travel so that he can visit his father who is ill. The urgency of the travel hinges a lot on the medical condition of the applicant’s father. Letters have been produced in support of the applicant’s motion.
+21. A perusal of Letters 1 and 2 clearly shows that no mention whatsoever is made of the applicant’s father’s precarious state of health whereas, on the other hand, the applicant has painted a dark picture about the actual state of health of his father.
+22. Although an eye surgery was mentioned by the applicant in his examination in chief, he has been quite evasive about the details surrounding that alleged surgery. For instance, court notes that the present motion for variation of prohibition order has been made since December 2025 and that the applicant’s travel had to be rescheduled once as well. In view of this state of affairs, the court has not been placed in presence of relevant facts and circumstances such as the date of the alleged surgery and the nature of the ill-health of the applicant’s father to enable the court to properly assess the necessity of the applicant to travel.
+23. The court is simply not impressed by the case of the applicant and his reply as to why no mention was ever made of the state of health of his father.
+24. The case of Peerthum (supra) does not define what ‘almost absolute necessity’ means.
+However, common sense is sufficient authority to hold that almost absolute necessity requires a higher threshold to be met than a mere necessity.
+25. Based on what the court has already stated above, it has not been shown that the applicant has an almost absolute necessity to travel.
+26. This court is of the view that it does not even need to consider the risk of absconding as the applicant has not met the threshold provided by law in justifying a variation of the prohibition order.
+27. The motion for variation of the prohibition order is thus set aside.
+M I F NATHIRE Ag Senior District Magistrate This 12th February 2026
