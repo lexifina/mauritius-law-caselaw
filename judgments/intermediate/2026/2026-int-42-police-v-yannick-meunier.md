@@ -1,0 +1,28 @@
+# Police v. Yannick Meunier
+
+- Court: Intermediate
+- Delivered: 2026-02-25
+- Number: 2026 INT 42
+- Source: <https://supremecourt.govmu.org/system/files/judgment/17542324/police-v-yannick-meunier.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/17542324>
+
+Police v. Yannick Meunier
+2026 INT 42
+IN THE INTERMEDIATE COURT OF MAURITIUS
+CN: - 53/2024 In the matter of: -
+Police v.
+Yannick Meunier JUDGMENT
+Accused stands charged under three counts of the information with the offence of wilfully and unlawfully forge a private writing in breach of sections 108 (b), 111 and 121 of the Criminal Code (Count 1) and wilfully and unlawfully make use of a forged private writing, knowing it to be forged in breach of sections 108 (b), 111, 112 and 121 of the Criminal Code (Counts 2 and 3). Accused pleaded not guilty to all three counts and was not represented by counsel.
+It is the case for the prosecution that in 2021, Mrs Asha Jaymanjay Jagessur acting as proxy for her son, Mr Ramsing Curum, made the purchase of a plot of land at the office of Me Marie Lelio Linley Antonio, Notary Public. She effected the payment by means of a bank cheque, in the presence of accused, whom she identified in court and who she stated had informed her was mandated to sell the plot of land.
+Me Marie Lelio Linley Antonio did not depose in Court as he had passed away. The statements which he gave to the police were produced in Court. In his statement dated 03rd June 2021, Me Antonio stated that in May 2021, one Mr Ramessur came to his office and asked him to prepare a deed of sale. He produced a “Procuration Generale” by Mr and Mrs William Clark granting a proxy to Mr Yannick Meunier. The deed of sale was signed on 31st May 2021 in the presence of Mr Yannick Meunier. Having noticed certain irregularities, he however contacted
+Me Low Kwan Sang to verify the “Procuration Generale”. On 01st June 2021, he was informed by Me Low Kwan Sang that the “Procuration Generale” had never been drawn by her. In a further statement dated 14th June 2021, Me Antonio confirmed that in June 2020, a proxy document dated 02nd May 2019 by Mr and Mrs Chan Wan Fong to Mr Yannick Meunier as well as other documents were produced to him and the deed of sale was signed on 14th July 2020, between Mr Yannick Meunier acting as proxy for Mr and Mrs Chan Wan Fong and Mrs Asha Jaymanjay Curum.
+In the course of a search effected at the place of the accused, in presence of accused, on 08th June 2021, police found and secured certain documents which included, (a) the certified extract of birth entry for Mr Tin Fah Chan Wan Fong; (b) a photocopy of the National Identity Card of Mr Tin Fah Chan Wan Fong; (c) the certified extract of birth entry of Mrs Fareeda Mohamed; (d) a photocopy of the National Identity Card of Mrs Fareeda Chan Wan Fong; and
+(e) an original “Procuration Generale” dated 02nd May 2019 [MY 4/21] appointing the accused as the proxy of Mr Tin Fah Chan Wan Fong and Mr Allan William Clark, bearing the seal and signature of Me Marie Danielle Low Kwan Sang, Notary Public.
+Mrs Marie Danielle Low Kwan Sang, Notary Public deposed and stated that the “Procuration Generale” [Doc G] which was drawn purporting to name the accused as proxy of Mr Tin Fah Chan Wan Fong and Mr Allan William Clark, had in fact not been drawn up by her as the seal and the signature on same did not belong to her. She further added that she had never met the accused and that she had also reported the matter to the Association of Notaries.
+The accused did not adduce any evidence. In his unsworn statements given under caution to the police, the accused exercised his right to silence.
+I have considered the evidence adduced as well as the demeanour of the respective witnesses. On count 1, I have given due consideration to the evidence on record, more particularly, to the reports produced by CI Burumdoyal [Doc D and E] and I find that no evidence has been adduced to prove that the accused forged the documents in question. In fact, as confirmed by CI Burumdoyal in cross examination, he did not have a specimen of the signature or handwriting of the accused. I therefore find that the prosecution has not proved count 1 beyond reasonable doubt and I dismiss count 1 against the accused.
+As regards count 2 and 3, I am satisfied from the reports of CI Burumdoyal that (a) Doc MY 4/21, which was secured from the house of accused, is an exact copy of the document marked MA 1/21, produced in court by Me Low Kwan Sang [Doc G]; and (b) the signature of Me Low Kwan Sang on Doc MY 4/21 was found to be dissimilar from the specimen signature of Me Low Kwan Sang. I am therefore satisfied from the evidence of CI Burumdoyal and Me Low Kwan Sang that Doc MY 4/21 and Doc G are forged documents. I am also satisfied from the statements of Me Antonio, that on 14th July 2020 and on 31st May 2020, two deeds of sale were signed at his office, with the use of the said forged document. Finally, Mrs Asha Jaymanjay Jagessur, further identified the accused in court, as the person who attended for the signature of the deed of sale. I note that in her deposition in court, she stated that she signed the deed of sale on 2021 but I find that this is a mistake on her part. I am satisfied from the statement of Me Antonio and the deed of sale [Doc K] that same was on 14th July 2020.
+I therefore find that the prosecution has proved counts 2 and 3 beyond reasonable doubt and I find accused guilty as charged on counts 2 and 3.
+S Chui Gunness
+[Judgment delivered by S Chui Gunness (Mrs) Ag Vice President, Intermediate Court, Criminal Side]
+[Judgment delivered on 25th February 2026]
