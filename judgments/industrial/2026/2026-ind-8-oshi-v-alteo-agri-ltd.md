@@ -1,0 +1,96 @@
+# OSHI v Alteo Agri Ltd
+
+- Court: Industrial
+- Delivered: 2026-03-06
+- Number: 2026 IND 8
+- Source: <https://supremecourt.govmu.org/system/files/judgment/17645368/alteoagri33021f1.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/17645368>
+
+OSHI v Alteo Agri Ltd
+2026 IND 8
+Cause Number 330/21
+In the Industrial Court of Mauritius (Criminal side)
+In the matter of:
+OSHI
+v.
+Alteo Agri Ltd
+Judgment
+Accused being an employer is charged under Sections 5(1) & 85(1)(a) and 94(1) (i)
+(vi) of the Occupational Safety and Health Act – Act No.28 of 2005 coupled with Section 44(2) of the Interpretation and General Clauses Act with unlawfully:
+1. failing on or about the 6th day of September 2017 to ensure so far as is reasonably practicable, the safety and health at work of one of its employees namely one Rajen Luchmun who sustained injury to his left lower abdomen when he was hit by a loader of make Bell with identification number FB/03/12, which was reversing in the sugarcane field at Bel Etang.
+2. failing on or about the 7th day of September 2017 to forthwith notify the Director, Occupational Safety and Health by the quickest practicable means of an accident arising out of work which occurred in the sugarcane field at Bel Etang on the 6th September 2017 and as a result of which one of its
+employees, namely one Rajen Luchmun sustained injury to his left lower abdomen which necessitated his admission at the hospital for more than 24 hours.
+The particulars of the charge as regards Count one were provided by the Prosecution upon request of the Defence which are as follows:
+1. A suitable and sufficient risk assessment of any risk to the safety and health to which any employee is exposed while the Bell Loader is reversing should have been carried out.
+2. Bell loader should have been fitted with a reverse alarm to warn any employee that the bell loader is reversing.
+3. Adequate training as field supervisor should have been provided.
+The Accused through its representative, Mr. Arvind Sooknauth in his capacity as Safety and Health Officer, has pleaded not guilty to Count one and guilty to Count two. It has retained the services of Counsel at its trial.
+The case for the Prosecution unfolded as follows:
+Mr. P. Seetohul in his capacity as Acting Principal Safety and Health Officer gave evidence in Court.
+He enquired into an accident at work which occurred on 6 September 2017 in the sugarcane field at Bel Etang where one employee, Mr. Rajen Luchmun, sustained injury.
+He took four photographs on 21.9.2017 at Bel Etang sugarcane field which he bound in a booklet with explanatory notes as per Docs. B1, B2, B3 and B4. He took another set of three photographs at Sans Souci Sugar Field on 15.11.2018 which he bound in another booklet (Docs. C1, C2 and C3) with explanatory notes. On 27.4.2018, he received a copy of a certificate of incorporation of change of name of Alteo Limited to Alteo Agri Limited (Doc. E). He recorded a statement from an authorised Accused’s representative, Mr. Joseph Jean Gérard Lamalétie in his capacity as Area Manager under warning on 28.9.2018 (Doc. G) wherein he denied
+the charge in relation to Count one and maintained that the system of work of Accused was a safe one.
+As regards Count two, on 12.9.2017, he received a form of notification of accident dated 8.9.2017 from the Accused as per Doc. D and he further recorded a statement under warning from the Accused’s authorised representative, Mr. Arvind Sooknauth (Safety & Health Officer) on 18.9.2020 (Doc. J) wherein he denied the charge.
+His observations were as follows: -
+Docs. B1 and B2 showed the Bell loader FB/03/12 which hit against Mr. Rajen Luchmun, while reversing. They also showed the second Bell loader FB/01/12 in which Mr. Vell Veerasawmy was working and the place where Mr. Rajen Luchmun was standing and talking to him at the time of accident. Furthermore, they showed the positioning of the Bell loaders at that time. Docs. B3 and B4 showed the mechanical parts of the loader which prevented the operator of the Bell loader involved in the accident from seeing at the back of the Bell loader while reversing.
+Doc. C3 showed a reverse alarm (emanating from a reverse warning system as per Docs. C1 & C2) installed by the Accused on the Bell loader FB/03/12 after the accident to warn any person in the surrounding that the Bell loader was reversing.
+His observations as per his report dated 26.11.2018 (Doc. K) were as follows:
+1. The Bell loader involved in the accident was of make Bell bearing identification number FB/03/12.
+2. The machine had a grabber which was used to load sugarcane from the field into the lorry box.
+3. The Bell loader had a cabin in which the operator sat and operated the loader.
+4. In the operator’s cabin, the operator could not see at the back while reversing as the line of vision was blocked with the mechanical parts. Side mirrors were provided to see on each side of the loader.
+5. Any person in the vicinity could sustain injury while the Bell loader was reversing.
+His enquiry revealed:
+Bell loaders were used to load cut sugarcane in a lorry box. They worked simultaneously to fill the lorry box with sugarcane. According to the procedures in place, the Bell loaders had to move forward to collect sugarcane and reverse to get out of a sugarcane field. They were not allowed to turn in the field and they should get out of the field in reversing position. One Field Supervisor was present in the field to give instructions to the operators.
+On 6.9.2017, two Bell loaders were operating simultaneously in the sugarcane field at Bel Etang. Bell loader FB/01/12 was operated by Mr. Vell Veerasawmy in field 333300 and Bell loader FB/03/12 was operated by Mr. Kunal Padaruth in the field 333301.
+At about 13.30 hours, Mr. Vell Veerasawmy applied the horn of the Bell loader FB/01/12 to ask for work instructions from Mr. Rajen Luchmun as he was the Field Supervisor. Then, he stopped his Bell loader in the field and Mr. R. Luchmun went to talk to him. Suddenly, while the Bell loader FB/03/12 was reversing, it hit against Mr. R. Luchmun and he sustained injury as per the medical certificate (Doc.
+A).
+On 19.10.2016, a risk assessment was carried out by the Accused (Doc. L)
+wherein it was stated “all bell are fitted with rear view mirrors”, but the Bell loader FB/03/12 was not provided with same.
+There was a letter dated 17.4.2018(Doc. M) from Axess Limited which was the representative of the dealer, Bell, in Mauritius where it was signed by the Service Manager, Mr. Jean Philip Jupin de Fondaumiere, wherein the company had checked with the supplier Bell if a backup alarm could be ordered and fitted to the Bell loader from original Bell parts and unfortunately that option did not exist for that particular machine. However, the Service Manager confirmed therein that it was possible to have an installation done with a locally purchased part and that device would operate as a backup alarm while the Bell loader was reversing. But same was not provided to the Bell loader FB/03/12. He had received a record of attendance of Mr. R.
+Luchmun in his position as Supervisor (Doc. N.). But no training had been given to him. It was only after the accident that training was given to him as regards the procedures to be followed in the field.
+According to his enquiry, no sufficient and suitable risk assessment was carried out and the Field Supervisor did not have adequate training. He concluded that there was an insufficient and unsuitable risk assessment done on 19.10.2016 (Doc. L) by Accused wherein it was stated that all Bell loaders were fitted with rear view mirrors, while the Bell loader FB/03/12 was not provided with same as per his report (Doc. K). He contended that even though it would have been fitted with a rear view mirror, the operator would not have seen at the back. Hence, the risk assessment was not sufficient and suitable as Bell loaders should have been fitted with a reverse alarm to warn any person around.
+To prevent the accident according to his enquiry, a suitable and sufficient risk assessment should have been done and a safe working procedure should have been put in place followed by training of all employees including the Supervisors. The Bell loaders should have been fitted with a reverse alarm to warn any person around.
+Under cross-examination, he said that he was an expert in the field of health and safety at work. When he saw the two Bell loaders, they were in their original condition from the manufacturer. He was not more of an expert than those present at the Bell manufacturing industry. He did not agree that a reverse alarm was not required and he could not answer for the manufacturing industry which did not add a reverse alarm on those machines as it was not necessary. He agreed that originally, they did not have a reverse alarm on those machines. He was present when both Bell loaders were actively in operation and carrying out their functions. He did not measure the noise level but inquired from witnesses. He was told that when the Bell loader was in operation, when the operator spoke, they could not hear. There was a lot of noise in the surrounding. The manual for sugarcane loaders on safety warnings, made no mention of any rear reverse alarm system being required. Bell parts did not unfortunately cater for that option for that particular machine. Axess company represented Bell in Mauritius and was an authorised dealer of Bell.
+He further stated that Mr. R. Luchmun was very much aware of the risks and the dangers to which he could be exposed whilst carrying out his functions. He was the one responsible for the safety of those employees. He did not agree that Mr. R.
+Luchmun having chosen to place himself in between two Bell loaders, because he was responsible for the operation, was the cause of the accident. The Bell loader FB/01/12 was not in operation when Mr. R. Luchmun was giving instructions. Only
+one was in operation and the machine was more than 25 metres away. The Bell loaders were loading the sugarcane.
+The injured person, Mr. Rajen Luchmun, gave evidence in Court.
+On 6.9.2017, he was working as Field Supervisor in the sugarcane field at Bel Etang and had one year experience at that time. His job was to supervise the loading of sugarcane on lorries and filling them up by means of Bell loaders and to monitor their height and movement. He received instructions from his Head, Mr.
+Gérard.
+The accident happened on the material day when there was a change of field and while he was giving work instructions to Mr. Vell Veerasawmy, he was facing him. Mr. V. Veerasawmy was on his Bell loader and he had completed with the lorry that had to be filled up. When two Bell loaders were doing the filling, one of them did it quicker than the other. The other Bell loader was still in motion following instructions he gave in the other field and was generating noise. The present field was separate and the sugarcane had already been loaded. But the other field was close to the present one although it was on the other side of the road. While he was giving instructions, he heard a noise, the driver of the other Bell loader while continuing to reverse came close to him and hit him.
+That accident was not supposed to have happened as the driver while reversing had to look in his mirror, ought to have slowed down and had to move on the other side of the road. But the driver continued to reverse.
+He obtained training as to how to do that job of Field Supervisor, as he obtained training on spot from a Field Supervisor who did that work before. Mr.
+Lamalétie asked him to learn from him. Then, he followed his instructions. The Bell loader that hit him was driven by Mr. Kunal Padaruth. He was not a driver as he was a Field Supervisor. He was to supervise the movement of the work of the Bell operators and if there was a change, he told them which field they had to go. The driver was supposed to come in and out and then turn near the road. He had to tell the drivers(operators) not to come close to the Bell loaders while reversing as when the Bell loaders left, the scattered canes had to be collected. That was his job. Mr. K.
+Padaruth was working under his supervision. He gave him instructions on the
+material day to fill up that lorry. The operator was not supposed to leave that field where he was meant to work and to proceed to the next one.
+Under cross-examination, he stated that in the year 2017, he was well aware of all the protocol in place at that time. He received field training from his Superiors on spot. He gave instructions to both operators of Bell loaders namely Mr. V.
+Veerasawmy and Mr. K. Padaruth. The accident happened because of the fault of Mr. K. Padaruth. The Accused was not responsible at all for the manner in which Mr.
+K. Padaruth drove the Bell loader concerned at the material time.
+Mr. Vell Veerasawmy gave evidence in Court.
+In 2017, he had been working for about three years for the Accused. On 6.9.2017, he was working as Bell operator for the accused company in the sugarcane field at Bel Etang. There were 2 Bell loaders, 2 cane collectors and lorry helpers. He had already completed the filling up of his lorry. He parked his machine, half of which was on the road and half was on the field, waiting for instructions from Mr.
+Rajen Luchmun. He witnessed the accident caused by Mr. Padaruth as driver of the other Bell loader while reversing the machine.
+Under cross examination, he conceded that prior to this accident, there was no similar occurrence. He further conceded that the accident occurred by the exclusive fault of Mr. K. Padaruth.
+The Defence did not adduce any evidence in Court.
+I have given due consideration to all the evidence put forward before me and the submissions of learned Counsel for the Accused.
+First and foremost, it remained uncontested and unrebutted that there was a risk assessment done by the Accused on 30.8.2016 and on 19.10.2016 prior to the accident wherein there were existing control measures in place where all Bell loaders were fitted with rear view mirrors and audible horns to warn any person nearby (Doc.
+L).
+Given that a rear view mirror was not found on the Bell loader concerned at the time of the accident as claimed by the enquiring officer, and even if it were to be found as he stressed, it would not have made any difference, as a reverse alarm
+ought to have been installed on the machine, he concluded on that basis that there was no sufficient and suitable risk assessment done by the Accused of any risk to the safety and health to which any employee is exposed, while the Bell loader was reversing so that it followed that inadequate training was dispensed to Field Supervisors and other workers which covered the particulars of the charge under Count one.
+Now, neither the Field Supervisor, Mr. R. Luchmun nor Mr. V. Veerasawmy, the operator of the Bell loader FB/01/12, deposed to the effect that the rear view mirror was missing in the Bell loader FB/03/12 driven by Mr. K. Padaruth on the material day.
+Further, Mr. K. Padaruth was not called as a witness for the Prosecution and who would have enlightened the Court as to the presence or absence of the rear view mirror in that Bell loader FB/03/12 at time of accident.
+Moreover, the enquiring officer, Mr. P. Seetohul, did not produce any photograph of the Bell loader FB/03/12 showing the absence of such a rear view mirror in that machine at time of accident.
+Thus, I do not believe the enquiring officer when he said that the Bell loader FB/03/12 did not have a rear view mirror at the material time as opposed to the risk assessment done by the Accused in the year 2016 (Doc. L).
+It is relevant to note that the Field Supervisor had been doing that work for one year on the material day and for which he received training from his Superiors on spot and which he maintained in cross-examination. The testimony of the enquiring officer remained unrebutted that Mr. V. Veerasawmy who was the operator of Bell loader FB/01/12 that despite the noise level of that machine while in motion, when he applied its horn to seek instructions for work from Mr. R. Luchmun, the latter heard the horn and subsequently after, he parked that machine and the Field Supervisor came to talk to him.
+Now, Mr. P. Seetohul at no time testified in Court that the horn of the Bell loader FB/03/12 was not audible contrary to the risk assessment done by Accused in 2016(Doc. L). Neither the Field Supervisor nor the operator of the other Bell loader deposed in relation to the absence of an audible horn in the Bell loader FB/03/12 at
+the material time. Thus, it can be safely inferred that such an audible horn was present in the machine on the material day in order to warn any person nearby as specified in that risk assessment (Doc. L).
+Therefore, had the operator, Mr. K. Padaruth, applied its horn continuously while reversing, Mr. R. Luchmun would have heard the horn sound and would have moved away and the accident would not have occurred.
+Thus, it is clear enough that the reverse alarm installed on the machine after the accident by the Accused and which was a foreign part not catered for by the Manufacturer or the Manufacturing Industry for Bell loaders, would have had the same effect as a continuous applying of the horn of Bell loader FB/03/12, so that the attention of any person nearby would have been drawn that the machine was reversing.
+Moreover, no Mechanical Engineer was called as an expert witness for the Prosecution, to conclude that a reverse alarm to be fitted to the Bell loader concerned to warn any employee that the Bell loader was reversing, was imperative for remedial action for the system of work of the Accused to be rendered safe.
+It is apposite to note that both the injured person and the other Bell loader operator stated that the Accused could not be held liable at all for the accident, as it occurred due to the fault meaning the sole fault of Mr. Padaruth, the driver of Bell loader FB/03/12, while reversing in the sugarcane field at Bel Etang.
+It is also abundantly clear that the type of work was not new to the Field Supervisor and to the workers concerned for which further training was required, as the risks associated with that type of work had already been assessed by the Accused in the risk assessment done in 2016 (Doc. L) meaning the risks associated with such danger of safety and health had already been identified by the Accused let alone that the Bell loader FB/03/12 was in its original condition and it contained no additional machinery.
+For all the reasons given above, I find that the Prosecution has fallen short of establishing its case beyond reasonable doubt under Count one, that the accident occurred as a result of an unsafe system of work of Accused at the material time, so
+that the threshold for the Accused to discharge the burden placed upon it under section 96(6) of the Occupational Safety and Health Act 2005 was not reached.
+Thus, I dismiss the information against the Accused under Count one. As regards Count two, given that the Accused has pleaded guilty, I find Accused guilty as charged under Count two.
+S.D. Bonomally (Mrs.) (Vice President)
+6.3.26
