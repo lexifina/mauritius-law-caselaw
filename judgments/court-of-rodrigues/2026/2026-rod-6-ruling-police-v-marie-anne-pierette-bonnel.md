@@ -1,0 +1,69 @@
+# Ruling - Police v Marie Anne Pierette Bonnel
+
+- Court: Court of Rodrigues
+- Delivered: 2026-03-20
+- Number: 2026 ROD 6
+- Source: <https://supremecourt.govmu.org/system/files/judgment/18256518/ruling-police-v-marie-anne-pierette-bonnel.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/18256518>
+
+Ruling - Police v Marie Anne Pierette Bonnel
+2026 ROD 6
+IN THE COURT OF RODRIGUES
+PCN:344/2024
+Marie Anne Pierette Bonnel
+Applicant
+v/s
+Police
+Respondent
+Ruling
+The applicant is provisionally charged with the offence of ‘‘Murder’’ in breach of sections 215, 216, 217 and 222 (1) (a) of the Criminal Code. The applicant has moved to be admitted to bail and she was represented by learned counsel Mr Gobin at the hearing. Miss Mungroo learned counsel from the DPP’s office appeared for the respondent.
+The respondent is resisting the present bail application on the following grounds namely, risks of absconding, interference with witnesses and tampering with evidence.
+PS St Pierre duly deputed by the Commissioner of Police deposed to the effect that on the 8th of September 2024, Inspector Grandcourt attended a request at La Ferme Health Centre whereby the death of one Mr Bonnel was certified. As per the officer, the death of Mr Bonnel was due to stab wound and laceration. Inspector Grandcourt attended the residence of the deceased at Anse Nicholas and a search was carried out therein. Two knives were secured on the spot and the applicant was thereafter arrested. The testimony of the officer further revealed that the applicant confessed to the said charge and her two brothers implicated her.
+Concerning the status of the inquiry, the officer stated that the said investigation has been completed including the FSL and MLR have already been confronted to the applicant. It is borne on record that the applicant has a clean record and is not on bail.
+The officer further contended that the nature of evidence is strong against the applicant in light of her confession and based on the fact that she has been implicated by two witnesses, that is her brothers.
+The officer explained the grounds of objections and he was crossed examined by learned counsel appearing for the applicant. An analysis of each ground of objection is discussed below in the present ruling.
+From the dock, the applicant made a statement that she would abide to all conditions to be imposed by the Court.
+Learned counsel for the applicant submitted that though the applicant confessed to the charge, however a lesser charge may be decided under which the applicant may be prosecuted. He further stated that the grounds of objections advanced by the officer are based on mere apprehensions. He invited the Court to take into account of the fact that the police inquiry is completed.
+On the other hand, learned counsel for the respondent, Miss Mungroo stated that the nature of evidence is strong based on the confession of the applicant and the fact that the latter has been implicated by her brothers. It was submitted that the applicant’s family members have knowledge of the sea and as such the risk of absconding cannot be discarded. It was further highlighted that the risk of interference with witnesses is high as the applicant used to reside at Anse Nicholas with her two brothers. It was contended that no bail condition can be imposed in view to reduce the said risks.
+In determining the present application, the Court has considered the provisions of the Bail Act including the principles of bail as explained in the cases of Neeyamuthkhan v DPP [1999 SCJ 284a], Deelchand v DPP and Others [2005 SCJ 215] and Labonne J v DPP [2005 SCJ 38].
+Furthermore, the Court has considered the guidelines expressed in the case of Attorney General of Trinidad and Tobago v Akili Charles No.2 (Trinidad and Tobago) [2022 UKPC 31] whereby it was stated that;
+‘‘50. …bail should be refused in cases where there are substantial grounds to believe the accused would abscond or commit further offences if released on bail.’’ (Underlining is mine).
+Without delving into the merits of the case, taking into account the elements as elicited by PS St Pierre on record, the Court notes that the nature of evidence appears to be strong against the applicant in light of her confession and the statements tendered by the witnesses.
+As regards to the ground of absconding, the officer conveyed to the Court that in light of the seriousness of the charge and eventual severe penalty that the applicant may face, these elements may prompt her to abscond if she is granted bail. It was further stated that the applicant lives near the sea and her family members comprise of fishermen and as such they may help her to abscond. Under cross examination, the officer confirmed that the applicant has a daughter and a fixed place of abode.
+Section 4(1) (a) (i) of the Bail Act provides for the risk of absconding as a ground for refusing bail for failing to surrender to custody or to appear before a Court as and when required. In assessing such a ground, the Court ought to give due consideration to the said factors namely; nature of the offence, character of the applicant and nature of evidence against the latter.
+In the case of Roberts v The State [2015 SCJ 413], it was stated that;
+‘‘Character, antecedents, associations as well as community ties are factors that the Court will look at and are relevant factors to take into consideration. Does the applicant have a fixed place of abode; if so for what period of time? Does he have a wife or partner? Does he have children? Is he in employment? If so, what is the nature of his work and how long has he held his job? .... etc. are the types of questions that the Court will consider. The rationale behind this is that the stronger a person has community ties, in the form of home, family, employment... etc., the less reason he has to abscond.’’
+Though the nature of evidence appears to be strong against the applicant and that the present offence is undoubtedly a serious one, the Court needs to take into account other factors in assessing the said ground of objection.
+The guidelines as per the case of Labonne J v DPP [2005 SCJ 38] are read as follows;
+‘‘It is clear from Maloupe that the decision whether to release a suspect on bail is taken having regard to all relevant considerations and that the nature of the evidence is only one of the relevant considerations.’’
+Therefore, though the nature of evidence and the seriousness of the charge may indicate that the applicant might have a propensity to abscond, however her clean record, fixed place of abode and family ties are the relevant considerations that make the applicant less probable to abscond. As such, the Court is of the opinion that this ground has not been sufficiently substantiated.
+Concerning the second ground of objection, the officer pointed out that the two knives secured have been sent to the FSL for examination and as per the report, no traces of blood including the DNA of the applicant and deceased have been detected. The officer explained that the knife used to commit the act has not yet been secured. Under cross examination, the officer conceded that the alleged knife used to commit the crime may not be recovered.
+The applicant was provisionally charged on the 9th of September 2024 and as per the testimony of the officer, the alleged knife has not been secured yet. The officer’s testimony was very limited in explaining this specific ground of objection and he did not provide the Court with any further details. He did not even explain how potentially the applicant may tamper with the said knife if ever same is recovered. As such, the officer has not been able to sustain this ground of objection.
+In relation to the risk of interference with witnesses, the officer explained that since the applicant lives with her two brothers under the same roof, she may interfere with them.
+The officer under cross examination however admitted that this ground is based on a mere apprehension since statements have already been recorded from the witnesses.
+The officer did not provide the names of the witnesses.
+In the case of Deelchand [supra] it was stated that;
+‘‘It would be preposterous to hold the view that in each and every application for bail, it would suffice that an enquiring officer should express his fear that the applicant would interfere with one or more witnesses for the accused to be denied bail on that ground. To satisfy the court that there is a serious risk of interference with a witness, satisfactory reasons, and appropriate evidence in connection thereof where appropriate, should be given to establish the probability of interference with that witness by the applicant.’’
+Further, as per the judgment of Neeyamuthkhan v DPP [1999 SCJ 284a], a ‘‘generalised risk’’ as to the interference with a witness is not sufficient but rather the risk must be ‘‘identifiable’’ and material evidence in support thereof ought to be adduced to the Court.
+The same line of reasoning in relation to the risk of interference with a witness was adopted by the Supreme Court of Ireland in the case of Director of Public Prosecutions v Mulvey [2014 IESC 18] whereby the following guidelines have been stipulated;
+‘‘Where, however, there are objections they must be related to the grounds upon which bail may validly be refused. Furthermore they cannot be simply made in vacuo but when made must be supported by sufficient evidence to enable the court to arrive at a conclusion of probability and the objections made must be open to questioning on the part of the accused or his counsel. It is not sufficient for the opposing authority or witness to have a belief nor can the court simply act upon the belief of someone else.
+It must itself be satisfied that the objection is sufficient to enable the Court to arrive at the necessary conclusion of probability.’’ (Underlining is mine).
+In the case of Hurnam v The State [2004 PRV 53], it was stated that;
+‘‘It is obvious that a person charged with a serious offence, facing severe penalty if convicted, may well have a powerful incentive to abscond or interfere with witnesses likely to give evidence against him”.
+No doubt that the applicant is faced with a serious charge of murder but the officer confirmed that the witnesses have already tendered their statements and the police inquiry is completed. Though he admitted that this ground of objection is based on a mere apprehension, however considering the relationship the applicant has with the witnesses, the strong nature of evidence against the applicant, the likelihood that both witnesses may give evidence against the applicant during the trial and the strong penalty the applicant may face, these elements tend to indicate that the risk of interference with the witnesses cannot be discarded.
+Though the risk of interference with witnesses exists, it was stated in the case of Maloupe v The District Magistrate of Grand Port [2000 SCJ 223] that conditions may be imposed by the Court in view to curb such a risk. However, before embarking on such an exercise, the Court has to make an assessment as to why and how the imposition of conditions will reduce the said risk to a negligible level, considering the guidelines explained in the judgments of DPP v Aubert [2020 SCJ 214] and DPP v Dilmohamed [2020 SCJ 307].
+In that respect, it was stated in the case of Deelchand [supra] that, ‘‘Security appears applicable to all the risks as it may be an incentive to the applicant to appear for trial, to behave whilst on bail and to refrain from interfering with witnesses, or tampering with evidence’’. Therefore, the surety and the recognizance to be imposed on the applicant would ensure judicial supervision.
+Moreover, reporting conditions, a curfew requirement and a condition prohibiting the applicant to interfere with the witnesses would significantly reduce the risk of interference to a negligible level.
+Now, though stringent conditions can be imposed on the applicant to minimize the risk of interference, the Supreme Court of Canada in the case of R v Zora [2020 SCC 14]
+has provided the following guidelines as to bail conditions namely;
+‘‘87. A bail condition must be reasonable…Conditions must be clear, minimally intrusive, and proportionate to any risk. Conditions will also only be reasonable if they realistically can and will be met by the accused, as “[r]equiring the accused to perform the impossible is simply another means of denying judicial interim release” by setting them up to fail, as well as adding the risk that the accused will be criminally charged for failing to comply.’’ (Underlining is mine).
+Therefore, after having carried out a balancing exercise between the continued detention of the applicant and the latter’s constitutional right to liberty including the presumption of innocence, I order the applicant to be admitted to bail on the following conditions;
+(i) Applicant is to furnish one surety of Rs 200, 000 in cash or bank cheque;
+(ii) Applicant to enter into a recognizance in her own name in the sum of Rs 1,000,000;
+(iii) Applicant to report once daily to the nearest police station from where she resides from 06 00 hours to 18 00 hours;
+(iv) Applicant not to interfere with the witnesses, that is his two brothers directly or indirectly including by phone or social media;
+(v) Applicant not to reside under the same roof together with the two witnesses;
+(vi) Applicant to stay at a fixed place of abode with a fixed telephone line and mobile phone and to notify the police of any change of address;
+(vii) Applicant not to leave Rodrigues without the prior permission of the Court of Rodrigues;
+(viii) Applicant to remit her passport to the police, in case same has not been done.
+Devinash Oozageer District Magistrate 20th March 2026
