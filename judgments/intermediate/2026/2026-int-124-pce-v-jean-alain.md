@@ -1,0 +1,42 @@
+# Pce v Jean Alain
+
+- Court: Intermediate
+- Delivered: 2026-05-27
+- Number: 2026 INT 124
+- Source: <https://supremecourt.govmu.org/system/files/judgment/18424122/pce-v-jean-alain.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/18424122>
+
+Pce v Jean Alain
+2026 INT 124
+CN 271/24
+IN THE INTERMEDIATE COURT OF MAURITIUS (Criminal Division)
+In the matter of: -
+Police
+v/s
+Jean ALAIN
+Judgment
+The accused stands charged with an offence of arson in breach of section 346(1) of the Criminal Code (the ‘Code’). He pleaded not guilty to the charge and both parties were represented by Counsel during the course of the trial which was held in Creole.
+Section 346 (1) of the Code provides that “Any person who wilfully sets fire to any building, ship, boat, storehouse, timberyard or any other place when they are inhabited or in use as a residence or as a place of meeting, whether the same belongs to him or not, shall be liable to penal servitude.” [Emphasis added]
+The prosecution therefore bears the burden of proving beyond reasonable doubt that (i) a fire was set wilfully; (ii) at a place which was inhabited or in use as a residence; and (iii)
+that such place was the property or not of the perpetrator.
+In the present matter, exfacie the Information, the accused is being prosecuted for having set fire to a house belonging to one L. M. G. Boodhram (“W16”) on 06 September 2021.
+The evidence which unfolded before this Court shows that a fire broke in the early hours of 06 September 2021 at a time when W16 was at sleep and whilst the accused was sleeping in a room located next to W16’s room on the first floor of the house.
+As evidenced by the medical examination certificates produced (Doc A & B), both W16 and his concubine one R. Ang Ting Hone (“W17”) sustained burns following the said incident.
+W16 had superficial burns whereas W17 was admitted to hospital up to 10 October 2021. The accused was also examined on 07 September 2021 and no recent injury or burn was observed.
+For the purposes of enquiry, the locus was examined by the Forensic Technologist.
+In his report, he confirmed that a fire broke thereat and explained that the pattern of burning observed on the mattress, the wardrobe and the window panes shows that the fire started on the mattress. However, no evidence was found on the spot to account for the fire.
+As part of the enquiry, a search was effected at the accused’s place and a lighter coloured orange and white was secured. It was sent for examination and was found to be in good working condition. The clothes worn by the accused at that time were also secured for analysis by the Forensic Science Laboratory to determine the presence of blood, epithelial cells and their possible source but nothing conclusive was found in relation to the cause or source of the fire.
+In his written statement to the police, the accused stated that on the eve of the incident, early in the evening, he consumed alcoholic drinks. Thereafter, he attended a family gathering at his niece’s place where he again consumed more alcohol. He was completely drunk and could not go home. He then went to sleep next door at W16’s place. Whilst he was lying on the mattress, he wanted to smoke a cigarette. Whilst he was using his lighter, he lost control of his hand and the lighter touched the mattress. Immediately after, he realised that the mattress had caught fire. He got up and looked for water to put out the fire but the fire rapidly spread. He got out of the room and shouted for help. People came to help put out the fire. He denied having earlier on that day, threatened to set the house on fire and denied having set the fire voluntarily.
+He also denied having run away and explained that he had to leave the spot because he was assaulted by a group of persons.
+W17 gave evidence in Court. She explained that in 2021 she was residing at Cité Batterie Cassé, Ste Croix together with her concubine W16. They were residing on the first floor whereas W16’s brother was residing on the ground floor. On the first floor, there were two bedrooms, one fitted with a mattress. She explained that on 05 September 2021 whilst she was asleep, in the early hours, she heard some noise downstairs but did not pay attention. Then she heard someone taking the stairs and using a lighter. She tried to wake up her concubine but to no avail. She then opened the door and then saw the accused setting the mattress on fire. She could not shout and fainted. She woke up in the hospital, she realised that she had burns on her arms, her face and her knee. She was admitted for a period of 2 months before being discharged from the hospital.
+However, the version given by W17 in chief was seriously tainted during the course of her cross-examination. She was confronted with the previous version she gave to the police during the course of the enquiry and confirmed that whatever stated therein was the truth. She had much difficulty in explaining why in Court she mentioned that she was the one who woke up her concubine and that the latter did not wake up whereas previously she mentioned that her concubine woke her up, asked her to get dressed and to accompany him to see what was happening outside their room.
+W17 had to concede that in her initial statement to police, she did not mention seeing the accused setting the mattress on fire but that upon opening the door she saw that the mattress was already on fire and was lying next to the stairs. She also confirmed that in fact she saw the accused sitting on the stairs. She had to agree that in fact she never saw who set the mattress on fire. In fact, she conceded that as soon as she saw the mattress on fire, the fire came her way and she shouted for help. Immediately after, there was a power cut and smoke everywhere. After which she fainted and got burnt.
+One V. Allas (“W19”) gave evidence in Court. At the material time, she was residing in the house annexed to the house where the fire broke. She saw the fire and went together with other members of her family to help put the fire out. There reaching she went upstairs and saw the accused sleeping. She could not say who put the fire. However, he explained that the fire
+started in the room where the accused was sleeping. She explained that the latter was drunk and tried to light up a cigarette. She confirmed that her two brothers lived in that house and that her brother W16 and his concubine, W17 were sleeping in a room found on the first floor where the floor broke and sustained burns that night.
+An analysis of the evidence adduced before the Court shows that there has been a fire at the residence of W16. It is also not disputed that the accused was present on the spot of the incident at the material time. However, the prosecution had the burden of proving beyond reasonable doubt that the accused wilfully set the fire. On that aspect, the prosecution relied on the version of those present on the spot at the time of the fire.
+I have therefore assessed the testimony given in Court by W17 and 19. I note that a number of inconsistencies were highlighted in the version given in Court by W17 and that part of her version is in contradiction with that of W19. Indeed, in the first part of her testimony given in Court, W16 stated that when she opened the door she saw the accused setting the mattress on fire. However, upon being cross-examined, she changed her version, explaining that the fire was already on at the time she opened the door and that she only saw the accused sitting on the stairs. W19 clearly stated that she did not witness how the fire broke but confirmed that when she reached the first floor, she saw that the accused was sleeping.
+In view of the inconsistencies highlighted in the testimony given by W17 and the contradiction noted with that of W19, I consider that the credibility of both witnesses has been seriously undermined and that the version of W17 cannot be accepted. For the reasons mentioned in the preceding paragraphs and faced with the accused’s denial that he willingly set the fire, I find that the prosecution has failed to prove beyond reasonable doubt that the accused wilfully set the fire.
+Therefore, I am of the view that the prosecution failed to discharge the burden of proving all the elements of the offence beyond reasonable doubt. I accordingly dismiss the case against the accused.
+Delivered this 27 May 2026
+M. Lambert-Henry (Mrs)
+Magistrate Intermediate Court
