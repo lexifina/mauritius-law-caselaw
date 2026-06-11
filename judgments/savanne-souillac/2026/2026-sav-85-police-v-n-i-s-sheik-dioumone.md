@@ -1,0 +1,59 @@
+# POLICE v N I S SHEIK-DIOUMONE
+
+- Court: Savanne (Souillac)
+- Delivered: 2026-06-11
+- Number: 2026 SAV 85
+- Source: <https://supremecourt.govmu.org/system/files/judgment/18615656/police-v-n-i-s-sheik-dioumone-judgment.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/18615656>
+
+Page 1 POLICE v N I S SHEIK-DIOUMONE
+2026 SAV 85
+IN THE DISTRICT COURT OF SAVANNE
+Cause No.: 511/26 Police
+v/s
+Nabeel Ibné Saoud Sheik-Dioumone
+Judgment
+The accused stands charged with the offences of (i) « Larceny » in breach of Section 301(1) of the Criminal Code; and (ii) « Possession of property obtained unlawfully » in breach of Sections 40 and 301(1) of the Criminal Code. Under count I of the information dated 2nd March 2026, the accused stands charged with having on or about 16th January 2026, wilfully and fraudulently abstracted an article not belonging to himself, to wit: a mobile phone. Under count II of the same information, the accused stands charged with having on or about the same date wilfully, unlawfully and without sufficient excuse or justification been found to have in his possession that said article.
+The accused pleaded not guilty to both counts of the information and was inops consilii.
+Case for the Prosecution
+Three witnesses deponed on behalf of the Prosecution, namely PS Domun, Mr A Husraz and Mr V Maudhub.
+Witness no. 2, PS Domun, gave evidence to the effect that on the material date, he had accompanied witness no. 3 to the locus where the latter had shown him where his lorry was parked and where he had kept his mobile phone while effecting deliveries in a shop. Witness no. 2 gave further evidence to the effect that witness no. 3 had also reported to him that he had seen a man reaching through the window and stealing his
+Page 2 phone. According to witness no. 2, during the enquiry the accused was arrested and witness no. 3 positively identified him.
+Witness no. 2 has additionally given evidence to the effect that on the 19th January 2026 at 13.15 hours and at 15.15 hours respectively, he had witnessed the recording of a statement from the accused by witness no. 1 at Rivière des Anguilles CID (Doc A and Doc A1).
+Witness no. 2 was duly cross-examined.
+Witness no. 3, Mr A Husraz, gave evidence to the effect that on the 16th January 2026 while he was delivering goods in Camp Diable, he saw the accused going back and forth near the lorry. Witness no. 3 stated that he went around the lorry to watch and he saw the accused reaching into the lorry through the window and take his mobile phone. According to witness no. 3, the accused then ran away and he ran after the accused but the latter escaped through a yard and onto the main road.
+Witness no. 3 was duly cross-examined.
+Witness no. 4, Mr V Maudhub, gave evidence to the effect that on the material date, he was effecting deliveries together with witness no. 3 and the accused had walked by and then came back. Witness no. 4 stated that witness no. 3 had reported to him that the accused had stolen his phone and ran away. Witness no. 4 further stated that he had seen the accused running and witness no. 3 running after him.
+Witness no. 4 was duly cross-examined and revealed that he only saw the accused running away but there was a phone in his hand.
+Case for the Defence
+The accused deponed under oath and stated that he is innocent and that the witnesses are lying.
+The accused was duly cross-examined.
+In his out of court statements (Doc A and Doc A1), the accused had denied the evidence against him and the charge put to him.
+Page 3
+The Law
+The offence of larceny is provided for under Section 301(1) of the Criminal Code as follows:
+Any person who fraudulently abstracts anything not belonging to himself shall commit larceny and be liable on conviction to imprisonment, and to a fine not exceeding 100,000 rupees.
+Analysis
+The presumption of innocence established by Section 10(2)(a) of the Constitution places a burden upon the Prosecution to prove each element of the offence with which the accused has been charged. In fact, the burden rests on the Prosecution to prove all the elements of the offence beyond reasonable doubt1. When at the close of the case for the Prosecution, a prima facie case has been clearly established against the accused, the burden then shifts on him to satisfy the Court why it should not act on the evidence adduced by the Prosecution2.
+I note that in the present matter there is no evidence that any exhibit was recovered from the accused. The case for the Prosecution therefore rests mainly upon the testimonies of witnesses nos. 3 and 4. Having had the opportunity of seeing witnesses nos. 3 and 4 on the one hand, and the accused on the other hand, depone under oath, I have accordingly assessed their respective evidence and demeanours.
+I find that both witnesses nos. 3 and 4 have deponed without hesitation, and in a confident, clear and straightforward manner. I find that they have both come up with
+1 Boodhoo A. v The State [2004 SCJ 235]
+2 Andoo M vs The Queen [1989 SCJ 257]
+Page 4 a materially consistent version. Indeed, both witnesses nos. 3 and 4 have given the same reason for their presence on the locus in Camp Diable on the material date and they have both specified that they had seen the accused going back and forth on the spot. In addition, both witnesses nos. 3 and 4 have stated that they had seen the accused running away from the locus. I further note that although witness no. 4 has been candid enough to admit that he had not seen the accused taking witness no. 3’s mobile phone from the lorry, he has specified that when he saw the accused running away, the latter had a mobile phone in his hand. Witness no. 4 has also been able to satisfactorily explain why he had not run after the accused as well. Furthermore, I find that the testimony of witness no. 3 is materially consistent with what he had reported to witness no. 2 on the material date itself when he accompanied the latter for an examination of the locus. I have additionally found witness no. 3’s testimony in Court to be consistent with the complaint which he had made to the police on all material issues. I find that despite having been duly cross-examined, neither witness no. 3 nor witness no. 4 wavered from their common version.
+I have also considered whether there is any possibility of mistaken identification of the accused in the present matter. I am alive to the special need for caution before convicting an accused where his defence depends solely or substantially on mistaken identification, the reason being, inter alia, that a mistaken witness can be a convincing one and that a number of such witnesses can all be mistaken3. In assessing the identification evidence adduced by the witnesses nos. 3 and 4, I bear in mind the circumstances of the identification namely, for how long the witness saw the accused parties, from what distance, in what light, whether his observation was impeded, whether the witness had seen the accused before and, if so, how often, did the witness have any special reason for remembering the accused, and how long was there between the original observation and the subsequent identification (this list being by no means exhaustive)4.
+I note that both witnesses nos. 3 and 4 have agreed that they do not know the accused.
+They have both stated that at a certain point in time the accused ran away and witness no. 3 ran after him. I however find that it is in broad daylight that witnesses nos. 3 and 4 had seen the accused on the material date. Although at the material time they were
+3 Parbhoonath vs The Queen [1982 MR 54]
+4 Para. 2.130 - Stone's Justices' Manual 2021 - Part II Evidence - Special rules of evidence in criminal proceedings referred to in the case of Soonarane S. M. K. v The State [2021 SCJ 222]
+Page 5 working, they have both specified that they had seen the accused going back and forth on the spot. Witness no. 3 additionally saw the accused taking away his mobile phone and he ran after the latter implying that he had had to pay particular attention to the accused while following him. I therefore consider that it is not a fleeting glance in difficult circumstances that witnesses nos. 3 and 4 had of the accused. I further find that they had a special reason for remembering the accused as he had been going back and forth on the spot.
+I note that in his out of court statement dated 19th January 2026, the accused had voluntarily related an identification exercise which had taken place between witness no. 3 and himself after he was informed of different types of identification exercises and of his constitutional rights. Witness no. 2 has also confirmed and maintained that witness no. 3 had positively identified the accused during the enquiry. I further find that when they deponed in Court, both witnesses nos. 3 and 4 unhesitatingly and clearly identified the accused. I note that witnesses nos. 3 and 4 have attended Court during only one sitting during which they also deponed in the present matter. Yet, they did not hesitate to identify the accused. In the circumstances, I find that the identification evidence of the accused by witnesses nos. 3 and 4 can be safely relied upon. I further find that witnesses nos. 3 and 4 have deponed as credible witnesses of truth and I find no reason not to rely on their common version.
+As for the accused, I find that he has deponed under oath without hesitation. I however find that his testimony in Court was limited to a general denial of the case against him.
+Even though the accused chose to depone under oath, at no point in time has he given his version of the occurrences of the material date. In addition, despite having not objected to the production of his out of court statements in which he had inter alia related the search which had been carried out at his place, from the line of crossexamination that he had adopted with witness no. 2, it seemed to be the contention of the accused that no search had been carried out on his premises. Yet, when he deponed under oath, the accused did not delve into that issue.
+I additionally note that although the accused did not object to the production of his out of court statements, it is for the first time during the course of cross-examination that the accused contended that he had been assaulted during the course of the enquiry.
+However, this contention of the accused remained akin to a mere comment in passing as the accused did not specify the circumstances of the police brutality he was subjected to, if any. Furthermore, it is for the first time during the course of cross-
+Page 6 examination that the accused came up with the version that witness no. 3 appeared to be in doubt when he identified the accused during the course of the enquiry. At no point in time, however has the accused put this contention to witness no. 3 despite having duly cross-examined the latter. In all, I find that the accused has cut a poor figure in Court and his testimony has remained lacking. I also consider that he was unable to withstand the test of cross-examination as he seemed to be concocting a story as he went along.
+In light of the above, I find that the accused’s testimony, albeit under oath, cannot be relied upon in any manner. I instead choose to believe the concordant and coherent version of witnesses nos. 3 and 4. I am therefore satisfied beyond reasonable doubt that on the material date, the accused had stolen the mobile phone belonging to witness no. 3 and fled from the locus.
+Conclusion
+In light of all that precedes, I find that the Prosecution has proved the case under count I of the information beyond reasonable doubt. I therefore find the accused guilty as charged under count I of the information. The alternative count II is consequently dismissed.
+A Dhunnoo (Miss)
+District Magistrate This 11th June 2026
