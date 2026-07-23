@@ -1,0 +1,102 @@
+# J R POTIRON v POLICE
+
+- Court: Savanne (Souillac)
+- Delivered: 2026-07-23
+- Number: 2026 SAV 117
+- Source: <https://supremecourt.govmu.org/system/files/judgment/18987912/j-r-potiron-v-police-bail-ruling.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/18987912>
+
+Page 1 J R POTIRON v POLICE
+2026 SAV 117
+IN THE DISTRICT COURT OF SAVANNE
+Provisional Cause No.: 510/26
+Jean Rivaldo Potiron Applicant v/s
+Police Respondent
+Ruling
+The applicant stands provisionally charged under two counts of a provisional information dated 10th July 2026 with the offences of (i) « Drug dealing: possession of synthetic cannabinoid for purpose of selling » in breach of Sections 30(1)(f)(ii) and 47(5)(a) of the Dangerous Drugs Act; and (ii) « Money laundering » in breach of Sections 39(1)(a), 39(2), 47(5)(a) and 48 of the Dangerous Drugs Act.
+The applicant has, through his Counsel, moved to be admitted to bail and was represented by Me Moti of Counsel.
+The Enquiring Officer, PS Veerapen, was deputed to resist the present bail application and he deponed under oath.
+Case for the Respondent
+Facts and Circumstances:
+The Enquiring Officer deponed as to the facts and circumstances of the case stating that on the 9th July 2026, ADSU officers searched one Mr J E Jolicoeur and secured from him a sum of Rs 56,600 and a mobile phone. According to the Enquiring Officer, when Mr Jolicoeur was questioned, he stated that the money were proceeds of
+Page 2 synthetic cannabinoids which he had sold to the applicant. The Enquiring Officer further stated that it is the version of Mr Jolicoeur that at the time of the transaction, the applicant was together with another man.
+Grounds:
+The Enquiring Officer put forward the three grounds upon which the respondent is resisting the present application for bail, namely:
+(i) Risk of absconding
+(ii) Risk of interfering with witnesses
+(iii) Risk of reoffending
+Elaborating on the risk of absconding, the Enquiring Officer stated that the police believes that the applicant will abscond as in the past he has committed the offence of breach of condition of release (Doc X1).
+Elaborating on the risk of interfering with witnesses, the Enquiring Officer referred to one co-accused who is still at large and with whom, the police believes, the applicant will interfere if he is released on bail.
+Elaborating on the risk of reoffending, the Enquiring Officer referred to the likelihood of the case being tried before the Intermediate Court, the lucrativeness of the drugs business and the previous conviction of the applicant for a similar offence (Doc X2).
+He further stated that the applicant is on bail for a non cognate offence (Doc PPU1).
+Status of the enquiry:
+The Enquiring Officer gave evidence to the effect that the enquiry is progressing and the report from police IT Unit following the examination of the mobile phones of the applicant and of Mr Jolicoeur is awaited.
+Nature of the evidence:
+It stems out of the Enquiring Officer’s testimony that there is circumstantial evidence against the applicant.
+Page 3
+The Enquiring Officer was duly cross-examined and agreed that no money was secured from the applicant and no drugs were found on his premises. He further agreed that the applicant has strong family ties, is in gainful employment and has a fixed place of abode.
+Case for the Applicant:
+The applicant, from the dock, explained his personal circumstances and prayed to be admitted to bail.
+The Law
+While Section 3 of the Bail Act provides for a right to release on bail, Section 4(1) of the Bail Act provides for the grounds upon which a Court may refuse to release a defendant or a detainee on bail. Section 4(2) of the Bail Act further provides for the factors to be considered by the Court in deciding whether or not to refuse bail.
+In the case of Hurnam Devendranath v The State [2004] PRV 53, the Judicial Committee of the Privy Council, citing with approval Noordally v Attorney-General
+[1986] MR 204, enshrined the principle according to which « the rule is that a suspect should remain at large, his detention on grounds of suspicion the exception ».
+The Supreme Court, in the case of Labonne J V v Director Of Public Prosecutions & Anor [2005] SCJ 38, found that « the two conflicting interests which the law of bail seeks to reconcile are, on the one hand, the need to safeguard the necessary respect for the liberty of the citizen viewed in the context of the presumption of innocence, and, on the other hand, the need to ensure that society and the administration of justice are reasonably protected against serious risks which might materialise in the event that the detainee is really the criminal which he is suspected to be. »
+In the case of Maloupe M.G. v The District Magistrate Of Grand Port [2000] SCJ 223, the Supreme Court explained the rationale of the law of bail at pre-trial stage as follows:
+Page 4 « The rationale of the law of bail at pre-trial stage is, accordingly, that a person should normally be released on bail if the imposition of the conditions reduces the risks referred to above – i.e. risk of absconding, risk to the administration of justice, risk to society – to such an extent that they become negligible having regard to the weight which the presumption of innocence should carry in the balance. When the imposition of the above conditions is considered to be unlikely to make any of the above risks negligible, then bail is to be refused. » A Court hearing an application for bail therefore has to undertake a two-stage assessment. It should firstly assess the risks warranting an objection to bail. Should those risks be substantiated, the imposition of conditions to reduce the risks to a negligible level should thereafter be considered. Bail should be refused only in the event that the imposition of conditions would be unlikely to make the risks negligible.
+In assessing the risks warranting an objection to bail, the Court has a duty consider all evidence put before it which would tend to increase or reduce the likelihood of the risks materialising. Indeed, in the case of Deelchand V v The Director Of Public Prosecutions And Others [2005] SCJ 215, the Supreme Court described the balancing exercise to be undertaken by the Court as follows:
+« It stands to reason that the decision-making process in relation to bail will call for a balancing exercise where all relevant facts have to be given due weight in the balance either in favour of release on bail (where they tend to reduce the likelihood of one of the relevant risks materialising) or in favour of refusal of bail (where they tend to increase the likelihood of one of the relevant risks materialising). »
+The Supreme Court, in the case of Deelchand (supra), also provided guidance for the assessment of the risk of absconding in the following terms:
+« 5.2 The risk of absconding has to be assessed with regard to several relevant factors. Although, as stated in the last passage quoted, the seriousness of the offence may, by itself or in conjunction with some other factor such as the defendant’s criminal record, give a basis for believing that the defendant will fail to surrender through fear of a custodial sentence, this factor must be viewed in conjunction with other factors which may well indicate that the defendant is unlikely to abscond.
+Page 5
+5.3 In Neumeister v Austria (1968) 1 ECHR 91 (27 June 1968) at para 10, the European Court of Human Rights ruled that the severity of the sentence which the defendant would be likely to incur, if convicted, does not in itself justify the inference that he or she would attempt to evade trial if released from detention:
+“The danger of flight cannot … be evaluated solely on the basis of such consideration..0ther factors, especially those relating to the character of the person involved, his morals, his home, his occupation, his assets, his family ties and all kinds of links with the country in which he is being prosecuted may either confirm the existence of a danger of flight or make it appear so small that it cannot justify detention pending trial.”
+5.4 Considerations relevant to the risk of absconding will include the strength, weakness or absence of family, community, professional or occupational ties and financial commitments as such ties, if strong, might be strong incentives not to abscond and, if weak might increase the risk of absconding. The strength of the evidence may also be relevant because if it is likely that the charge will not be proved, the defendant may be less likely to abscond. The court must ask itself: what would be likely to motivate the applicant to abscond and what would be likely to make him refrain from absconding? … »
+In the same case of Deelchand (supra), reference was further made to a book by Neil Corre titled “Bail in Criminal Proceedings” (1990) in which the author pointed out the following which provide guidance in the assessment of the risk of interference with witnesses:
+« “The exception’s most common manifestations are in cases where:
+(a) the defendant has allegedly threatened witnesses;
+(b) the defendant has allegedly made admissions that he intends to do so;
+(c) the witnesses have a close relationship with the defendant, for example in cases of domestic violence or incest;
+(d) the witnesses are especially vulnerable, for example where they live near the defendant or are children or elderly people;
+Page 6
+(e) it is believed that the defendant knows the location of inculpatory documentary evidence which he may destroy, or has hidden stolen property or the proceeds of crime;
+(f) it is believed the defendant will intimidate or bribe jurors;
+(g) other suspects are still at large and may be warned by the defendant The exception does not apply simply because there are further police enquiries or merely because there are suspects who have yet to be apprehended”»
+The Supreme Court, in the case of Deelchand (supra), further ruled that « the risk of offending must be a real one, and that there must be adequate reasons to explain its existence. » The factors which may be considered when assessing the risk of reoffending are the criminal record of the Applicant, the nature of the offence he is suspected to have committed, the sentence expected in case of conviction, the extent to which the suspected offence is lucrative, the connection between the offence charged and the offence feared, the likely consequences of reoffending, the character of the applicant and the nature of the evidence against him.
+Analysis
+A Court undertaking the two-stage assessment has to address two questions. Firstly, does the evidence put before the Court substantiate the risks warranting an objection to bail? Should the answer to the first question be in the affirmative, secondly, will the imposition of conditions reduce those risks to a negligible level?
+In undertaking the two-stage assessment, I pay due regard to the fact that while the Enquiring Officer gave evidence under oath and was duly cross-examined, the applicant elected to make a statement from the dock, thereby not exposing himself to cross-examination.
+Assessment of the nature of the evidence
+I consider that it stems out of the Enquiring Officer’s testimony that the nature of the evidence against the applicant at pre-trial stage is in the form of the evidence of a coaccused party who has implicated the applicant as the person to whom he had sold dangerous drugs and from which transaction he had derived a sum of Rs 56,600. The said co-accused party has also positively identified the applicant.
+Page 7
+I do note that the Enquiring Officer has conceded that the applicant’s premises were searched but no dangerous drugs were found. There is also no evidence of any paraphernalia and money suspected to be proceeds of drugs secured from the applicant. I further find that the nature of the evidence against the applicant at pre-trial stage is also in the form of the mobile phones secured from the applicant and the coaccused although the report from the Police IT Unit pursuant to the examination of these mobile phones is not yet available.
+Undoubtedly, it will be for the trial Court to make the appropriate inferences from the evidence to be adduced by the police and also to assess the credibility and evidence of any suspect witness after having given itself the required warning. Nevertheless, I am not prepared to conclude that the nature of the evidence against the applicant at pre-trial stage is unreliable.
+Risk of absconding:
+As per the testimony of the Enquiring Officer, the risk of absconding is based on the applicant’s records of convictions.
+By virtue of Section 4(2)(b) of the Bail Act one of the factors which the Court is to take into account when assessing the grounds of objection to bail is the nature and gravity of the offence and of the penalty. The judgment in the case of Neumeister v Austria (1968) 1 ECHR 91 referred to in the case of Deelchand (supra), however, makes it clear that « the severity of the sentence which the defendant would be likely to incur, if convicted, does not in itself justify the inference that he or she would attempt to evade trial if released from detention ». Other factors which can be taken into consideration when assessing the risk of absconding are « the strength, weakness or absence of family, community, professional or occupational ties and financial commitments ».
+It stems out of the Enquiring Officer’s testimony that the applicant has strong family ties, is in gainful employment and has a fixed place of abode. These, I find, do not weigh heavily in the balance in favour of increasing the likelihood of the risk of absconding materialising. I have also considered the judgment in the case of Prevost M.O. v The Commissioner Of Police & Ors [2021] SCJ 135, in which 9.94 gm of leaf matter suspected to be cannabis leaves along with 171 seeds in transparent plastic
+Page 8 wrapping suspected to be cannabis seeds estimated at Rs 23,064 were found in the applicant’s house, and in which the Supreme Court made the following findings:
+« However, it would be inappropriate for us to speculate on the punishment likely to be meted out to the applicant, which by the way could also be a fine only. This said, we cannot overlook the fact that the case against the applicant, as disclosed by the evidence put before the learned Magistrate, is a far cry from those cases involving kilograms of drugs of enormous value with ramifications indicative of a local or international network engaged in drug dealing or trafficking. »
+True it is that the offence of drug dealing provided for under Section 30(1)(f)(ii) of the Dangerous Drugs Act is a serious offence. However, bearing in mind the evidence adduced by the Enquiring Officer in respect of the value of the suspected drugs alleged to have been sold to the applicant and their nature, I find that the probable penalty is not so severe as to tempt the applicant to think that he will have nothing to lose by absconding.
+I note that no evidence of the applicant having attempted to resist arrest or to abscond while in custody or of having indicated his intention to abscond was adduced. I additionally find that the allusion to the applicant’s records of convictions for the offence of ‘breach of condition of release’ is a factor to be considered at the stage of assessing the effectiveness of bail conditions in minimising any identified risk to a negligible level.
+In light of the above, I find that the risk of absconding warranting an objection to bail has not been substantiated.
+Risk of interfering with witnesses and tampering with evidence:
+The evidence of the Enquiring Officer on the risk of interfering with witnesses is based on the fact that there is one suspect who is still at large.
+I note that in the present matter, one co-accused party has been arrested and implicated the applicant and another person. The identity of that other person is known to the police and the co-accused has alleged that that person was with the applicant at the time the transaction was being carried out. I however find that the evidence adduced by the Enquiring Officer does not show that the applicant has ever interfered
+Page 9 with witnesses in the past. No evidence of the applicant having threatened witnesses or having made admissions that he intends to do so was adduced before me. I find that the absence of such evidence does not tilt the balance in favour of the risk of interfering with witnesses materialising.
+In addition, I note that no evidence of any relationship between the applicant and the suspect at large such that the latter can be deemed a vulnerable witness who is likely to be easily reached and influenced by the applicant has been adduced.
+In the circumstances, I find that the risk of interfering with witnesses is negligible and has not been substantiated.
+Risk of reoffending:
+The evidence of the Enquiring Officer regarding the risk of reoffending is based on the seriousness of the offence, the lucrativeness of the drugs business and the applicant’s records of convictions.
+I note that the applicant is no stranger to drug offences and he has one previous conviction for drug related offences dating back to the year 2018 involving three counts and in respect of which he was given non-custodial sentences. I further note that when he was arrested in the present matter, the applicant was on bail in respect of a noncognate offence. I additionally bear in mind the consequential value of the suspected drugs alleged to have been sold to the applicant. Moreover, I bear in mind the lucrativeness of the drug business and I reiterate my previous conclusion in respect of the nature of the evidence against the applicant at pre-trial stage. In the circumstances, I find that the nature of the evidence against the applicant coupled with the total value of suspected dangerous drugs, weigh heavily in the balance in favour of increasing the likelihood of the risk of reoffending materialising.
+In light of the above, I find that the risk of reoffending is non-negligible and has been substantiated.
+The balancing exercise
+Page 10 Having found that the risk of reoffending has been substantiated, I now have to assess whether the imposition of conditions will reduce that risk to a negligible level. In this assessment, I consider the one case in which the applicant is on bail while bearing in mind that it is not in respect of a drug related offence. I find it apposite to refer to the following extract from the judgment in the case of Director Of Public Prosecutions v Louis Jimmy Marthe [2013 SCJ 386a]:
+« It must be pointed out that the real issue here is the respect or nonrespect that an accused party has shown for the conditions of his release on bail. One of those conditions is that he will not commit other offences or get involved in any activity that smacks of illegality from a penal point of view. We are, of course, dealing with a situation that comes prior to a conviction which can only take place after due process before a trial court. »
+Despite being on bail, it would appear that the applicant has been involved in yet another activity smacking of illegality from a penal point of view.
+I also pay particular regard to the five previous convictions of the applicant for the offence of ‘breach of condition of release’ and in respect of which the applicant was sentenced from the year 2020 to the year 2023. I have considered an array of conditions which could be contemplated to reduce the risk of reoffending to a negligible level such as the imposition of a surety and a recognizance to provide judicial supervision over the applicant or the imposition of a curfew order and reporting conditions to ensure police supervision over him. I however find that the numerous previous convictions of the applicant for the offence of ‘breach of condition of release’ over the years clearly show his inability to comply with and abide by bail conditions. In the circumstances, I find that no conditions can be imposed to effectively reduce the risk of reoffending to a negligible level.
+Conclusion
+In light of the above, I set aside the present application. However, in view of the amount of time already spent by the applicant in pre-trial detention, I urge the respondent to complete its enquiry and have the main case lodged as expeditiously as possible.
+Page 11
+A Dhunnoo (Miss)
+District Magistrate This 23rd July 2026
