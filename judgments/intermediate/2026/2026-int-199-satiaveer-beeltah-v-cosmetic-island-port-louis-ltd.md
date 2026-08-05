@@ -1,0 +1,31 @@
+# Satiaveer Beeltah v. Cosmetic Island Port Louis Ltd
+
+- Court: Intermediate
+- Delivered: 2026-08-05
+- Number: 2026 INT 199
+- Source: <https://supremecourt.govmu.org/system/files/judgment/19095964/satiaveer-beeltah-v-cosmetic-island-port-louis-ltd_6.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/19095964>
+
+Satiaveer Beeltah v. Cosmetic Island Port Louis Ltd
+2026 INT 199
+THE INTERMEDIATE COURT OF MAURITIUS (Civil Division)
+In the matter of:
+CN 173/2026
+Satiaveer Beeltah Plaintiff
+v.
+Cosmetic Island Port Louis Ltd Defendant
+JUDGMENT
+1. The Plaintiff avers that pursuant to an agreement dated 31st October 2025, the Defendant retained his services as legal advisor on a retainer basis for a period of two years commencing on 1st November 2025 against a monthly fee of Rs.23,000., inclusive of VAT [hereinafter referred to as the “Retainer Agreement”]. The Plaintiff avers that the Defendant neglected to pay to him the fees for the month of March 2026 in spite of service of a notice mise-en-demeure upon it requesting it to comply with its contractual obligations. According to the Plaintiff, the Defendant has, in so doing, wrongfully and unilaterally repudiated the Retainer Agreement and thus, committed a breach of contract. The Plaintiff is, therefore, claiming a total sum of Rs.660,000. as damages from the Defendant together with interest and costs.
+2. The Defendant left default without any valid explanation although there was good service of the process at its registered office. The Plaintiff was, therefore, allowed to make out his case against the Defendant pursuant to section 16(1) of the District and Intermediate Courts (Civil Jurisdiction) Act.
+3. The Plaintiff testified in Court as per the averments of the plaint and produced a series of documents in support thereof. He asserted that the Defendant is engaged in activities involving the operation of massage salons and beauty parlours [Doc A]. He produced a copy of the Retainer Agreement entered into between them [Doc B] and affirmed that he provided legal advice to the Defendant whenever he was required to do so. He also produced receipts for the months of November 2025 to February 2026 witnessing that he had received payments from the Defendant for that period [Doc C, C1 to C3]. He specified that the Defendant was at the material time represented by
+its director, Mrs. Vanessa Geyer. He related that since February 2026, Mrs. Vanessa Geyer had stopped communicating with him, leaving his emails and messages unanswered and the Defendant even failed to settle the fees of March 2026. He, thus, caused a notice mise-en-demeure to be served upon the Defendant summoning it to pay the said fees but same was to no avail. He understood that the Defendant no longer wished to fulfil its obligations under the “Retainer Agreement” and contended that it had committed a breach of the “Retainer Agreement”.
+4. The Plaintiff claimed the sum of Rs.460,000., which represented the fees that should have been paid by the Defendant from March 2026 to 31st October 2027. He also claimed Rs.200,000. as moral damages and explained that he had suffered from professional uncertainty. He asserted that he had done all his cash flow forecast based on this revenue and this represented a significant financial constraint to him. He further claimed interest as from the date of service of the notice mise-en-demeure until final payment and costs.
+5. The case for the Plaintiff was, thereafter, closed.
+6. I have duly assessed all the evidence borne out on record. The Defendant having left default, the evidence adduced on behalf of the Plaintiff has remained wholly unrebutted.
+7. The unchallenged evidence on record reveals that the parties were contractually bound by the Retainer Agreement. It can be gathered therefrom that the Defendant had retained the services of the Plaintiff as legal advisor on a retainer basis for a duration of two years starting from 1st November 2025 against a monthly payment of Rs.23,000., inclusive of VAT. It was convened between the parties that the aforesaid sum would be paid on or before the first working day of each month. The receipts produced by the Plaintiff confirm that the fees had been paid from November 2025 to February 2026.
+8. In the absence of any contradictory evidence, I believe the Plaintiff that the Defendant had stopped paying the fees as from March 2026 in spite of service of a notice miseen-demeure upon it. I also have no reason to doubt his words when he asserted that Mrs. Vanessa Geyer who was the representative of the Defendant at the material time stopped all communications with him. I, accordingly, find that it was justified for him to consider that the Defendant did not want to pursue the contract. On the evidence borne out on record, I am satisfied that the Defendant unilaterally terminated the Retainer Agreement before its term without providing any reason and thus, committed a breach of contract. The Plaintiff is, therefore, entitled to be compensated for the foreseen and foreseeable damages resulting therefrom [vide article 1150 of the Code Civil Mauricien].
+9. The Plaintiff’s claim in the sum of Rs.460,000. as damages for the fees he would have perceived had the Retainer Agreement not been terminated represents the loss of earnings actually sustained by him as well as the loss of expected earnings. These losses are direct consequences of the Defendant’s breach of contract for which the Plaintiff is entitled to be compensated pursuant to articles 1149 and 1150 of the Code Civil Mauricien.
+10. In so far as the claim in the sum of Rs.200,000. is concerned, whilst I am alive that moral damages can be claimed in contractual matters [vide Dupuch v. The Mauritius Broadcasting Corporation 2000 SCJ 45], I have not been satisfied that this claim has been substantiated in the present matter. I, accordingly, decline to award same.
+11. In light of the above, I find that the Plaintiff has, on a balance of probabilities, established his claim in the sum of Rs.460,000. against the Defendant. I, accordingly, order the Defendant to pay to the Plaintiff the total sum of Rs.460,000. together with interest at the legal rate as from the date of judgment until final payment. With costs.
+5th August 2026
+C. Servansing-Bhuruth Magistrate Intermediate Court
