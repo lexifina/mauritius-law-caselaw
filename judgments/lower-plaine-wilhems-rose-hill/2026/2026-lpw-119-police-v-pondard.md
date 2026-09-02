@@ -1,0 +1,29 @@
+# POLICE V PONDARD
+
+- Court: Lower Plaine Wilhems (Rose-Hill)
+- Delivered: 2026-09-02
+- Number: 2026 LPW 119
+- Source: <https://supremecourt.govmu.org/system/files/judgment/19451632/police-v-pondard.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/19451632>
+
+POLICE V PONDARD
+2026 LPW 119
+IN THE DISTRICT COURT OF LOWER PLAINES WILHEMS
+CN: 4745/26 IN THE MATTER OF: -
+POLICE V MARVIN DAREN PONDARD JUDGMENT The Accused is being prosecuted for the offence of Breach of condition of release in breach of section 22 of the Bail Act. Accused pleaded not guilty to the charge and was unrepresented by Counsel at the trial.
+Prosecution produced the out of court statement of the Accused in support of its case.
+The case was closed for the Prosecution.
+Accused elected to give evidence under oath and testified that the contents of his out of court statement are correct. He explained that he was unwell on material day and fell unconscious at around 4pm. He was taken to hospital for treatment by a friend. He was kept under observation then discharged in the evening. He further explained that he went at around 9 pm to the Police station with his medical certificate and produced same to the Police. He apologised for being late. He was cross examined.
+I have carefully considered all evidence in the present case.
+The Accused is not disputing that he was required to report to the Police station before 6pm on the material day nor does he deny that he eventually attended at around 9pm.
+The issue before this Court is not merely whether the Accused reached the Police station late on the material day. The Court must consider the circumstances surrounding that late attendance and whether the Prosecution has proved its case beyond reasonable doubt.
+The Prosecution must establish that the Accused was released on bail, there was an existing bail condition that the Accused should report to the Police before 6pm, the Accused was aware of the said condition, the Accused failed to abide by this condition on the material day and the required mental element.
+It is not disputed that the Accused was granted bail subject to a condition requiring him to report to the Police station before 6pm. On the material day, the Accused reached the Police station around 9pm.
+The Accused has from the outset given one consistent explanation. In his out of court statement, he explained that at approximately 4pm on the material day, he became unwell, fell and lost consciousness. He was taken to the hospital and remained under observation before being discharged. Under oath, the Accused maintained the same version and supported his explanation by producing a medical certificate dated the same day, confirming that he was medically attended to and was certified unfit for work for five days.
+The Prosecution emphasised that the medical certificate states that the Accused was unfit for work and does not specifically state that he was unfit to attend the police station. This Court is of the view that the medical certificate should be assessed together with all the evidence. It supports the fact that the Accused had a medical problem on the material day. The Court also considers the conduct of the Accused. He did not abscond and attended the police station on the same, albeit late, and explained the reason of his delay. He produced to the Police his medical certificate and apologised.
+The Prosecution also suggested that the Accused could have informed the Police before 6pm of his predicament. This Court notes that the Accused mentioned in his out of court statement and under oath that he was brought unconscious to the hospital. There is therefore evidence showing that the Accused was not in a position to contact the Police before 6pm. Moreover, nothing on record suggests that the Accused deliberately chose not to do so.
+In any event, it is for the prosecution to prove beyond reasonable doubt that the Accused knowingly failed to report to the police station before 6pm on the material day. It is not sufficient for the Prosecution to show that the Accused reported late on the material day. It is clear from the evidence that there was an unexpected medical incident at around 4pm on the material day following which he was unable to report to the Police station at the prescribed time.
+The evidence on record in the present case certainly leave this Court with a reasonable doubt as to whether the breach was voluntary or deliberate. The conduct of the Accused namely that he still attended the police station although he was unwell and after being discharged from hospital, provided an explanation to the Police together with his medical certificate, maintained the same explanation under oath in Court and did not attempt to deny the late attendance at the police station, when taken cumulatively is inconsistent with an attempt to deliberately evade or disregard the reporting condition he was subject to.
+As regards the out of court statement, the Accused acknowledges that he had been granted bail subject to certain conditions and that on the material day he was late as he reached the police station around 9pm. He then provided an explanation for his late attendance, namely that he was unwell and attended treatment at the hospital. The statement must be considered in its entirety. The Accused did not simply admit a breach. Rather, he gave an explanation seeking to justify and explain the circumstances surrounding his late attendance. Furthermore, the fact that the Accused apologised for being late cannot in itself be construed as a confession or admission of guilt. Therefore, the out of court statement is not a clear or unambiguous admission of guilt.
+In view of the above, this Court finds that the Accused should be given the benefit of the doubt and accordingly dismiss the present case against the Accused.
+P. VEERABADRAN- MUDALIAR SENIOR DISTRICT MAGISTRATE 02 SEPTEMBER 2026
