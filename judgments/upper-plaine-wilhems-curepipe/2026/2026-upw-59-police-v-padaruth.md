@@ -1,0 +1,34 @@
+# Police v Padaruth
+
+- Court: Upper Plaine Wilhems (Curepipe)
+- Delivered: 2026-09-11
+- Number: 2026 UPW 59
+- Source: <https://supremecourt.govmu.org/system/files/judgment/19460290/police-v-padaruth_0.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/19460290>
+
+Police v Padaruth
+2026 UPW 59
+IN THE DISTRICT COURT OF UPPER PLAINES WILHEMS
+Cause No: 7846/23 In the matter of:
+POLICE V BIRBALSING PADARUTH JUDGMENT 1. The accused stands charged with the offence of assault in breach of section 230(1) of the Criminal Code.
+2. The accused pleaded not guilty to the charge and was not represented by counsel at trial.
+3. The proceedings were held in Creole.
+Case for the Prosecution 4. At the outset of the proceedings, the prosecution produced the PF 58 of witness No. 2. Same was marked as ‘Doc A’.
+5. Witness No. 1, PS Dhunoo, testified that on 05 May 2023 at 08 59 hours at Midlands Police Station, he recorded a statement from the accused. Same was produced and marked as ‘’Doc B’. In cross-examination, he stated that he did not verify the Safe City camera. In re-examination, he explained that he did not view the Safe City camera and that it was very far from the place of the incident.
+6. Witness No. 2, Mr Hemchand Mundhoo, confirmed that on 22 April 2023 at 13 10 hours at Midlands Police Station he made a declaration. He stated in a gist that on 22 April 2023, he was on his way back from a birthday party in the company of his wife, Mrs Preeteema Mundhoo, when a car stopped on the right. A person called his name and started to insult him. As such, he crossed the road whilst his wife was waiting. He lowered himself to talk to the said person, who was the driver and asked him the reason for uttering foul words and requested him to show some respect as his wife was also present. The said person placed his right hand around his neck, drove off for some 20 to 25 metres and then let go of him. He fell in the middle of the road, was unconscious and regained consciousness when he
+was in the police van on the way to Rose Belle Hospital. He explained that he was injured on his shoulder, hips and back. He also mentioned that he knew that person, given that in the past the latter had damaged his belongings. He identified the person as being the accused party.
+7. He was duly cross-examined. He stated in a gist it would be for the accused to know as to how he was able to drive when he had his hand around his neck. He confirmed having had some alcohol but explained that he was fine and that he was walking in the company of his wife. He mentioned that he was injured and that his shoulder was still painful. He denied sleeping under the shop and stated that his wife was with him. He replied in the affirmative upon it was put to him by the accused that the latter agreed having called him.
+8. The prosecution elected not to call witness No. 3 and the accused did not wish that the said witness be tendered for cross-examination.
+Case for the defence 9. The accused elected to depose under oath. The accused swore to the truth of his statement and testified in a gist that he was not sure that the complainant’s hand was on the door of his car when he started to drive off. He explained that in the past they have had some issues and that when the complainant is drunk, he would become violent. He mentioned that when the complainant started to talk about past issues, his wife asked him to start the car and to drive off. He further stated that he was not aware of what happened, including whether the accused fell down or not. On the following day, the complainant phoned him and told him about same.
+10. He was duly cross-examined. He stated in a gist that on 22 April at 02 15 hours there was an issue between himself and the complainant. He was in his car and he had stopped. Upon it was put to him that there was an argument, he held the complainant by his neck, dragged him over a distance and that he mentioned that he did not take note of same. In reply, the accused stated that he did not hold the complainant by his neck.
+The Law 11. Section 230(1) of the Criminal Code provides:
+“(1) Where such wound, blow or other violence or assault has not caused any sickness or incapacity from personal labour of the description mentioned in section 228 the offender shall be punished by imprisonment for a term not exceeding 2 years, and by a fine not exceeding 50,000 rupees.”
+Analysis
+12. I have duly considered all evidence on record and the demeanour of the witnesses as well as that of the accused party. I bear in mind the presumption of innocence as enshrined in the Constitution and that the prosecution has the burden to prove all elements of the offence beyond reasonable doubt.
+13. True it is that the accused deposed under oath, swore to the truth of his out-ofcourt statement and denied, inter alia, having held the complainant by his neck. I am alive that he has also denied the allegations in his out-of-court statement.
+However, I have carefully considered his demeanour. He appeared agitated, hesitant and unconvincing. I note that he stated that he was not sure whether the complainant’s hand was on the door of his car and he started to drive. He also mentioned that he was not aware what happened, including whether the accused fell down or not. It was on the following day that the complainant phoned him and told him about same. In his out-of-court statement, it is mentioned inter alia that the complainant “..fine appuye so deux la main lor mo bordire la porte et li ti pé coumence koz banne problem…et mo fine demar mo lauto mo fine rentre cote moi”. Overall, I do not find his version to be credible.
+14. On the other hand, the complainant explained in a detailed manner the circumstances of the incident. He stated in a gist that when he lowered himself to talk to the accused, the latter put his right hand around his neck, drove off for some 20 to 25 metres and then let go of him. He fell in the middle of the road, was unconscious and regained consciousness when he was in the police van on the way to Rose Belle Hospital. He stated that he was injured on his shoulder, hips and back. I note that he deposed in a consistent and confident manner. He also withstood well the test of cross-examination. I have no reason to doubt his version and I find him to be a witness of truth. Furthermore, there is a PF58 on record, indicating that he was injured and same is consistent with his version.
+15. I am also alive as to the bad blood existing between the parties and I bear in mind that such argument is a double-edged sword (Jeeha v The State 2019 SCJ 133).
+16. In light of the above, I am satisfied beyond reasonable doubt that the accused has wilfully and unlawfully assaulted witness No. 2.
+Conclusion 17. Given that the prosecution has proved its case beyond reasonable doubt, I find the accused guilty as charged.
+R. Chineah S.D. Magistrate 11 September 2026
