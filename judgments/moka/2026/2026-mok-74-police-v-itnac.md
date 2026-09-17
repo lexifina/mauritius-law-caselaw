@@ -1,0 +1,32 @@
+# police v itnac
+
+- Court: Moka
+- Delivered: 2026-09-17
+- Number: 2026 MOK 74
+- Source: <https://supremecourt.govmu.org/system/files/judgment/19461642/police-v-itnac.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/19461642>
+
+police v itnac
+2026 MOK 74
+IN THE DISTRICT COURT OF MOKA CN 2073/24
+Police v Robin Arvin ITNAC
+Judgment
+Accused is being prosecuted for breach of the protection from domestic violence act.
+He pleaded not guilty and was not represented. It is reproached of accused that he assaulted his wife on 25.8.23.
+Witness 1 produced the out of court statement of accused. He was not cross examined.
+Witness 2 was called and stated that he recorded a statement from the declarant, witness 3. He observed that the latter bore reddish marks on her neck and a dressing at her chin. He inserted same in the footnote of the OB entry. In cross examination he confirmed the marks seen on declarant and that no pf58 was issued as she had already a dressing on her chin.
+Witness 3, the declarant deponed. She narrated that in 2021 to 2023, she was living in concubinage with the accused and they have a child together. She then left accused and lived at her mother’s place. On 25.8.23, at around 17.30, accused approached her when she was leaving work and she agreed to have a conversation with him and they went in his van to do so. The latter took off and brought her to his house. He took her phone, manipulated same and smashed it. He then assaulted her with fisty cuff blows and kicks over her body and face and as a result of which she fell on the floor. He continued to kick her and when he kicked her on her head with his right foot, her chin hit the floor and started bleeding. She was injured and stayed on the floor. He sequestrated her for 3 days. On one of those days, she requested him to bring her to hospital for treatment. He accompanied her during that time and she could not report the matter. She got stitches and was brought back to his place until her mother came with the police and found her. She stated that she was a victim of domestic violence since she lived accused.
+In cross examination, she denied that she was the one who called the accused to her place of work and maintained that the accused was present and she could not report the matter to the doctor. She denied that she was brought to the doctor on the same day. She stated not having shouted as she was scared and traumatised as she was always threatened by accused for consequences if she failed to obey. She
+stated that she had to pretend everything was okay on that day for fear of being beaten again.
+Accused deponed under oath. He denied the case against him. He stated that declarant sent him messages and insisted for him to meet her. She entered his van and insisted to go at his place. He received a call and she got angry and they got into an argument. She pushed him against the bed and when he pushed back, her chin knocked against the wardrobe. She got injured and he brought her to the hospital. He denied having been present when she got stitches and stated that she took leave from work with a medical certificate. On their way back, they stopped to get food and returned home at his place. The police then came on the next day and he came to know that she reported a case against him. He stated that the injuries on her neck were hickeys.
+He was cross examined and denied having assaulted her. He agreed that he gave a statement to the police but could not say as to why he did not mention that he brought the declarant to hospital. He stated that his version was not written by the police.
+I have duly analysed the evidence on record. I have also observed and assessed the demeanour of the declarant and that of accused who deponed under oath. The burden is on the prosecution to prove the case against the accused beyond reasonable doubt.
+The version of the declarant in relation to the injuries she suffered is corroborated by the evidence of witness 2 who recorded her declaration at the police station on 29.8.23. There was no pf58 produced. It is not disputed that declarant attended the hospital for treatment before the present matter was reported and that she had an injury at her chin and red marks on her neck.
+However, it is disputed that same was a result of the assault she suffered from the hands of accused. I have the version of accused on oath on the one hand as to how the incident occurred and that of the declarant on the other. In his out of court statement, accused denied the charge against him. However in court and in his defence statement, he admitted having pushed the declarant in self defence.
+I have observed the declarant and she has convinced me as speaking the truth. She was consistent, straightforward and credible. She clearly explained the circumstances of the assault and how she was injured. In her cross examination, she agreed that after the incident , accused and herself had bought food together, however she explained having done so as she was pretending to be okay for fear to be beaten again. She also explained as to why she could not shout whilst being forced in accused’s house given her traumatising experiences with accused previously. I find that her version has remained unshaken in cross examination.
+Accused on the other hand, cut out a poor figure in court. His version was hard to believe and he was inconsistent with the version he gave to the police. He came up
+with new stories in court and tried to make the court believe that it was the declarant who was upset with him given that she saw messages on his phone and hence pushed him against the bed and he pushed her against the wardrobe and she got injured accidentally. His version in court is inconsistent from that given in his out of court statement whilst the version of declarant which was put to the accused in his out of court statement has remained almost the same, even after the years have elapsed.
+I agree that deponing in court is not a memory test and there is bound to be some irregularities and inconsistencies. However, assessing the evidence of the accused on the whole as well as seeing his demeanour, I do not believe his version and I did not find him credible.
+In the light of the above, I find that the prosecution has proved its case beyond reasonable doubt.
+Hence, accused is found guilty as charged.
+G.Rampoortab Senior District Magistrate 17.9.26
