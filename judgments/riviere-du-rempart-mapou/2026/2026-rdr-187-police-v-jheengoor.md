@@ -1,0 +1,38 @@
+# Police v Jheengoor
+
+- Court: Riviere du Rempart (Mapou)
+- Delivered: 2026-09-18
+- Number: 2026 RDR 187
+- Source: <https://supremecourt.govmu.org/system/files/judgment/19391987/police-v-jheengoor.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/19391987>
+
+Police v Jheengoor
+2026 RDR 187
+CN: 5544/2019
+THE DISTRICT COURT OF RIVIERE DU REMPART
+In the matter of:-
+Police
+v
+Shakeel Jazbeer Jheengoor
+JUDGMENT
+Accused stands charged with the offence of gross indecent act in public in breach of section 248 of the Criminal Code for having wilfully and unlawfully committed a gross indecent act in public (outrage public à la pudeur).
+The offence was allegedly committed on 01.01.2019 along Schoenfeld Road, Rivière du Rempart.
+Accused pleaded not guilty. Both Accused and Prosecution were assisted by Counsel. Proceedings were held in Creole.
+The case for Prosecution rests essentially on the testimony of witness no. 3. She explained that she recorded a statement against Accused on 04.01.2019 because on 01.01.2019 (“the material date”) the latter lowered his tracksuit and boxer to show his private parts and said to her thrice: “Guete mo gogot”, and he did so whilst he was standing around 2 metres opposite her gate along Schoenfeld road when she asked him why he threw firecrackers on her garage. She pointed out that she saw Accused from her CCTV footage throwing firecrackers on her garage. She went on to explain that Accused was encouraged by his uncle, aunt and grandmother to do the indecent act, and he also uttered the words: “Fer attention, to pas encore conne moi, mo sorti Grand Baie”. She added that she was in company of her daughter who was disturbed by this incident and got admitted at the hospital for 3 days and was issued a PF 58. She conceded that her daughter, aged 18, did not record any statement because the latter was preparing for her end of year HSC examination, and she recorded her statement after her daughter got discharged on 03.01.2019 from the hospital. She admitted that her family is not in good terms with the family of Accused because they would play loud music and disturb her children in their studies.
+The enquiry officer, PS 1271 Burjoo, was called as witness no. 1. He conceded that the daughter of witness no. 3 declined to record any statement, and no statements were recorded from the neighbours. He confirmed that the family of witness no. 3 and the family of Accused are not in good terms, and the uncle of Accused recorded a precautionary measure against the husband of witness no. 3 prior to the recording of her statement.
+PS 4357 Noyan was called as witness no. 2. He explained that he went on the locus on 04.01.2019 following a statement recorded by witness no. 3. He conceded that the latter did not show him remnants of firecrackers on her garage, and as per her version, the distance between her and Accused was around 5 metres.
+Accused elected to deposed under solemn affirmation. He denied the charge. He explained that he went to visit his family on the material date, and when he finished dinner, he went to play with firecrackers in the yard whilst his family members were still eating inside the house. He went on to explain that witness no. 3 reproached him of throwing firecrackers in her yard, and afterwards, her husband came and said that he will record a statement. He described the intervention of the husband as follows: “line cause un pe brute”.
+The uncle of Accused was called as a defence witness. He explained that he recorded a precautionary measure because the husband of witness no. 3 threatened him, and subsequently, they levelled a false charge against Accused. He went on to explain that Accused was playing with firecrackers in the yard with his son. When questioned about the fact that Accused said that he was playing alone, he replied that he has nothing to say.
+In Saman G. v The State [2004 SCJ 3], the Supreme Court made the following observations:
+“The general rule is that a Court is entitled to act on the sole and uncorroborated evidence of a witness who is a victim in a sexual offence case where the Court finds the witness truthful and has addressed its mind to the danger of acting on uncorroborated evidence. (...)
+Inconsistencies are often understandable and are likely to occur when, for example, the testimony is given in Court long after the event, or for that matter the witness is a young person who may be shy or overpowered by strange Court surroundings or by the delicate nature of the testimony itself. Inconsistencies must therefore be measured by the yardstick of seriousness and materiality which must be linked with the overall issue of truthfulness. Not every inconsistency is serious and material and inconsistencies need not affect per se the appreciation by a trial Court that a particular witness’s testimony is true.”
+In the case at hand, the inconsistencies between the testimony of witness no. 3 and the averments as couched in the information are material. It is averred in the information that Accused, aged 18, lowered his tracksuit colour black together with his boxer, caught hold of his private part, and uttered to the address of witness no. 3, aged 50, the following: “guete mo gogot”. There is nothing in the testimony of witness no. 3 to prove that Accused “caught hold of his private part” as averred in the information.
+Unlike her testimony, there is nothing averred about Accused having uttered the impugned words “guete mo gogot” thrice to witness no. 3. There is also nothing averred in the information about Accused saying
+“Fer attention, to pas encore conne moi, mo sorti Grand Baie”. Besides, the distance separating Accused and witness no. 3 is not clearly elicited. The latter said 2 metres whereas witness no. 2 said 5 metres.
+In addition, there is no complaint lodged by witness no. 3 against the uncle of Accused having allegedly said to witness no. 3 “Eh mo baisse pou moi la aussi” or against the wife of the uncle having allegedly said “Eh baissé ta” or the mother of the uncle having allegedly said the words: “montrer li” “pitin”;
+“donne fesse”.
+It is apposite to note that, on the one hand, witness no. 3 stated that her daughter was present but the latter declined to record any statement. On the other hand, the testimony of the uncle of Accused appears contradictory when he said that his son was playing with Accused with firecrackers in their yard, and the latter having said that he was playing alone in the yard. Be that as it may, there is no independent witness supporting either the version of Accused or that of witness no. 3. Though witness no. 3 mentioned about a CCTV footage, no such evidence was produced and no remnants of firecrackers were shown to witness no. 2 when he went on the locus. Hence, the Court is in presence of the testimony of witness no. 3 who stated that Accused did a gross indecent act in public, and the testimony of the latter denying same. The material inconsistencies affecting the testimony of witness no. 3 undermine its probative value especially that it is not disputed that there is bad blood between the relatives of witness no. 3 and the relatives of Accused. Witness no. 1 confirmed the hostilities existing between the neighbours, to wit, the uncle of Accused recorded a precautionary measure against the husband of witness no. 3 prior to the statement recorded by witness no. 3 against Accused. As such, the risk of concoction between the neighbours cannot be ignored.
+In the circumstances, the Court finds it unsafe to pronounce a conviction. Accordingly, Accused is granted the benefit of the doubt, and the case against him is dismissed.
+Z Cassamally (Dr)
+Senior District Magistrate
+18.09.2026
