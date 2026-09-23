@@ -1,0 +1,25 @@
+# Pce v Sunyasi
+
+- Court: Flacq
+- Delivered: 2026-09-23
+- Number: 2026 FLQ 141
+- Source: <https://supremecourt.govmu.org/system/files/judgment/19422178/pce-v-sunyasi.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/19422178>
+
+Pce v Sunyasi
+2026 FLQ 141
+IN THE DISTRICT COURT OF FLACQ Cause Number: 10128/23 In the matter of:
+POLICE v/s Viraj Sunyasi Ruling 1. The accused is charged under Count I with the offence of ‘involuntary wounds and blows by imprudence’, under Count II with the offence of ‘failing to provide specimen of breath for a breath test’, under Count III with the offence of ‘failing to provide a specimen of blood for analysis, and under Count IV with the offence of ‘Driving motor vehicle with alcohol concentration above prescribed limit’.
+2. He pleaded guilty to Counts I and II and not guilty to Counts III and IV on 21/11/2023. He was not represented by counsel when the information was read over to him in creole on the date in question. On 12/05/2026, accused’s counsel moved for him to change plea under Counts I and II on the grounds that (1) accused was confused when the charge was put to him, (2) accused did not understand the charge, (3) accused was not legally represented, (4) mistake of fact and law, and (5) in the interests of justice.
+3. The prosecution resisted the motion and the matter was argued. The accused deposed under oath to explain that he pleaded guilty on both counts because he was confused and he did not understand the charge under Count I which related to ‘wounds and blows’ and he believed it was a case of accident. He stated he did not understand what ‘wounds and
+blows’ meant under Count I. He also did not understand Count II. He panicked and made a mistake when he pleaded guilty to the charges under Counts I and II. He also stated that his previous counsel did not explain the charges to him. He maintained his version under cross-examination.
+4. Both defence counsel and prosecuting counsel submitted in law.
+Analysis 5. I have duly considered the testimony of the accused and the submissions by counsel.
+6. It is trite law that a plea should be unequivocal, unambiguous and clear. The principles for change of plea have been set out in the case of Sookun v The Queen 1982 MR 230:
+“…But magistrates should bear in mind, particularly when dealing with unrepresented persons, that they should not act on a guilty plea if there is any ground for believing that it is not unequivocal. At any time before conviction, an accused party may be allowed to change his plea and, if the magistrate feels that the interests of justice so require, it is his duty to alter the plea and record one of not guilty. (See R. v. Blandford Justices (1966) 1 ALL E.R.
+1021). Of course, this applies mostly to cases where it is apparent that the accused has pleaded guilty by mistake of fact or of law or where, instead of giving a straight answer when asked to plead, he replies “guilty but…”. In cases such as the present one, on the other hand, the proper course is to make sure of the plea by, for example, asking the accused whether he maintains it and thereby admits that his statement is untrue, or by inviting the prosecution to call its other witnesses….” 7. In the case of Lalloo v The State 2011 SCJ 391, the court observed that:
+“The Court, in its discretion in deciding whether to allow a change of plea to one of not guilty, should be mindful of the presumption of innocence and of an accused’s fundamental right to a fair trial. It is therefore vital for the Court to ensure that he understands the nature of the charge against him before he pleads to it. He will be allowed to alter his plea if he satisfies the court that he has made a genuine mistake of fact or law (Sookun v R [1982 MR 230]), or when his plea of guilty appears to be unclear, ambiguous and equivocal (Isidor v R [1982 MR 262]; Moonsamy Vyraven v The State [1995 MR 128]).However, a motion for a change of plea will not be favourably entertained if made out of the accused’s whims and fancy.”
+8. In the present case, the accused pleaded guilty to Counts I and II and not guilty to Counts III and IV. He stated in court that under Count I, he understood he was being charged in relation to a case of accident and he did not understand what ‘wounds and blows’ meant until same was explained to him by his counsel. He explained that he panicked, was confused and did not understand the charges that were being read over to him, albeit in creole. Having heard the accused depose in court, I do find his version credible as to the fact that he made a genuine mistake on the day he pleaded guilty to Counts I and II.
+9. Bearing in mind the presumption of innocence and the accused’s right to a fair trial under the Constitution, I find that this is a fit and proper case for the court to exercise its discretion in the interests of justice to allow accused to change his plea under Counts I and II from guilty to not guilty.
+10. For all the reasons given, I grant the accused’s motion for change of plea under Counts I and II.
+Ms. Veda Dawoonauth Ag. Senior District Magistrate 23rd September 2026
