@@ -1,0 +1,42 @@
+# Judgment - Police v Jean Gino Grandcourt
+
+- Court: Court of Rodrigues
+- Delivered: 2026-09-24
+- Number: 2026 ROD 48
+- Source: <https://supremecourt.govmu.org/system/files/judgment/19458657/judgment-police-v-jean-gino-grandcourt.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/19458657>
+
+Judgment - Police v Jean Gino Grandcourt
+2026 ROD 48
+IN THE COURT OF RODRIGUES CN: 328/2025
+Police
+v/s
+Jean Gino Grandcourt
+Judgment
+In an information lodged against the accused, the latter stands charged with the following offences namely, under count I, “failing to fasten seat belt”, under count II,
+“carrying passenger in the open pickup area of double cab/dual purpose vehicle”, under count III, “failing to wear a protective mask” and under count IV, “outrage against an agent of civil authorities” in breach of the provisions of the Road Traffic Act and section 156 (3) of the Criminal code respectively.
+As per the particulars of the information, it is averred under count IV that on the 28th of October 2021, the accused allegedly stated the following to PC Clair, “ah mo pane met seintir vine bez moi contravention bane falou zot maman la police”.
+The accused pleaded not guilty to the said charges and he was represented by Mr Dayal at trial stage.
+At the outset of the proceedings, the prosecution produced a memo from the NTA for vehicle registered as “90 RZR 97” under the name of the accused. The official status of PC Clair and a duty roaster were also produced to the Court.
+PC Collet produced the two defence statements of the accused dated the 29th of October 2021 and 13th of July 2023. The accused denied the aforementioned charges
+in both of his statements. Under cross examination, the officer confirmed that in the statement dated the 29th of October 2021, the accused stated that he was at work on the 28th of October 2021 from 07 00 hours, that is on the day of the alleged incident.
+He however, conceded that he did not verify same with witnesses or with the accused workers.
+As per the inquiry, the contravention against the accused was taken at 08.35 am on the 28th of October 2021. He agreed that the police failed to verify the alibi given by the accused. The officer further confirmed that the declarant, PC Clair was in the company of other officers, namely PC Larche, listed as witness no.7 in the information.
+The officer could not say as whether the police van was used for mobile patrol and he could not remember whether an entry was made in that respect. His inquiry has further revealed that no mention was made in whose company the accused was at the time of the alleged offences and or whether the other persons were wearing masks.
+PC Clair stated that on the 28th of October 2021, he was in police van registered as
+“37 RM 16” in the company of PC Larche and PC Prudence and performing mobile patrol in the area of Grande La Fourche Corail. The officer stated that there was a vehicle “90 RZR 97” make Isuzu of black colour coming from the direction of La Ferme and proceedings to Montagne Cabris. The vehicle stopped next to the police van and the driver pulled his head from the said vehicle and stated the following words, “ala mo pane met seinture vine bez moi contravention banne falou zot maman la police”.
+The officer stated that he attended the police station of La Ferme to report the aforementioned offences. He further explained that the driver, that is the accused could not be booked as he drove off. In the course of the proceedings, the officer positively identified the accused in the dock.
+Under cross examination, he stated that at 08.35 am on the 28th of October 2021, he was still at the police station of Plaine Corail with the police van. He confirmed that no entry was made in the log book of the police vehicle. He explained that PC Prudence was the driver whilst he was sitting at the back of him and PC Larche was present in the front of the vehicle. He claimed that he saw the accused first at the junction of Grande La Fourche Corail and both PC Prudence and PC Larche saw the accused vehicle. He claimed that thereafter the accused drove towards the police van and he conveyed the alleged words to his address. He further confirmed that he saw the accused only and not the other people in the van. He explained that though the alleged offences took place at 8.35 am he reported the matter to the police station at 12.30 hours. In the course of the cross examination, the officer then stated that there were other people in the accused vehicle. Since the accused drove off, the police van tried to pursue the accused vehicle for 10 minutes. He confirmed that the OB was reported at 13 10 hours and he gave his statement at 12 30 hours at the police station. He stated that from 8.35 am till 13 10 hours, he sought advice from the station manager
+of La Ferme by phone. He admitted that he contravened the accused in the past and the latter was not pleased with same. He surprisingly admitted that it would be difficult to verily understand what happened on the day the alleged offences were committed.
+The prosecution did not call PC Larche and PC Prudence listed as witnesses no.7 and no.8 and the prosecutor moved to close its case. The accused was not called to give evidence.
+Learned counsel submitted that there are material inconsistencies between the statement of the declarant and his testimony in Court. The alleged offences took place at 08 35 hours rather than at 13 10 hours. It was further contended that the police did not verify the alibi given by the accused in the course of the inquiry.
+In the present matter, I have considered the testimonies of the prosecution witnesses and the documentary evidence borne on record.
+As per the information, the accused vehicle is referred as “10 RZR 97” in the information whilst in the NTA certificate the vehicle is registered as “90 RZR 97”.
+Furthermore, as per the information the alleged offences took place on the 28th of October 2021 at 13 10 hours. However, as per PC Collet, the contravention against the accused was established at 08 35 hours. This is in contradiction with the testimony of the declarant as he stated that at 08 35 hours, he was still at the police station of Plaine Corail.
+PC Collet confirmed that the police has failed to inquire into the alibi furnished by the accused in his defence statement. In that respect, the Court has considered the case of B. Auckloo v R [1986 MR 261] whereby it was stated that, ‘‘As to the alibi set up by the appellant in his statement to the Police, it is trite law that it is not for an accused party to prove anything and that the burden of proof or the persuasive burden lies throughout on the prosecution’’. He further confirmed that the inquiry has revealed that no mention was made with whom the accused was or whether any other persons were wearing masks.
+The declarant stated that the said vehicle was of a black colour and he explained how the accused stopped near the police vehicle, whereby the latter allegedly conveyed the said words. However, during the examination in chief, the declarant failed to explain the circumstances relating to counts I, II and III. Furthermore, the declarant
+further confirmed that he was still at the police station of Plaine Corail at 08 35 am whilst PC Collet stated that the contravention against the accused was taken at 08 35 am. However, the declarant stated that the declaration was made at 13 10 hours at the police station of La Ferme. He explained that he sought advice from the station manager and this was the very reason for the delay in recording the OB.
+The declarant himself admitted in Court that it would be difficult to understand what really took place on that day.
+The Court finds that there are material inconsistencies between the testimony of PC Collet and that of the declarant as highlighted above. Furthermore, the declarant did not impress the Court as a reliable witness and his testimony cannot be relied upon in view to convict the accused. The prosecution did not call the other witnesses namely PC Larche and PC Prudence in view to support the version of the declarant.
+Therefore, for the above given reasons and based on the evidence on record, the Court finds that the prosecution has failed to prove its case beyond reasonable doubt and as such the charges are dismissed against the accused.
+Devinash Oozageer District Magistrate 24th September 2026
