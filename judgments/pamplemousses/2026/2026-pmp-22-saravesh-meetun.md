@@ -1,0 +1,52 @@
+# Saravesh Meetun
+
+- Court: Pamplemousses
+- Delivered: 2026-09-29
+- Number: 2026 PMP 22
+- Source: <https://supremecourt.govmu.org/system/files/judgment/19428685/saravesh-meetun.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/19428685>
+
+Saravesh Meetun
+2026 PMP 22
+IN THE DISTRICT COURT OF PAMPLEMOUSSES CN: 5136/23 In the matter of:-
+Police v Saravesh Meetun JUGMENT
+A. Introduction
+1. The Accused stands charged with an offence of Possession of Property Obtained Unlawfully in breach of Sections 40 and 305(1)(b) of the Criminal Code.
+2. The information against the Accused avers that on or about the 29th day of October 2020, at Plaines des Papayes, the Accused was wilfully, unlawfully and without sufficient excuse or justification found to have in his possession articles, to wit: one calf, which had been abstracted by means of a crime, to wit: Larceny made by more than 2 individuals to the prejudice of Mrs. Beebee Sahida Thupsee.
+3. The Accused pleaded not guilty to the charge and was represented by counsel throughout the trial.
+4. The case for the prosecution was conducted by police prosecutor.
+B. The case for the prosecution
+5. Witness no.1 produced the defence statement of the Accused, marked as DOC A. He did enquire about whether one Mr Imam only dealt with bull and not sheep but no good
+information received. According to his enquiry, the transaction happened at 20hrs. The calf was returned to the owner. He confirmed that there was a positive identification procedure.
+The value of the calf was about Rs.18,000-20,000, and the Accused bought it for Rs.13,000.
+6. In cross-examination, witness no.1 confirmed that the Accused brought the police to the place where he bought and collected the calf. According to the Accused’s version, he had received a call from the said Imam Mohamed who stated to the Accused that he had a calf to sell. The Accused thus went to buy the calf for Rs.13,000 which he thought was a good deal. The declarant valued the calf at Rs.18,000. He confirmed that he went to the Accused’s stable in company of his colleagues and Mr Thupsee. He confirmed that the Accused is an animal breeder and has a lot of animals, and the Accused even sells meat.
+He confirmed that the Accused did not try to hide the calf. He also confirmed that as soon as the calf saw Mr Thupsee, it stopped crying. At that moment, the Accused realised that Mr Thupsee was the calf’s owner. He did not ask him for money. He further confirmed that it was never put to the Accused that because was transaction was done at night, it meant that he (the Accused) knew that the calf was stolen.
+7. Witness no.5 confirmed having given a declaration on 29.10.20 at 21:36 at Plaines des Papayes police station concerning the larceny of her calf. Her calf was kept in her stable at Mosque Road. Her stable is enclosed and she did not give permission to anyone to enter her stable. She confirmed that the larceny happened between the hours of 19-19:15.
+She also confirmed that at the time, the value of the calf was Rs.18,000. Following her declaration, she learned that her calf was sold. She found out through her family and a photo of the calf was sent to her. She recognised her calf from the photo. Her husband then went to get the calf back.
+8. Witness no.6 confirmed that he was aware that his wife, witness no.5, made a declaration concerning the larceny of her calf at Plaines des Papayes police station on 29.10.20. He confirmed having gotten the calf back on the next day at the Accused’s place in Goodlands.
+He was informed by a friend that the calf was already sold and was sent a photo of the calf. He recognised the calf from the photo. He then proceeded to the Accused’s place, in company of police and he got the calf back. He did not question the Accused.
+9. In cross-examination, witness no.6 confirmed that he saw the calf in the Accused’s stable.
+There were also other animals and houses. He confirmed that the calf came to him when it saw him. The Accused was present and he was not difficult.
+C. The case for the defence
+10. Under oath, the Accused confirmed having given his defence statement on 31.10.20 at 12:05. He confirmed the truthfulness of what he related therein. He has sheep, goats and cows. He buys and sells these animals which he also feeds. He also sells meat. He lives in a residential area. He confirmed having received a call from one Mr Imam Mohamed on 29.10.20 where the latter proposed to sell him a calf. He knew the said Mr Imam as the latter is also an animal breeder. He bought the calf for Rs.13,000 and it was his intention to then sell it to make a profit. He went to purchase the calf at night because he does not have any specific working hours. He was no hiding. He did not have any doubt that the calf was stolen. He understood that Mr Thupsee was the owner when the calf went to him when it saw him. He did not know that the calf was stolen when he bought it. He simply wanted to make a profit. He did not try to hide the calf when the police came to his house.
+He confirmed having posted a photo of the calf on Facebook. This was how Mr Thupsee found the calf.
+11. In cross-examination, when it was put to the Accused that he ought to have known that the calf was stolen given that its value was Rs.18,000 and he was getting it for Rs.13,000. He did not agree. He went there at night when he was informed because he did not want to lose on a good deal. As soon as he got the calf, he posted its photo on Facebook. He explained if he wanted to hide, he would not have posted the calf on Facebook.
+D. Analysis
+12. Section 40 of the Criminal Code provides, insofar as relevant, that any person who, without sufficient excuse or justification, is found to have in his possession articles carried off, abstracted or obtained by means of a crime or misdemeanour shall be deemed to be an accomplice in that crime or misdemeanour.
+13. The Supreme Court has made it clear that Section 40 contemplates two distinct situations:
+first, where an accused knowingly receives articles obtained by means of a crime or misdemeanour; and secondly, where an accused is found in possession of such articles without sufficient excuse or justification. In the latter situation, once the prosecution establishes that the property was unlawfully obtained and that it was found in the
+possession of the accused, the burden of providing a sufficient excuse or justification falls upon the Accused.1
+14. In the present case, there is no real dispute that the calf was the subject of a larceny and that it was subsequently found in the possession of the Accused. I am therefore satisfied that the prosecution has established the factual basis upon which the Accused was required to account for his possession.
+15. The question which remains therefore is whether the explanation furnished by the Accused amounts to a sufficient excuse or justification.
+16. The Accused has given a clear explanation as to how he came to be in possession of the calf. He stated that he received a telephone call from one Imam Mohamed, whom he knew to be an animal breeder, and with whom he had previously carried out numerous transactions. The latter informed him that he had a calf for sale. Hence, the evidence is that this was a further transaction with a person with whom the Accused already had an established course of dealing. This evidence was not challenged by the prosecution. There is accordingly no basis upon which I could reject the Accused’s account that he knew Mr Imam Mohamed and had previously transacted with him.
+17. The Accused’s explanation must also be considered in light of his own occupation and activities. He is involved in the breeding and sale of animals and he also sells meat. His explanation that he purchased the calf with the intention of reselling it at a profit is therefore consistent with the nature of his business. The purchase price of Rs.13,000 against an estimated value of Rs.18,000 to Rs.20,000 is entirely consistent with his explanation that he had secured himself a good deal. There is nothing inherently wrong in a person, engaged in the buying and selling of animals, seeking to purchase an animal below what he considers to be its resale value.
+18. I also take into account the Accused’s subsequent conduct. He did not conceal the calf.
+He kept it in his stable amongst his other animals and, significantly, posted a photograph of it on Facebook shortly after acquiring it. That photograph ultimately enabled the owner to identify her calf. When the police attended the Accused’s stable, the latter did not attempt to conceal the calf or prevent its recovery.
+19. The prosecution’s case was essentially that the Accused should have realised that the calf was stolen because the transaction took place at night and the Accused purchased it for
+1 Prayag J.P.D v The State 2004 SCJ 29; Nowbuth v The State 2005 SCJ 157
+less than its estimated value. The Accused provided an explanation as to why the transaction happened at night by stating that he had no fixed working hours and did not want to lose the opportunity to purchase the calf. Again, there is no evidence before me which renders that explanation inherently implausible. In any case, the two circumstances raised by the prosecution do not, in my view, displace the explanation furnished by the Accused. It does not establish that his possession was without sufficient excuse or justification. The question before me is not whether, with the benefit of hindsight, that the Accused should have known that the calf was stolen or that he could have asked questions about its provenance. The question is whether his possession has been shown to have been without sufficient excuse or justification.
+20. I find that the Accused has given a sufficient and credible explanation for his possession of the calf. His account is not merely a bare denial of knowledge that the calf was stolen.
+He has explained from whom he obtained it, why he trusted that person from whom he obtained it, why he considered the purchase price a good deal, his acquisition of it for a profit and what he subsequently did with the calf after purchasing it.
+E. Conclusion
+21. For the aforesaid reasons, I find that the prosecution has failed to establish the case against the Accused beyond reasonable doubt and accordingly dismiss the charge against him.
+Mrs. M. D. Chung Kow Cheong District Magistrate 29.09.26
