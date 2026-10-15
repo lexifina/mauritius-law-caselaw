@@ -1,0 +1,68 @@
+# Police V Pompeia
+
+- Court: Upper Plaine Wilhems (Curepipe)
+- Delivered: 2026-10-15
+- Number: 2026 UPW 71
+- Source: <https://supremecourt.govmu.org/system/files/judgment/19532745/police-v-pompeia_0.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/19532745>
+
+Police V Pompeia
+2026 UPW 71
+IN THE DISTRICT COURT OF UPPER PLAINES WILHEMS
+CN: 4938/20 In the matter of:-
+Police
+v
+Jean Vincent Hansley POMPEIA
+JUDGMENT
+1. The Accused stands charged with the offence of driving without due care and attention, in breach of section 123C(1)(a) of the Road Traffic Act (RTA) as amended by Act 23/2016.
+2. The Accused pleaded not guilty to the charge and was legally represented.
+3. The case for the prosecution was conducted by prosecuting counsel, assisted by police prosecutor.
+4. The proceedings were held in English.
+The case for the Prosecution 5. At the very outset, the prosecution moved to produce an NLTA Certificate for vehicle bearing registration number 308RM12, a document certifying the official status of the accused, and a memo showing the damages caused to the said vehicle. Following no objection from the defence counsel, those documents were produced and marked as Doc A, Doc B and Doc C, respectively.
+6. The prosecution thereafter called Witness number 2, then PS 415 Dialava, who stated under oath that on 3rd November 2017, at Curepipe police station, he met with the accused in respect of the present matter. He confirmed that the accused gave a statement to the police after he was explained his constitutional rights and duly cautioned. The statement was produced through no objection from defence counsel and marked as Doc D. In the latter statement, the accused explained the circumstances surrounding the accident. The witness further added that a second statement was taken from the accused on 16th September 2020 at Curepipe police station, after he was explained his constitutional rights and duly cautioned.
+There being no objection from defence counsel, same was produced and marked as Doc D1, wherein the accused has denied the charge against him. The witness further confirmed that on 2nd November 2017, at 20:35, he attended to a ‘road’ accident involving police vehicle bearing registration number 308RM12 which was driven by the accused and he examined the spot in the presence of and under the indication of the accused. Following that, he took notes and measurements and put up a rough sketch, which he identified and produced in court, following no objection by defence counsel. It was marked as Doc E.
+7. Witness number 2 was thereafter briefly cross-examined. It inter alia came to light that the accident occurred in the backyard of the Curepipe police station, an area which is restricted to police officers and police vehicles only. It was put to him that a road takes one from point A to point B. He agreed, although he seemed to contend that the points here were from the yard of the police station to Riviere de la Salle Road. He added that pedestrians have access to the compounds of the police station, although he conceded that when one walks in the yard of the police station, it is because he has a specific business there or for a specific purpose only.
+8. Witness number 3, PS 3716 Tagaully, was thereafter called by the prosecution and he confirmed that on 3rd November 2017, at 14:00, he examined vehicle bearing registration number 308RM12 in the yard of Curepipe police station in respect of the present matter, and following which, he made an entry in the road accident report book. In court, he identified the said entry and confirmed its correctness. Same was produced following no objection from defence counsel and marked as Doc F. He was not cross-examined.
+9. The case for the prosecution was closed without calling Witness number 4, Inspector Sevandee.
+The case for the defence 10. At the close of the case for the prosecution, the defence closed its case without calling the accused.
+Submissions 11. In a gist, defence counsel submitted that the prosecution bears the burden of proving that the accident occurred on a road, and it is his contention that the yard of the police station cannot be considered as a road. In that respect, he referred to inter alia the case of DPP v Lockman [1979 MR 208], quoted in Police v Jeean Indooparsadsing [2011 PL3 200]. He further submitted that the public at large does not have access to the yard of the police station which is restricted to a certain category of persons.
+12. No submission was offered from the prosecution who left matters in the hands of the court.
+The law 13. Section 123C of the RTA provides as follows:
+“123C. Driving without due care or reasonable consideration
+(1) Any person who drives a motor vehicle on a road or other public place-
+(a) without due care and attention; or
+(b) without reasonable consideration for other persons using the road or public place, shall commit an offence and shall, on conviction, be liable to a fine of not less than 5,000 rupees nor more than 15,000 rupees and to imprisonment for a term not exceeding 6 months.
+(2) In the case of a second or subsequent conviction, the offender under subsection (1) shall be liable to a fine of not less than 10,000 rupees nor more than 20,000 rupees and to imprisonment for a term not exceeding 6 months.
+(3) Section 153 of the Criminal Procedure Act shall not apply to a fine imposed under this section.”
+[emphasis added]
+Analysis 14. The presumption of innocence is established by Section 10(2)(a) of the Constitution and the Prosecution has to prove each element of the offence with which the accused has been charged beyond reasonable doubt. It is also established that the accused is entitled to remain silent. His right to silence, however, is exercised at his risk and peril when, at the close of the case for the Prosecution, a prima facie case has been clearly established since the burden then shifts on him to satisfy the Court that it should not act on the evidence adduced by the Prosecution. (vide Andoo M. v. The Queen [1989 SCJ 257]).
+15. The information as drafted, is to the effect that on 2nd November 2017, in the compound of Curepipe Police station, the accused, a police officer, posted at ADSU Central Division, did unlawfully drive a motor vehicle, to wit:- Motor car registration No. 308RM12 (9354DC12), on a road at the place aforesaid, without due care and attention.
+16. There is no denying, based on the evidence on record, that the accident occurred in the backyard of the Curepipe police station, and it is understood that the backyard forms part of the compounds of the police station.
+17. The question I have to firstly determine, even before going into the merits of the present case and determine whether the accused fell below the standard of a reasonable, competent and prudent driver1, is whether the backyard of the police station can be considered a road, since the charge against the accused is that he has driven the said motor vehicle on a road without due care and attention. For the charge to stand against the accused, it is incumbent on the
+Vide Chaddee v The State [2011 SCJ 149], and Mohun L. v The State [2012 SCJ 464]
+Prosecution to establish that the compounds/ backyard of Curepipe police station is a road within the meaning of the law – vide [Director of Public Prosecutions vs Lockman 1979 SCJ 326].
+18. The definition of a ‘road’ at the material time of the offence as per section 2 of the RTA was as follows:
+“(a) a public street, road, bridge and thoroughfare;
+(b) any place over which the public has a right of way for motor vehicles;
+(c) any other road to which the public is granted access; and
+(d) any road reserve not under cultivation or occupied by buildings”.
+19. Clearly, in view of the undisputed facts and circumstances of the present case, section 2(a)
+and (d) do not find their application here.
+20. I shall therefore deal with sections 2(b) and (c) to determine whether the backyard/ compounds of Curepipe police station falls within the definition of the word “road”.
+21. I find it apposite to refer to the case of Sinatambou M.J.G.N. v The State [2004 SCJ 5], wherein it was highlighted that “section 2 of the Road Traffic Act “road” includes a place over which the public has a right of way for motor vehicles or a road to which the public is granted access independently of the fact that it may be privately owned. (D.P.P. v. Lockman [1979 MR 208], Labonne v. R. [1973 MR 275] and Bhatoo v. R. [1984 MR 33]).” 22. Reference was further made to Buchanan v Motor Insurers’ Bureau [1955 1 W.L.R. 488], in Sinatambou M.J.G.N. (supra):
+“… … … when the statute speaks of the public having ‘access’ to the road, what is meant is neither (at one extreme) that the public has a positive right of its own to access, nor (at the other extreme) that there exists no physical obstruction, of greater or less impenetrability, against physical access by the public; but that the public actually and physically enjoys access to it. It is, I think, a certain state of use or possession that is pointed to. There must be, as a matter of fact, walking or driving by the public on the road and such walking or driving must be lawfully performed – that is to say must be permitted or allowed, either expressly or implicitly, by the person or persons to whom the road belongs.” 23. I have analysed the testimony of Witness number 2, and it is clear that although members of the public, mainly pedestrians, have access to the compounds of Curepipe police station, but they only do so when they have a specific business at the police station to attend to. At this juncture, it is useful to quote again the case of DPP vs Lockman (supra), wherein reference was made to the case of Harrison vs Hill [1932 SCJ 13] which laid down the following:
+“what the statute means by “the public” having been granted access is in fact “the public generally, and not the special class of members of the public who have occasion for business or social purposes to go to the premises…”
+[emphasis added]
+24. Therefore, in the context of the present case, the members of the public who have access to the compounds of Curepipe police station are not the general public at large but in fact those members of the public who attend the police station for a business thereat. Hence, the access to the compounds of Curepipe police station is not granted to any member of the public but to a restricted class of the public who have to go to the police station for a specific purpose.
+25. This being said, it is also my considered view that the locus where the accident took place cannot, by any extent of the imagination, be said to be a road. It is particularly useful to look at the rough sketch of the locus, Doc E. Contrary to what Witness number 2 seemed to contend under cross-examination, that because the vehicle in question would be moving from the yard of the police station to Riviere de La Salle Road, those constituted two points thereby constituting a road, it is evident from Doc E that the accident happened well within the backyard of the police station. The vehicle was fully inside the yard when notes and measurements were taken for the purposes of drawing up of the rough sketch. Interestingly, the heading of the rough sketch reads as follows: “… sketch of road accident which occurred on 2/11/17 … in the backyard of Curepipe police station involving police car reg no.
+9354DC12 and the metal exit gate of Curepipe police statement…”. It is clear from the rough sketch that the metal exit gate, when opened, would open on the inside of the backyard.
+Therefore, the impact, as evidenced by the rough sketch, happened well inside the backyard of the police station.
+26. It was reiterated in DPP vs Lockman (supra), quoting Griffin v. Squires (1958) 3 A.E.R.
+468, that “not every place to which the public has access that can be said to be a road.” 27. A determining factor as to whether a spot is a road is that it must be a line of communication between two places (DPP vs Lockman (supra)). It cannot be denied that Curepipe police station is not a line of communication between two places. It constitutes a property which is an end in itself so that one goes to Curepipe police station to go there only. It is not a road which is used to reach another destination.
+28. In the circumstances, I find that Curepipe police station is a place over which the public might have a right of way for motor vehicles, although as per the testimony of Witness number 2, the compounds of the police station is mostly restricted to pedestrians, but such right of way is exclusive and is accessible to a specific class of the public who attends Curepipe police station for a specific purpose. It is not a line of communication between places as per the Oxford dictionary meaning2. I therefore find that the backyard of Curepipe police station cannot fall within the definition of the word “road”.
+29. In the circumstances, given that the charge against the accused is that he drove on a road without due care and attention, it was incumbent on the Prosecution to establish that the
+Vide DPP v Lockman (supra)
+backyard of Curepipe police station falls within the definition of the word “road”. As same has not been established for the aforementioned reasons, I find that the Prosecution case cannot stand.
+Conclusion 30. In light of the above, I find that the charge against the accused cannot stand. I find that the Prosecution has failed to prove its case beyond reasonable doubt. I dismiss the case against the accused.
+A Aubeeluck (Miss)
+Ag. District Magistrate 15th October 2026
