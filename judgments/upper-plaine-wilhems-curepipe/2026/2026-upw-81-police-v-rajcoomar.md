@@ -1,0 +1,51 @@
+# Police v Rajcoomar
+
+- Court: Upper Plaine Wilhems (Curepipe)
+- Delivered: 2026-10-26
+- Number: 2026 UPW 81
+- Source: <https://supremecourt.govmu.org/system/files/judgment/19597860/police-v-rajcoomar.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/19597860>
+
+Police v Rajcoomar
+2026 UPW 81
+IN THE DISTRICT COURT OF UPPER PLAINES WILHEMS
+Cause No: 3040/23 In the matter of:
+POLICE v JAYANDRASINGH RAJCOOMAR
+JUDGMENT 1. The accused stands charged with the offence of threatening verbally in breach of section 226 of the Criminal Code.
+2. The accused pleaded not guilty to the charge and was represented by Counsel at trial.
+3. The proceedings were held in Creole.
+Case for the Prosecution 4. Witness No. 1, PS Bahadour, testified that on 26 September 2021 at 10 30 hours at Vacoas Police Station, he interviewed the accused and invited the latter to give a written statement in the present matter. The accused refused to give a written statement and stated, “mo pas pou donne aucun l’enquete tout ceki mo ena pou dire mo pou dire dan la cour”.
+5. He was duly cross-examined. He stated in a gist that the accused was informed of the charge and that there was no defence statement with respect to the allegation of the complainant. He confirmed that there were family and neighbourhood issues between the Raghoo and Rajcoomar families, but he was unaware as to whether the Raghoo family had lodged cases against the Rajcoomar family.
+6. Witness No. 2, Ms Hansabye Raghoo, stated in a gist that on 15 May 2019 at 13 28 hours at Vacoas Police Station, she made a declaration as regards an incident that happened on the same day at around 08 56 hours. She explained that she was on the first floor of her house and that she heard two men speaking in front of her gate. She opened the window and asked the unknown person as to why he
+was at her gate. The second person, who is her neighbour and the accused party, stated, “si to desan enbas, mo cas to liki mo touye toi”. As such, she called for police assistance, and the police arrived at around 09 20 hours and talked to him.
+She explained that she was afraid as the accused could do so and that the latter had previously threatened her. Furthermore, at the material time, she was alone, and there was no neighbour. She also stated that it was not the first time that they were having issues and that they are not on good terms.
+7. She was duly cross-examined. She confirmed that she was not on good terms with the accused and the latter’s family and that she has lodged several cases against the accused. She explained in a gist that her husband was at work, she took a bus at 11 00 hours and went to make a declaration at Vacoas Police Station.
+She also mentioned that she was afraid and that even though the accused continued to act in the same manner, she no longer attends the police station.
+8. She pointed out that she has already lodged 2 to 3 cases. She confirmed having lodged a case on 27 March 2014 but stated that she was unaware of the outcome of the said case. She could not remember having lodged a case on 06 March 2015 but stated that her husband had lodged a case on 15 January 2016, and that the present case was lodged on 15 May 2019. She confirmed that after the present case, she lodged a case and also wrote to the Data Protection Office as regards an issue pertaining to camera.
+9. She also explained that she was not aware that a person came to meet the accused but confirmed that they needed to pass by her gate to go to the place of the accused. She denied, inter alia, having uttered foul words at them from her window, that they told her to mind her own business and not to monitor them. She maintained that the accused uttered the threatening words. She explained that the road is a private one but that it could be used by anyone. She denied, inter alia, that it was a false charge, that she has embarked on a systematic way of reporting the accused and his family in order for them to be arrested and that the accused had never uttered the threatening words.
+Case for the defence 10. The accused elected to depose under oath. He stated in a gist that it was not the first time that they had lodged a case against him and his family. He explained in a gist that on the material day, one Mr Reza came to meet him in order to take measurements for a gate. At some point, the complainant opened her window and started to utter foul words, including the word ‘bachara’. He denied that they had uttered foul words at her and denied having threatened her.
+11. He was duly cross-examined. He stated in a gist that he is not on good terms with the complainant and that in the past the complainant had threatened his family and that she would then herself proceed to lodge a case. He mentioned that at some point he did attend Vacoas police station, but they refused to record his declaration. As such, he had to attend the IPCC. He explained that he did not make a declaration when the complainant uttered the word ‘bachara’, given that he works for himself and that he did not find it important to do so, as he was taken
+up with the measurement of his gate and he was fixing his camera. He confirmed that a police officer came to meet him on 26 September 2021 but explained that he did not give a statement on that day as they would usually refuse to take his declaration. He further mentioned that if he was to do so, then her neighbour would proceed to make another declaration. As such, he preferred to state everything in court. He also mentioned inter alia that he did not find it important to bring Mr Reza and that he was unaware that he had to bring him as a witness. He further stated that he was not agreeable that on the material day, he threatened the complainant as they were not on good terms.
+Submissions 12. Defence counsel submitted in a gist that no charge was put to the accused at enquiry stage and that there was no defence statement. As such, this would amount to a breach of section 10 of the Constitution. He pointed out that it was the duty of the police to record verbatim in a statement the words of the accused even if the latter stated that he had nothing to say and that he would state everything in court, given that an interview has no legal basis.
+13. Counsel also submitted on several aspects, inter alia, on the fact that in the present case, there was the version of one party against the other, on the issue of bad blood as well as the test to be applied in such a case. Counsel further submitted in a gist that having regard to the law and the body of the information, the present matter cannot stand. Reference was made to several cases.
+Accordingly, counsel moved that the case be dismissed against the accused.
+Analysis 12. I have duly considered all evidence on record, the demeanour of the witnesses and the accused party, the submissions of counsel as well as the authorities filed.
+I bear in mind the presumption of innocence as enshrined in the Constitution and that the prosecution has the burden to prove all elements of the offence beyond reasonable doubt.
+13. Section 226 of the Criminal Code provides as follows:
+“Where the threat, so accompanied by an order or condition, has been made verbally, the offender shall be punished by imprisonment for a term not exceeding 2 years.”
+14. At this stage, I find it pertinent to refer to the case of Mudhoo v The State [2012 SCJ 411] wherein it was stated that-
+“An offence would only lie in respect of a verbal threat under section 226 where the following constitutive elements have been established. These are explicitly set out in Garçon, Code Pénal Livre III Art. 305 à 308, following an analysis of the corresponding provisions which create the offence of ‘menace’ in French law:
+“E. Caractère de la menace. – 36. … … …
+C’est au juge qu’il appartient de déterminer leur caractère et de décider:
+10 Si l’écrit ou le propos incriminé est de nature menaçante;
+20 si cette menace a pour objet un attentat contre les personnes puni de peines perpétuelles, ou des violences ou voies de fait;
+30 enfin, si elle est sous ordre ou sous condition.””
+15. I also bear in mind that “the order to fulfil a condition, which accompanies the threat, must therefore be a real “injonction contraignante” and not one with a hypothetical condition, creating only an “injonction intimidante”.” (Bon v The State [2017 SCJ 454])
+16. True it is that the complainant deposed in a consistent manner and explained that she saw two persons in front of her gate. Accordingly, she opened her window and questioned them. In reply, the accused uttered some threatening words at her. I note that the words are to a large extent similar to the words as borne out in the information.
+17. However, on the other hand, the accused as well deposed in a straightforward and convincing manner. He explained in a gist that it was in fact the complainant who uttered some foul words at him. He denied having uttered threatening words towards the complainant. Furthermore, he withstood well the test of crossexamination. I have no reason to doubt his version.
+18. At this stage, I find it pertinent to refer to the case of Goburdhun v The Queen
+[1956 MR 503] wherein the Court stated that-
+“When, therefore, the sum total of the evidence in the case is taken into account, there was, in effect, the word of the victim as against the denial of the appellant. It is in such a case, particularly, that the principle of the presumption of innocence comes into operation. The application of that principle in every criminal case is the foundation of the right of the accused person to insist that the prosecution should discharge the onus that rests upon it to prove that he is guilty”.
+19. In the present matter, this Court is faced with the sworn testimony of the accused and that of the complainant. Given that the versions of both the complainant and the accused party are equally plausible and bearing also in mind the admitted bad blood between them, I find that it is a fit case for the accused party to be given the benefit of the doubt.
+Conclusion 20. I find that the prosecution has failed to prove its case beyond reasonable doubt and I dismiss the charge against the accused.
+R. Chineah S. D. Magistrate 26 October 2026
