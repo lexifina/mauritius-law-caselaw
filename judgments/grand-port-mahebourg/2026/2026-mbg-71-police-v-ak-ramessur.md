@@ -1,0 +1,38 @@
+# Police v AK Ramessur
+
+- Court: Grand-Port (Mahebourg)
+- Delivered: 2026-10-29
+- Number: 2026 MBG 71
+- Source: <https://supremecourt.govmu.org/system/files/judgment/19560328/judgment-police-v-ak-ramessur.pdf>
+- Record: <https://supremecourt.govmu.org/judgment/19560328>
+
+Police v AK Ramessur
+2026 MBG 71
+CN 1803/21 THE DISTRICT COURT OF GRAND PORT (MAURITIUS)
+In the matter of:-
+Police v/s Asock Kumar Ramessur
+JUDGMENT
+Introduction
+1. The Accused stands charged with the offences of driving without due care and attention in breach of sections 123 C (1)(a) and Second Schedule of the Road Traffic Act under Count I and driving motor vehicle with alcohol concentration above prescribed limit in breach of sections 123F(1)(a), (3), (5), 123 H(1)(b) and 52 and Second Schedule of the Road Traffic Act under Count II. He has pleaded not guilty to both Counts and was represented by Mr R Sumputh at the trial.
+Case for the Prosecution
+2. At the outset, the following documents were produced:
+(a) An NIP served on the Accused (Doc A) and
+(b) Two NTA certificates for vehicles 3524 NV 95, driven by the Accused, and 36 RM 10, driven by Witness 2 (Docs B and C)
+3. Witness 3, PS Gunputh, stated that on the 29th August 2018, at Rose-Belle Police Station, he examined vehicles 3524 NV 95, driven by the Accused, and 36 RM 10, driven by Witness 2, following which he prepared two PF 70, which were produced and marked as Docs D and E. He was not cross-examined by Learned Counsel.
+4. Witness 2, PC Maloupe, stated that on the 28th August 2018, at 22 00 hours, he was detailed to carry out transport scheme duty and he used police van, bearing registration number 36 RM 10, for the transport of police officers from Mahébourg to Port-Louis. He was proceeding from the direction of New Grove towards Union Park and when reaching the traffic lights near Vieux Moulin, Rose Belle, he had to stop as the lights were red. He had the intention of proceeding straight ahead to Union Park. When the lights turned green, he proceeded his way and a few seconds after, there was a vehicle, who was proceeding from the opposite direction, who was overtaking vehicles in front of him, and in so doing, got into the lane he was using. The Witness swerved to the left, but the right flank of the other vehicle knocked against the right flank of his vehicle. The vehicle stopped after the collision and the Witness had to use the passenger door to get out of the van. Rose Belle police station was called for assistance and notes and measurements were taken. The Witness positively identified the Accused as the driver of the other vehicle. He was duly cross-examined by Learned Counsel.
+5. Witness 3, PC Madiah, stated that on the 28th August 2018, at 23 15 hours, he was on last shift at Rose-Belle Police Station and he was asked to carry out a breath test on a man by PS Jogee. The Witness was from ERS and they are responsible for carrying out preliminary breath test. PS Jogee showed him a man in the charge room and informed him that the latter had just been involved in an accident and a breath test had to be carried out on him. The Witness disclosed his identity to the person and asked him for his driving licence so as to ascertain his details. Whilst talking to him, the Witness noticed that the person was stammering, his eyes were red and he was smelling of alcohol. He informed the latter that he suspected he was under the influence of alcohol and explained to him the procedures for alcootest, his constitutional rights and the options available. He agreed to a preliminary breath test being carried out and a fresh strip was used in the Dragger apparatus ARAC0552, which was fully calibrated. At 23 25 hours, the person blew into it and the result was positive, that is, 81 mg. After that, the latter had the option of doing a second breath test in apparatus 9510, which would give a result straightaway or a specimen of blood or two samples of urine, which would be taken at J Nehru Hospital. The person was explained that failure to do so would amount to an offence and could be used as prima facie evidence against him to show that he was driving the motor vehicle with alcohol concentration above the prescribed limit. He opted for a blood test and signed the consent form, following which he
+was taken to J Nehru Hospital, where he was examined by a Doctor and a blood sample was taken from him by nursing officer Mr Boojawon, and placed in a blood tube. The tube was sealed and marked MP 137, in presence of the nursing officer and the person, and they signed on it, following which they returned to the police station and the blood sample was left at the FSL for examination. The Witness was not cross-examined by Learned Counsel.
+6. Given that Witnesses 1 and 5 were absent again and a last postponement was granted on the previous occasion, no further postponement was granted and the Prosecution had no alternative than to close their case.
+7. Case was closed for the Prosecution.
+Case for Defence
+8. No evidence was adduced.
+9. Case was closed for the Defence and Learned Counsel left the matter in the hands of Court.
+Finding
+10. I have carefully assessed the evidence on record and I was not convinced by the Prosecution version for the following reasons:
+(a) Witness 1, the main witness for the Prosecution, did not depose in the present case and hence, did not produce material documents in relation to Count I, that is, the Accused’s defence statement and the rough sketch of the accident. The Court has been left in the dark as to the Accused’s version and the rough sketch is a material document on which the Court needs to rely in order to decide whether the Accused committed the offence under Count I or not. The fact that those two documents have not been produced and that Witness 1 did not depose is a serious impediment on the Prosecution case. Witness 5 too did not depose in the present case and this has the same effect on the Prosecution case;
+(b) Witness 3 deposed in Court and at no point in time did he identify the Accused as the very person he met with on the material date. As such, the consent form was not produced and without the consent form being produced, the FSL report too was not produced as the two documents go hand in hand to show that the proper procedure was followed for the obtention of the blood sample and examination of same. These are material documents which have unfortunately not been produced and on which the Court needs to rely upon when deciding whether the Accused has committed the offence under Count II or not;
+(c) Witness 2 cut a very poor figure as a Prosecution witness. During crossexamination, it came out that he took off as soon as the lights turned green and the other vehicle was not overtaking other vehicles. He conceded that had the Accused got into his lane, there would have been a frontal collision between the two vehicles, which was not the case, and that he did not swerve to the left.
+Lastly, he confirmed that the accident happened just near the road leading to hospital, where the Accused intended to turn right and it would seem to be the case that he knocked against the Accused whilst the latter was turning right. It would be most unsafe for this Court to rely on such a frivolous testimony and Witness 2 did not come across as a witness of truth.
+11. For all the reasons set out above, I find that the Prosecution has failed to prove its case beyond reasonable doubt and the case against the Accused is accordingly dismissed, under both Counts of the Information.
+Shavina Jugnauth (Miss)
+Senior District Magistrate This 29th October 2026
